@@ -39,10 +39,10 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d1" data-cat="startup imc">
         <a class="proj" href="projects/dl-home.html">
           <div class="proj-thumb">
-            <span class="ribbon gold">Champion</span>
             <img src="assets/img/click-1.jpg" alt="DL HOME - Click 2026 Champion"><div class="veil"></div>
           </div>
           <div class="proj-body">
+            <span class="ribbon gold">Champion</span>
             <h3>DL HOME &mdash; Champion, Click 2026 Breakthrough Startup Competition</h3>
             <p>Marketing Lead. From a whiteboard brainstorm to a functioning software prototype, with TAM-SAM-SOM sizing and a Bass Diffusion adoption model behind the pitch.</p>
             <div class="proj-meta"><span class="tag">Marketing Lead</span><span class="tag g">Market sizing</span><span class="tag y">Brand strategy</span></div>
@@ -55,10 +55,10 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d2" data-cat="startup imc">
         <a class="proj" href="projects/entrancix.html">
           <div class="proj-thumb">
-            <span class="ribbon blue">2nd Runner-up</span>
             <img src="assets/img/entrancix-2.png" alt="ENTRANCIX - ULAW Startup Competition"><div class="veil"></div>
           </div>
           <div class="proj-body">
+            <span class="ribbon blue">2nd Runner-up</span>
             <h3>ENTRANCIX &mdash; 2nd Runner-up, ULAW Startup Competition</h3>
             <p>Marketing Lead on an AI-powered document &amp; compliance platform for construction. A 6-month GTM plan, ATL/BTL execution and a 1.84B VND fundraising structure.</p>
             <div class="proj-meta"><span class="tag">Go-to-market</span><span class="tag g">B2B</span><span class="tag y">Legal-Tech</span></div>
@@ -71,10 +71,10 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d3" data-cat="research imc">
         <a class="proj" href="projects/lof-malto.html">
           <div class="proj-thumb">
-            <span class="ribbon new">New</span>
             <img src="assets/img/gcomm-p-01.jpg" alt="LOF Malto research proposal for GCOMM"><div class="veil"></div>
           </div>
           <div class="proj-body">
+            <span class="ribbon new">New</span>
             <h3>LOF MALTO &mdash; Comprehensive Research Proposal for GCOMM</h3>
             <p>A full mixed-method research architecture for a teen beverage brand challenging Milo: brand health, campaign effectiveness and cross-category expansion, in 6.5 weeks.</p>
             <div class="proj-meta"><span class="tag">Agency assignment</span><span class="tag g">Mixed-method</span><span class="tag y">FMCG</span></div>
@@ -87,10 +87,10 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d1" data-cat="research imc">
         <a class="proj" href="projects/youtube-psychology.html">
           <div class="proj-thumb">
-            <span class="ribbon new">New</span>
             <img src="assets/img/yt-2.png" alt="Psychology Simplified YouTube channel analysis"><div class="veil"></div>
           </div>
           <div class="proj-body">
+            <span class="ribbon new">New</span>
             <h3>PSYCHOLOGY SIMPLIFIED &mdash; YouTube Channel &amp; Content Strategy Analysis</h3>
             <p>Deconstructed a 274K-subscriber channel: audience, winning format, thumbnail grammar, three competitors &mdash; then proposed 10 content ideas backed by Google Trends data.</p>
             <div class="proj-meta"><span class="tag">Content strategy</span><span class="tag g">Trend analysis</span><span class="tag y">RStudio charts</span></div>
@@ -103,10 +103,10 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d2" data-cat="startup">
         <a class="proj" href="projects/digitalize-labs.html">
           <div class="proj-thumb">
-            <span class="ribbon green">Top 5 ULAW &middot; National</span>
             <img src="assets/img/digitalize-labs.png" alt="Digitalize Labs - DL Solution"><div class="veil"></div>
           </div>
           <div class="proj-body">
+            <span class="ribbon green">Top 5 ULAW &middot; National</span>
             <h3>DIGITALIZE LABS &mdash; National Semifinalist, SV Startup VIII</h3>
             <p>AI for legal-document digitisation. Big idea: &ldquo;Awakening Digital Heritage&rdquo;. Owned marketing, communications and the business/finance model for a METS/ALTO XML niche.</p>
             <div class="proj-meta"><span class="tag">AI product</span><span class="tag g">B2B/B2C</span><span class="tag y">PLC roadmap</span></div>
@@ -122,6 +122,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
             <img src="assets/img/marketing-arena.png" alt="Marketing Arena 2025"><div class="veil"></div>
           </div>
           <div class="proj-body">
+            <span class="ribbon">Strategic planner</span>
             <h3>MARKETING ARENA 2025 &mdash; Cetaphil &amp; SMAZE 25 x PNJ</h3>
             <p>Two strategic-planner briefs: a Gen Z skincare big idea for Cetaphil, and a 5B VND integrated jewellery campaign concept for PNJ.</p>
             <div class="proj-meta"><span class="tag">Strategic planner</span><span class="tag g">Consumer insight</span><span class="tag y">IMC</span></div>
@@ -134,10 +135,10 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d1" data-cat="imc">
         <a class="proj" href="projects/maggi.html">
           <div class="proj-thumb">
-            <span class="ribbon gold">Scored 10/10</span>
             <img src="assets/img/maggi.png" alt="Maggi Peanut Oil academic project"><div class="veil"></div>
           </div>
           <div class="proj-body">
+            <span class="ribbon gold">Scored 10/10</span>
             <h3>MAGGI PEANUT OIL &mdash; Marketing Management Academic Project</h3>
             <p>A product-extension plan for Nestl&eacute;&rsquo;s Maggi: SWOT, Porter&rsquo;s 5 Forces and 4Ps translated into a 3-phase IMC campaign with a budget that had to add up.</p>
             <div class="proj-meta"><span class="tag">FMCG</span><span class="tag g">4Ps &amp; pricing</span><span class="tag y">Budgeting</span></div>
@@ -150,10 +151,10 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d2" data-cat="sales imc">
         <a class="proj" href="projects/mimi-food.html">
           <div class="proj-thumb">
-            <span class="ribbon green">143% of target</span>
             <img src="assets/img/mimi-1.png" alt="MIMI Food sales management project"><div class="veil"></div>
           </div>
           <div class="proj-body">
+            <span class="ribbon green">143% of target</span>
             <h3>MIMI FOOD &mdash; Sales Management &amp; Distribution Channel</h3>
             <p>A real F&amp;B campaign: 15,100 Fanpage views with zero ad spend in 20 days, O2O activation on campus, and 10,017,950 VND revenue in three weeks.</p>
             <div class="proj-meta"><span class="tag">Channel manager</span><span class="tag g">O2O</span><span class="tag y">Zero-cost growth</span></div>

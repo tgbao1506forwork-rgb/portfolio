@@ -467,3 +467,235 @@ p:last-child { margin-bottom: 0; }
 .eyebrow + .section-title { margin-top: .8rem; }
 .navbar .quarto-navbar-tools { gap: .2rem; }
 img { max-width: 100%; height: auto; }
+
+/* ================================================================
+   v2 — MORE COLOUR & PATTERN  ·  IMAGES NEVER COVERED
+   ================================================================ */
+
+/* ---------- 1. Stacking: decoration behind, content in front ---------- */
+section.band, .phead, .hero { isolation: isolate; }
+section.band > .wrap,
+section.band > .wrap-narrow,
+.phead > .wrap,
+.hero > .wrap { position: relative; z-index: 2; }
+
+/* every decorative pseudo-layer sits at z-index 0 and never blocks clicks */
+section.band::before, section.band::after,
+.phead::before, .phead::after { pointer-events: none; z-index: 0; }
+
+/* ---------- 2. Patterned band backgrounds ---------- */
+section.band { overflow: hidden; }
+section.band::before {
+  content: ""; position: absolute; inset: 0;
+  background-image: radial-gradient(rgba(79,179,246,.20) 1.3px, transparent 1.4px);
+  background-size: 22px 22px;
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.55), transparent 55%);
+          mask-image: linear-gradient(180deg, rgba(0,0,0,.55), transparent 55%);
+}
+.band-soft::before {
+  background-image:
+    linear-gradient(rgba(18,83,155,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18,83,155,.055) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+.band-green::before {
+  background-image: repeating-linear-gradient(135deg,
+    rgba(18,162,119,.07) 0 2px, transparent 2px 12px);
+  background-size: auto;
+}
+.band-yellow::before {
+  background-image: radial-gradient(rgba(243,194,75,.34) 1.6px, transparent 1.7px);
+  background-size: 20px 20px;
+}
+.band-sky::before {
+  background-image: radial-gradient(rgba(18,162,119,.20) 1.3px, transparent 1.4px);
+  background-size: 26px 26px;
+}
+
+/* floating colour blobs in band corners */
+section.band::after {
+  content: ""; position: absolute; width: 34vw; height: 34vw; max-width: 460px; max-height: 460px;
+  right: -9vw; top: -12vw; border-radius: 50%;
+  background: radial-gradient(circle, rgba(251,221,140,.42), transparent 66%);
+}
+.band-soft::after   { background: radial-gradient(circle, rgba(95,211,174,.34), transparent 66%); left: -9vw; right: auto; top: auto; bottom: -12vw; }
+.band-green::after  { background: radial-gradient(circle, rgba(79,179,246,.32), transparent 66%); }
+.band-yellow::after { background: radial-gradient(circle, rgba(79,179,246,.30), transparent 66%); left: -8vw; right: auto; }
+.band-sky::after    { background: radial-gradient(circle, rgba(243,194,75,.34), transparent 66%); }
+
+/* ---------- 3. Page header: richer ---------- */
+.phead {
+  background:
+    radial-gradient(1100px 420px at 12% -20%, rgba(216,236,253,.95), transparent 62%),
+    radial-gradient(900px 420px at 92% 0%,   rgba(230,247,241,.95), transparent 60%),
+    linear-gradient(160deg, #FBFDFF 0%, #FFFFFF 55%, #FFFDF5 100%);
+}
+.phead::after {
+  content: ""; position: absolute; inset: 0;
+  background-image: radial-gradient(rgba(18,83,155,.13) 1.3px, transparent 1.4px);
+  background-size: 24px 24px;
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.6), transparent 70%);
+          mask-image: linear-gradient(180deg, rgba(0,0,0,.6), transparent 70%);
+}
+
+/* ---------- 4. Section titles get a colour bar ---------- */
+.section-title { position: relative; }
+.eyebrow + .section-title::after {
+  content: ""; display: block; width: 74px; height: 5px; border-radius: 99px; margin-top: .85rem;
+  background: linear-gradient(90deg, var(--sky), var(--green) 52%, var(--yellow));
+}
+[style*="text-align:center"] > .section-title::after { margin-inline: auto; }
+
+/* ---------- 5. Cards: gradient top bar, rotating hue ---------- */
+.card-x { position: relative; padding-top: 1.85rem; }
+.card-x::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; z-index: 1;
+  background: linear-gradient(90deg, var(--sky), var(--blue));
+}
+.cards > *:nth-child(3n+2) .card-x::before,
+.card-x:nth-child(3n+2)::before { background: linear-gradient(90deg, var(--green-300), var(--green)); }
+.cards > *:nth-child(3n+3) .card-x::before,
+.card-x:nth-child(3n+3)::before { background: linear-gradient(90deg, var(--yellow-300), var(--yellow)); }
+
+/* spotlight goes BEHIND the content so it can never tint an image */
+.card-x::after { z-index: 0; border-radius: 18px; }
+.card-x > * { position: relative; z-index: 1; }
+
+/* ---------- 6. Colourful icon tiles ---------- */
+.card-ico   { background: linear-gradient(140deg, #DCEEFE, #BFE2FB); border-color: #A9D6F7; color: var(--blue-deep); }
+.card-ico.g { background: linear-gradient(140deg, #DCF6EC, #BBEFDC); border-color: #97E0C4; color: #0B7A59; }
+.card-ico.y { background: linear-gradient(140deg, #FFF2CF, #FBE3A4); border-color: #F0D384; color: #8A6710; }
+
+/* ---------- 7. Eyebrow & tags: stronger colour ---------- */
+.eyebrow        { background: linear-gradient(100deg, #E4F1FE, #D8ECFD); border-color: #A9D6F7; }
+.eyebrow.green  { background: linear-gradient(100deg, #DFF6EE, #CDF0E1); border-color: #97E0C4; color: #0B7A59; }
+.eyebrow.yellow { background: linear-gradient(100deg, #FFF6DF, #FCEBBE); border-color: #F0D384; color: #8A6710; }
+.tag   { background: linear-gradient(100deg, #EAF4FE, #DBEDFD); border-color: #B4DBF8; }
+.tag.g { background: linear-gradient(100deg, #E3F7F0, #D2F1E4); border-color: #A2E3CA; }
+.tag.y { background: linear-gradient(100deg, #FFF7E4, #FCEDC6); border-color: #F1D68F; }
+
+/* ---------- 8. IMAGES: framed, lifted, never veiled ---------- */
+.shot { position: relative; z-index: 1; background: #fff; }
+.shot img { position: relative; z-index: 1; display: block; }
+
+/* colourful gradient frame — colour AROUND the picture, never on top of it */
+.shot.framed {
+  padding: 6px; border: 0;
+  background: linear-gradient(135deg, var(--sky) 0%, var(--green-300) 45%, var(--yellow) 100%);
+  border-radius: 20px;
+}
+.shot.framed img { border-radius: 14px; }
+.shot.framed .cap {
+  background: #fff; border: 0; border-radius: 0 0 14px 14px; margin-top: 0;
+  padding: .8rem 1rem; color: #33475B;
+}
+
+/* thin colour accent under every gallery image */
+.gal .shot::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; z-index: 2;
+  background: linear-gradient(90deg, var(--sky), var(--green) 55%, var(--yellow));
+  opacity: 0; transition: opacity .3s var(--ease);
+}
+.gal .shot:hover::after { opacity: 1; }
+
+/* ---------- 9. Project thumbnails: remove the dark veil ---------- */
+.proj-thumb .veil {
+  top: auto; bottom: 0; height: 5px;
+  background: linear-gradient(90deg, var(--sky), var(--green) 52%, var(--yellow));
+}
+.proj-thumb img { z-index: 0; }
+.ribbon { z-index: 3; }
+
+/* ---------- 10. Hero portrait: stable frame, full photo visible ---------- */
+.hero-photo .frame {
+  animation: none;
+  border-radius: 26px;
+  padding: 7px;
+  background: linear-gradient(140deg, var(--sky) 0%, var(--green-300) 48%, var(--yellow) 100%);
+  aspect-ratio: auto;
+  box-shadow: var(--shadow-lg);
+}
+.hero-photo .frame img {
+  border-radius: 20px; object-position: 50% 18%;
+  aspect-ratio: 1/1.12; width: 100%; height: 100%; object-fit: cover;
+}
+.hero-photo { animation: floaty 7s ease-in-out infinite; }
+@keyframes floaty { 50% { transform: translateY(-10px); } }
+
+/* decorative dots behind the portrait */
+.hero-photo::before {
+  content: ""; position: absolute; z-index: -1; width: 130px; height: 130px;
+  right: -26px; bottom: -26px; border-radius: 18px;
+  background-image: radial-gradient(var(--sky) 1.7px, transparent 1.8px);
+  background-size: 14px 14px; opacity: .55;
+}
+
+/* ---------- 11. Hero background: add a grid ---------- */
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(18,83,155,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18,83,155,.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  -webkit-mask-image: radial-gradient(circle at 50% 0%, rgba(0,0,0,.85), transparent 72%);
+          mask-image: radial-gradient(circle at 50% 0%, rgba(0,0,0,.85), transparent 72%);
+}
+
+/* ---------- 12. Stats & KPI: tinted ---------- */
+.stat { background: linear-gradient(160deg, #FFFFFF, #F7FBFF); }
+.stat:nth-child(2) { background: linear-gradient(160deg, #FFFFFF, #F5FCF9); }
+.stat:nth-child(3) { background: linear-gradient(160deg, #FFFFFF, #FFFCF2); }
+.kpi   { background: linear-gradient(160deg, #FFFFFF, #F6FAFE); border-top: 3px solid var(--sky); }
+.kpi.g { background: linear-gradient(160deg, #FFFFFF, #F4FCF8); border-top-color: var(--green); }
+.kpi.y { background: linear-gradient(160deg, #FFFFFF, #FFFCF1); border-top-color: var(--yellow); }
+
+/* ---------- 13. Callouts, quote, table ---------- */
+.callout-x   { background: linear-gradient(150deg, #EEF7FE, #E3F1FD); border-left: 4px solid var(--sky); }
+.callout-x.g { background: linear-gradient(150deg, #E9F9F3, #DCF4EA); border-left-color: var(--green); }
+.callout-x.y { background: linear-gradient(150deg, #FFF9EA, #FEF3D6); border-left-color: var(--yellow); }
+.quote { background: linear-gradient(150deg, #FFF9EA, #FDF2D5); }
+table.x thead th { background: linear-gradient(100deg, var(--navy), var(--blue-deep) 55%, #1B6FC4); }
+
+/* ---------- 14. Chrome: navbar + footer accents ---------- */
+.navbar { border-bottom: 0; box-shadow: inset 0 -3px 0 0 rgba(0,0,0,0); }
+.navbar::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+  background: linear-gradient(90deg, var(--sky), var(--green) 40%, var(--yellow) 70%, var(--sky));
+}
+.nav-footer { border-top: 0; position: relative; background: linear-gradient(180deg, #F3F9FF, #FFFFFF); }
+.nav-footer::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px;
+  background: linear-gradient(90deg, var(--sky), var(--green) 45%, var(--yellow));
+}
+
+/* ---------- 15. Buttons: richer gradients ---------- */
+.btn-x.primary { background: linear-gradient(100deg, #0E4A8E, #2E86DE 55%, #4FB3F6); }
+.btn-x.green   { background: linear-gradient(100deg, #0B7A59, #12A277 55%, #35C79A); }
+.btn-x.ghost   { background: linear-gradient(160deg, #FFFFFF, #F4FAFF); }
+
+/* ---------- 16. Timeline ---------- */
+.tl-item::before { background: linear-gradient(140deg, #fff, #EAF5FE); }
+
+/* ---------- 17. Lightbox stays above everything ---------- */
+#lbox { z-index: 100000; }
+#lbox img { background: #fff; padding: 8px; }
+
+/* ---------- 18. Reduced motion / print safety ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo { animation: none; }
+}
+@media print {
+  section.band::before, section.band::after, .phead::after, .hero::before { display: none !important; }
+}
+
+/* ---------- 19. Ribbons out of the picture, thumbnails uncropped ---------- */
+.proj-body .ribbon {
+  position: static; align-self: flex-start; box-shadow: none;
+  border: 1px solid rgba(14,47,82,.08); margin-bottom: .15rem;
+}
+.proj-thumb {
+  background: linear-gradient(150deg, #F2F8FE, #EAF7F2 55%, #FFFBEF);
+  padding: 12px 12px 16px;
+}
+.proj-thumb img { object-fit: contain; width: 100%; height: 100%; }
+.proj:hover .proj-thumb img { transform: scale(1.035); }

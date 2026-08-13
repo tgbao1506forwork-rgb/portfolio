@@ -130,18 +130,23 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
         </ul>
 
         <div class="callout-x g" style="margin-top:1.4rem;">
-          <h4>Publication status</h4>
-          <p style="margin:0;font-size:.93rem;color:#33475B;">Presented and published at <strong>MBIC 2026</strong> (Management &amp; Business International Conference). A second derived paper is under review for <strong>BDP-6</strong>.</p>
-        </div>
-
-        <div class="cta-row">
-          <a class="btn-x ghost" href="assets/docs/mbic-certificate.pdf" target="_blank">&#128196; MBIC 2026 certificate (PDF)</a>
+          <h4>Published paper</h4>
+          <p style="margin:0 0 .55rem;font-size:.95rem;color:#33475B;">
+            &ldquo;<strong>Understanding AI-Enabled Behavioral Shifts toward Green Consumption: Integrating ELM and IRT
+            in the Context of Generative AI Recommendations</strong>&rdquo;
+          </p>
+          <p style="margin:0;font-size:.9rem;color:var(--muted);">
+            Thai Gia Bao &amp; Banh Tran Tuong Van &middot; presented at <strong>MBIC 2026</strong>, the International
+            Conference on Marketing, Management and Business Innovation, VNU-HCM International University,
+            24&ndash;25 July 2026. A second derived paper is under review for <strong>BDP-6</strong>.
+          </p>
         </div>
       </div>
 
       <div class="reveal d2">
-        <div class="gal g1" style="grid-template-columns:1fr;gap:1rem;">
-          <div class="shot"><img src="assets/img/mbic-presenter-1.jpg" alt="Presenting at MBIC 2026"><div class="cap">Presenting the derived paper at the MBIC 2026 conference.</div></div>
+        <div class="shot framed"><img src="assets/img/mbic-certificate.png" alt="MBIC 2026 Certificate of Presentation"><div class="cap"><strong>Certificate of Presentation &mdash; MBIC 2026</strong>, issued by VNU-HCM International University (No. GCN-MBIC2026-PRE-64).</div></div>
+        <div class="gal g2" style="margin-top:1rem;">
+          <div class="shot"><img src="assets/img/mbic-presenter-1.jpg" alt="Presenting at MBIC 2026"><div class="cap">Presenting at MBIC 2026.</div></div>
           <div class="shot"><img src="assets/img/mbic-presenter-2.jpg" alt="MBIC 2026 conference"><div class="cap">MBIC 2026 &mdash; conference session.</div></div>
         </div>
       </div>
@@ -169,8 +174,9 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
           <li><strong>Execution:</strong> Large-scale quantitative study on <strong>394 Gen Z respondents</strong> using SPSS &amp; AMOS for EFA, CFA and SEM.</li>
           <li><strong>Insight:</strong> Corporate Social Responsibility and Brand Credibility are the two forces that actually shape EV loyalty &mdash; leading to a proposed Net-Zero communication strategy for manufacturers.</li>
         </ul>
-        <div class="cta-row" style="margin-top:1.2rem;">
-          <a class="btn-x ghost" href="assets/docs/scientific-research.pdf" target="_blank">&#128196; Full paper (PDF)</a>
+        <div class="shot framed" style="margin-top:1.2rem;">
+          <img src="assets/img/eureka-certificates.png" alt="Euréka XXVII 2025 Student Scientific Research Prize certificates">
+          <div class="cap"><strong>Eur&eacute;ka XXVII 2025</strong> &mdash; Student Scientific Research Prize certificates, Ho Chi Minh City Communist Youth Union &amp; VNU-HCM, 29 October 2025.</div>
         </div>
       </div>
 
