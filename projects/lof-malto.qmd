@@ -1,0 +1,236 @@
+---
+title: "LOF Malto — Comprehensive Research Proposal"
+pagetitle: "LOF Malto Research Proposal | Thai Gia Bao"
+description-meta: "A mixed-method research architecture for LOF Malto covering brand health, campaign effectiveness and cross-category expansion — built as the GCOMM final-round assignment."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
+      <span class="eyebrow green" style="margin-top:.9rem;">Research &amp; Insight &middot; Agency assignment</span>
+      <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);max-width:22ch;">LOF MALTO<br>Strategic Insights &amp; Category Expansion</h1>
+      <p class="section-sub">A complete research proposal written as the <strong>final-round practical assignment for
+      GCOMM (Insights &amp; Growth)</strong>. The brief: tell a challenger youth-beverage brand whether its
+      repositioning is working, and whether it has the right to move into new categories at all.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="pd-hero">
+      <div class="reveal">
+        <h2 class="section-title" style="font-size:1.9rem;">The brand issue</h2>
+        <p class="lead-xl">
+          LOF Malto entered in 2022 to challenge Milo&rsquo;s dominance with a teen-first &ldquo;Lead With Lo&rdquo; positioning,
+          expanded into Drinking and Sparkling Yogurt through 2023&ndash;2024, and in 2025&ndash;2026 repositioned itself as a
+          trendy <em>experiential beverage</em> with the <strong>&ldquo;Shake It Off&rdquo;</strong> campaign, K-pop ambassador
+          <strong>Jang Won-young (IVE)</strong> and the new <strong>Jelly Shake</strong> format.
+        </p>
+        <p class="lead-xl">
+          Three years of moves, no consolidated evidence. The brand needed to measure campaign effectiveness,
+          optimise communication, and rigorously assess the viability of expanding into tea, fruit juice and
+          carbonated drinks &mdash; before spending another cycle on it.
+        </p>
+
+        <div class="pd-facts">
+          <div class="fact"><div class="fk">My role</div><div class="fv">Research proposal author</div></div>
+          <div class="fact"><div class="fk">Client context</div><div class="fv">GCOMM &mdash; final interview round</div></div>
+          <div class="fact"><div class="fk">Category</div><div class="fv">FMCG &middot; Youth beverages</div></div>
+          <div class="fact"><div class="fk">Markets</div><div class="fv">Ho Chi Minh City &amp; Hanoi</div></div>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <div class="shot"><img src="../assets/img/gcomm-p-01.jpg" alt="LOF Malto research proposal cover"><div class="cap">Proposal cover &mdash; Strategic Insights &amp; Category Expansion.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND JOURNEY -->
+<section class="band band-sky">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Situation</span>
+      <h2 class="section-title">From challenger to youth lifestyle brand</h2>
+    </div>
+    <div class="cards c3" style="margin-top:2.4rem;">
+      <div class="card-x reveal d1">
+        <span class="eyebrow">2022</span>
+        <h3>Market entry &amp; disruption</h3>
+        <p>Launched to capture the underserved teen segment (secondary and high school) with the &ldquo;Lead With Lo&rdquo; positioning, challenging MNC dominance by promoting aspirational youth lifestyles rather than sports performance.</p>
+      </div>
+      <div class="card-x reveal d2">
+        <span class="eyebrow green">2023 &ndash; 2024</span>
+        <h3>Portfolio expansion</h3>
+        <p>Continuous product innovation: Drinking Yogurt and Sparkling Yogurt lines added to diversify beyond the malt core and widen occasions.</p>
+      </div>
+      <div class="card-x reveal d3">
+        <span class="eyebrow yellow">2025 &ndash; 2026</span>
+        <h3>Repositioning &amp; engagement</h3>
+        <p>&ldquo;Shake It Off&rdquo; with Jang Won-young plus the Jelly Shake format &mdash; transforming a traditional nutritional milk into a trendy experiential beverage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section class="band">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow green">Defining success</span>
+      <h2 class="section-title">Research objectives on three levels</h2>
+      <p class="section-sub">Every research objective was written to answer a decision someone would actually have to make.</p>
+    </div>
+
+    <div class="cards c3" style="margin-top:2.4rem;">
+      <div class="card-x reveal d1">
+        <div class="card-ico">&#128176;</div>
+        <h3>Business objectives</h3>
+        <ul class="tick" style="margin-top:.7rem;">
+          <li>Drive sales growth and revenue across the core malt line and the extensions.</li>
+          <li>Determine the optimal product lines by teen interest, to guide resource allocation and portfolio optimisation.</li>
+        </ul>
+      </div>
+      <div class="card-x reveal d2">
+        <div class="card-ico g">&#127919;</div>
+        <h3>Marketing objectives</h3>
+        <ul class="tick" style="margin-top:.7rem;">
+          <li>Uncover the precise drivers and barriers to brand selection, isolating formulation and packaging effects.</li>
+          <li>Map the deep consumption behaviours, habits and preferences of the teen target.</li>
+          <li>Validate LOF Malto&rsquo;s potential to expand into adjacent FMCG categories.</li>
+        </ul>
+      </div>
+      <div class="card-x reveal d3">
+        <div class="card-ico y">&#128226;</div>
+        <h3>Communication objectives</h3>
+        <ul class="tick" style="margin-top:.7rem;">
+          <li>Evaluate current positioning and overall brand image in the target market.</li>
+          <li>Measure core brand-health metrics and brand awareness.</li>
+          <li>Assess advertising awareness, message recall and the effectiveness of each media touchpoint.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIAGNOSTIC MATRIX -->
+<section class="band band-soft">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow yellow">The diagnostic matrix</span>
+      <h2 class="section-title">Six areas, twelve questions</h2>
+      <p class="section-sub">The proposal turns fuzzy objectives into questions with a findable answer.</p>
+    </div>
+
+    <div class="tbl-wrap wide reveal" style="margin-top:2.2rem;">
+      <table class="x">
+        <thead><tr><th style="width:190px;">Area</th><th>Key questions to answer</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Brand health</strong></td><td>What is the current awareness level &mdash; top-of-mind, spontaneous and prompted &mdash; versus Milo and Yomost? What is the precise conversion rate from awareness to trial to regular usage?</td></tr>
+          <tr><td><strong>Brand perception</strong></td><td>What is LOF Malto&rsquo;s distinct personality inside the teen mindset? How does that image contrast with Milo&rsquo;s entrenched sports-centric positioning?</td></tr>
+          <tr><td><strong>Communications</strong></td><td>Is the &ldquo;Shake It Off&rdquo; campaign and the Jang Won-young ambassadorship resonating? Which touchpoints &mdash; TikTok, school canteens, YouTube &mdash; yield the highest engagement ROI?</td></tr>
+          <tr><td><strong>Drivers &amp; barriers</strong></td><td>What triggers purchase: idol association, jelly texture, or packaging? What drives rejection or brand switching: price sensitivity or taste profile?</td></tr>
+          <tr><td><strong>Usage &amp; attitudes</strong></td><td>Who holds the ultimate purchasing power &mdash; the shopper (parent) or the consumer (teen)? What are the preferred purchase channels and consumption frequencies?</td></tr>
+          <tr><td><strong>Category expansion</strong></td><td>Is there authentic demand among teens for Malto Sparkling Yogurt or other non-malt categories?</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="gal g2 reveal" style="margin-top:1.6rem;">
+      <div class="shot"><img src="../assets/img/gcomm-p-04.jpg" alt="Diagnostic matrix"><div class="cap">The diagnostic matrix as presented.</div></div>
+      <div class="shot"><img src="../assets/img/gcomm-p-05.jpg" alt="Target ecosystem and competitive landscape"><div class="cap">Target ecosystem &amp; competitive radar &mdash; Milo as the direct benchmark; TH True Milk, Yomost and Nutriboost competing for share of throat, teen allowance and parent approval.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- METHODOLOGY -->
+<section class="band">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Methodological architecture</span>
+      <h2 class="section-title">A mixed-method design</h2>
+      <p class="section-sub">Engineered to capture both the <em>why</em> &mdash; deep emotional and psychological drivers &mdash;
+      and the <em>what and how much</em>: large-scale statistical validation.</p>
+    </div>
+
+    <div class="tbl-wrap wide reveal" style="margin-top:2.2rem;">
+      <table class="x">
+        <thead><tr><th style="width:210px;">Method</th><th>Rationale</th><th style="width:230px;">Target respondents</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. Desk research</strong></td><td>Establishes macro-trends, category size and competitive benchmarking against Milo and Yomost before primary fieldwork, to optimise time and budget.</td><td>Secondary sources: FMCG reports and retail audits, 2022&ndash;2026.</td></tr>
+          <tr><td><strong>2. Dyadic in-depth interviews</strong></td><td>Uncovers the complex psychological purchase dynamics and influence mechanisms between the shopper (parent) and the consumer (teen).</td><td>4&ndash;6 parent-teen pairs per city (HCMC &amp; Hanoi), segmented into loyalists, occasional users and competitor users.</td></tr>
+          <tr><td><strong>3. Social listening &amp; text mining</strong></td><td>Captures unfiltered digital sentiment via Buzzmetrics across Facebook, TikTok and Threads &mdash; authentic Gen Z insight without researcher bias.</td><td>Social media users and public brand conversation.</td></tr>
+          <tr><td><strong>4. Observation &amp; mystery shopping</strong></td><td>Records real in-store behaviour and evaluates trade-marketing effectiveness at the point of sale.</td><td>In-store teen shoppers at retail hubs.</td></tr>
+          <tr><td><strong>5. F2F intercepts &amp; online surveys</strong></td><td>Delivers statistically significant, representative data while ensuring legal and ethical compliance for minors through parental consent.</td><td><strong>N = 500&ndash;800 teenagers</strong>, strict quota sampling: 50% HCMC / Hanoi, 50% secondary / high school, 50% male / female.</td></tr>
+          <tr><td><strong>6. Advanced statistical analytics</strong></td><td>Descriptive statistics &amp; ANOVA for demographic variance; <strong>Key Driver Analysis</strong> to isolate which 4P element (idol vs. jelly texture) statistically drives purchase; <strong>Penalty Analysis</strong> to quantify the barriers causing share loss.</td><td>Applied to the full quantitative dataset.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="gal g3 reveal" style="margin-top:1.6rem;">
+      <div class="shot"><img src="../assets/img/gcomm-p-06.jpg" alt="Mixed-method design"><div class="cap">Three-phase mixed-method design.</div></div>
+      <div class="shot"><img src="../assets/img/gcomm-p-08.jpg" alt="Qualitative methodologies"><div class="cap">Customer listening &mdash; qualitative methodologies.</div></div>
+      <div class="shot"><img src="../assets/img/gcomm-p-09.jpg" alt="Quantitative methodologies"><div class="cap">Performance measurement &mdash; quantitative methodologies.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXECUTION -->
+<section class="band band-green">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow green">Execution blueprint</span>
+      <h2 class="section-title">Six and a half weeks, five phases</h2>
+    </div>
+
+    <div class="step-row reveal" style="margin-top:2.2rem;">
+      <div class="step"><div class="sn">Phase 0 &middot; 1 week</div><div class="st">Preparation</div><div class="sd">Align on brief, finalise proposals, secure client approval.</div></div>
+      <div class="step"><div class="sn">Phase 1 &middot; 3 days</div><div class="st">Situation Overview</div><div class="sd">Desk research and retail data synthesis to build the brand and competitor landscape.</div></div>
+      <div class="step"><div class="sn">Phase 2 &middot; 2 weeks</div><div class="st">Customer Listening</div><div class="sd">Buzzmetrics analysis, dyadic interviews and mystery-shopper observation.</div></div>
+      <div class="step"><div class="sn">Phase 3 &middot; 2 weeks</div><div class="st">Performance Measurement</div><div class="sd">Quota-controlled surveys of 500&ndash;800 teens; KDA and Penalty analysis.</div></div>
+      <div class="step"><div class="sn">Phase 4 &middot; 1 week</div><div class="st">Reporting</div><div class="sd">Synthesise findings into actionable strategic recommendations.</div></div>
+    </div>
+
+    <div class="gal g2 reveal" style="margin-top:2.2rem;">
+      <div class="shot"><img src="../assets/img/gcomm-p-10.jpg" alt="Execution blueprint"><div class="cap">The full research plan matrix.</div></div>
+      <div class="shot"><img src="../assets/img/gcomm-p-11.jpg" alt="Dyadic interview framework"><div class="cap">Research demonstration &mdash; a sample dyadic discussion guide exploring shopper/consumer friction and campaign resonance.</div></div>
+    </div>
+
+    <div class="quote reveal" style="margin-top:2.2rem;">
+      &ldquo;If LOF Malto and Milo were classmates, how would you describe their different personalities and styles?&rdquo;
+      &mdash; one of the projective questions I wrote into the dyadic guide. Teens will not describe brand
+      positioning in brand language; they will describe a person.
+    </div>
+  </div>
+</section>
+
+<!-- LEARNINGS -->
+<section class="band">
+  <div class="wrap-narrow">
+    <div class="reveal">
+      <span class="eyebrow yellow">What I took from it</span>
+      <h2 class="section-title">Research is a budget decision before it is a method decision</h2>
+      <ul class="tick" style="margin-top:1.2rem;">
+        <li><strong>Methodology beyond the survey.</strong> Until this brief, my research reflex was quantitative. Building this pushed me into social listening, text mining, qualitative dyads, observation and situational simulation &mdash; and into knowing when each one is the cheaper answer.</li>
+        <li><strong>The shopper is not the consumer.</strong> Designing parent-teen dyads forced me to separate who decides from who drinks &mdash; the single most useful distinction in this category.</li>
+        <li><strong>Ethics as a design constraint.</strong> Researching minors means parental consent, quota control and a fieldwork plan that a legal team can sign off on. My law background made this the easy part.</li>
+        <li><strong>Analysis chosen before data collection.</strong> Committing to KDA and Penalty Analysis up front determined how the questionnaire had to be structured &mdash; not the other way around.</li>
+      </ul>
+
+      <div class="cta-row">
+        <a class="btn-x primary" href="../assets/docs/gcomm-lof-malto.pdf" target="_blank">&#128196; Full proposal (PDF)</a>
+        <a class="btn-x ghost" href="../projects.html">All projects</a>
+      </div>
+    </div>
+
+    <div class="nextprev">
+      <a class="np" href="entrancix.html"><div class="npk">&larr; Previous</div><div class="npv">ENTRANCIX &mdash; ULAW Startup Competition</div></a>
+      <a class="np" href="youtube-psychology.html" style="text-align:right;"><div class="npk">Next &rarr;</div><div class="npv">Psychology Simplified &mdash; Channel Analysis</div></a>
+    </div>
+  </div>
+</section>
+```

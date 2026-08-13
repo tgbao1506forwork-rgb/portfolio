@@ -1,0 +1,61 @@
+---
+title: "Marketing Arena 2025 — Cetaphil & SMAZE 25 x PNJ"
+pagetitle: "Marketing Arena 2025 | Thai Gia Bao"
+description-meta: "Two strategic planner briefs: a Gen Z skincare big idea for Cetaphil and a 5B VND integrated jewellery campaign for PNJ."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
+      <span class="eyebrow" style="margin-top:.9rem;">Strategic Planner &middot; 2025</span>
+      <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);">Marketing Arena 2025 &amp; SMAZE 25</h1>
+      <p class="section-sub">Two competitive briefs in the same year, both as strategic planner: one skincare, one
+      jewellery. Both came down to finding the emotional truth underneath a purely functional category.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="cards c2" style="align-items:start;">
+
+      <div class="card-x reveal d1">
+        <span class="eyebrow">Marketing Arena 2025</span>
+        <h3 style="font-size:1.2rem;margin-top:.8rem;">Cetaphil Gentle Exfoliating SA</h3>
+        <ul class="tick" style="margin-top:.9rem;">
+          <li><strong>Task:</strong> Strategic Planner.</li>
+          <li><strong>Insight work:</strong> Dug into Gen Z&rsquo;s oily and acne-prone skin pain points &mdash; the anxiety of choosing wrong, the reliance on reference groups, and the self-image damage of visible breakouts.</li>
+          <li><strong>Big idea:</strong> <span class="hl">&ldquo;Don&rsquo;t rush, understand your skin&rdquo;</span> &mdash; positioning patience as the actual active ingredient.</li>
+          <li><strong>Target:</strong> 4,000 new purchases per month.</li>
+          <li><strong>Skills gained:</strong> Consumer insight, IMC planning, creative strategy.</li>
+        </ul>
+        <div class="shot" style="margin-top:1.2rem;"><img src="../assets/img/marketing-arena.png" alt="Cetaphil customer understanding"><div class="cap">Customer understanding &mdash; demographics, media behaviour, skincare behaviour, psychology and purchase behaviour.</div></div>
+      </div>
+
+      <div class="card-x reveal d2">
+        <span class="eyebrow yellow">SMAZE 25 &times; PNJ</span>
+        <h3 style="font-size:1.2rem;margin-top:.8rem;">&ldquo;Refinia&rdquo; &mdash; a gemstone collection for Gen Z</h3>
+        <ul class="tick y" style="margin-top:.9rem;">
+          <li><strong>Insight:</strong> Gen Z buys jewellery for inner meaning and self-expression, not status.</li>
+          <li><strong>Big idea:</strong> <span class="hl">&ldquo;Trace the light, shape the soul&rdquo;</span> &mdash; an energy-infused coloured gemstone collection mirroring Gen Z&rsquo;s journey of self-growth.</li>
+          <li><strong>Deployment:</strong> A two-stage plan &mdash; 2 months of awareness (2B VND) built on a 5-minute TVC, then 4 months of conversion (3B VND) via KOL storytelling with #PNJmyRefinia, retargeting, pop-up mini events and CRM.</li>
+          <li><strong>Budget:</strong> <strong>5 Billion VND</strong> allocated across an integrated campaign.</li>
+        </ul>
+        <div class="shot" style="margin-top:1.2rem;"><img src="../assets/img/smaze-pnj.png" alt="PNJ Refinia deployment plan"><div class="cap">Deployment plan &mdash; key messages, objectives, hooks, supporting tactics and budget split across awareness and conversion.</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="band band-soft">
+  <div class="wrap-narrow">
+    <div class="nextprev">
+      <a class="np" href="digitalize-labs.html"><div class="npk">&larr; Previous</div><div class="npv">Digitalize Labs &mdash; SV Startup VIII</div></a>
+      <a class="np" href="maggi.html" style="text-align:right;"><div class="npk">Next &rarr;</div><div class="npv">Maggi Peanut Oil &mdash; Academic Project</div></a>
+    </div>
+  </div>
+</section>
+```

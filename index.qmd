@@ -1,0 +1,210 @@
+---
+title: "About Me"
+pagetitle: "Thai Gia Bao | Data-Driven Marketing & Growth Strategy"
+description-meta: "Business Administration graduate (ULAW) combining legal thinking, data analytics and ESG to drive sustainable growth."
+---
+
+```{=html}
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-mesh"><span></span><span></span><span></span></div>
+  <div class="wrap">
+    <div class="hero-grid">
+
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Business Administration &middot; ULAW &middot; Class of 2026</span>
+        <h1>Thai <span class="grad-text">Gia Bao</span></h1>
+        <div class="cn-name">蔡嘉宝</div>
+        <div class="role-line" id="roleline" data-roles='["Data-Driven Marketer","Growth &amp; Strategic Planner","Consumer Insight Researcher","ESG &amp; Green Business Advocate"]'>
+          <span class="txt"></span><span class="cursor"></span>
+        </div>
+        <p class="lead-xl" style="margin-top:1.15rem;">
+          I turn a <strong>structured legal mindset</strong> into <strong>data-driven marketing</strong>. Legal thinking, a
+          business analytics toolkit and ESG knowledge combine into one working method &mdash; proven as
+          <strong>Champion of Click 2026</strong>, <strong>2nd Runner-up at the ULAW Startup Competition</strong>, and a research
+          paper presented at the <strong>MBIC 2026</strong> international conference, derived from a graduation thesis
+          <span class="hl">scored 9.5/10</span>.
+        </p>
+        <div class="cta-row">
+          <a class="btn-x primary" href="projects.html">Explore Projects</a>
+          <a class="btn-x green" href="education.html">Education &amp; Research</a>
+          <a class="btn-x ghost" href="mailto:tgbao1506.forwork@gmail.com">Get in touch</a>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat reveal d1"><div class="num"><span data-count="8.6" data-dec="1">0</span><span class="suf">/10</span></div><div class="lbl">Cumulative GPA (3.4/4.0)</div></div>
+          <div class="stat reveal d2"><div class="num"><span data-count="9.5" data-dec="1">0</span><span class="suf">/10</span></div><div class="lbl">Graduation thesis score</div></div>
+          <div class="stat reveal d3"><div class="num"><span data-count="2" data-dec="0">0</span></div><div class="lbl">Startup competition prizes</div></div>
+          <div class="stat reveal d4"><div class="num"><span data-count="720" data-dec="0">0</span><span class="suf">/990</span></div><div class="lbl">TOEIC Listening &amp; Reading</div></div>
+        </div>
+      </div>
+
+      <div class="hero-photo reveal d2">
+        <div class="frame"><img src="assets/img/hero-portrait.png" alt="Thai Gia Bao"></div>
+        <div class="float-chip a"><span class="dot"></span> Champion &middot; Click 2026</div>
+        <div class="float-chip b"><span class="dot"></span> MBIC 2026 Presenter</div>
+        <div class="float-chip c"><span class="dot"></span> RStudio &middot; SQL &middot; SPSS</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ POSITIONING ============ -->
+<section class="band band-soft">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;max-width:760px;margin-inline:auto;">
+      <span class="eyebrow green">Positioning</span>
+      <h2 class="section-title">Three disciplines, one operating system</h2>
+      <p class="section-sub" style="margin-inline:auto;">Most marketers pick one lane. My advantage is the overlap &mdash; the place where compliance, numbers and sustainability actually meet a business decision.</p>
+    </div>
+
+    <div class="cards c3" style="margin-top:3rem;">
+      <div class="card-x reveal d1">
+        <div class="card-ico">&#9878;</div>
+        <h3>Legal &amp; Structured Thinking</h3>
+        <p>Four years inside a law university taught me to read the fine print, map obligations and build arguments that survive scrutiny. In practice this means airtight briefs, compliant campaigns and contracts I am not afraid of.</p>
+      </div>
+      <div class="card-x reveal d2">
+        <div class="card-ico g">&#128202;</div>
+        <h3>Data-Driven Business Mindset</h3>
+        <p>Excel, RStudio, SQL, SPSS, SmartPLS and AMOS. I clean it, code it, model it &mdash; and more importantly, I listen to what the data is trying to say before deciding what the brand should do next.</p>
+      </div>
+      <div class="card-x reveal d3">
+        <div class="card-ico y">&#127807;</div>
+        <h3>ESG &amp; Green Growth</h3>
+        <p>Two years of climate-action organising and three research projects on green consumption. Sustainability is not a slide in my decks &mdash; it is the demand signal I keep finding at the bottom of the dataset.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT NARRATIVE ============ -->
+<section class="band">
+  <div class="wrap">
+    <div class="hero-grid" style="align-items:start;">
+      <div class="reveal">
+        <span class="eyebrow">About</span>
+        <h2 class="section-title">From legal reasoning to marketing decisions</h2>
+        <p class="lead-xl">
+          I started in a law-driven environment and moved deliberately toward data. The transfer was natural:
+          both disciplines demand evidence before conclusion. Today I work at the intersection of
+          <strong>&ldquo;how Marketing and Technology work together&rdquo;</strong>, using AI to remove the repetitive work so the
+          thinking gets the time it deserves.
+        </p>
+        <p class="lead-xl">
+          Across 3+ data-driven projects and 4 competitions I have consistently done the unglamorous part &mdash;
+          cleaning raw rows, coding variables, validating models &mdash; and then translated it into a story a
+          business team can act on. That combination is what I bring to a marketing floor.
+        </p>
+
+        <div class="callout-x g" style="margin-top:1.6rem;">
+          <h4>Career goals</h4>
+          <ul class="tick" style="margin:0;">
+            <li><strong>Short term (1&ndash;3 years):</strong> Management Trainee / Marketing Executive at an MNC, ideally in sustainable development and green consumption.</li>
+            <li><strong>Long term (5+ years):</strong> Marketing Manager / Strategic Planner, alongside an MBA.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <div class="shot" style="border-radius:22px;">
+          <img src="assets/img/about-portrait.png" alt="Thai Gia Bao portrait">
+        </div>
+        <div class="kpi-row" style="grid-template-columns:repeat(2,1fr);margin-top:1rem;">
+          <div class="kpi"><div class="k">4</div><div class="v">Competitions entered, 3 podium finishes</div></div>
+          <div class="kpi g"><div class="k">2</div><div class="v">Papers at international conferences (MBIC 2026, BDP-6)</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRY + SKILLS ============ -->
+<section class="band band-sky">
+  <div class="wrap">
+    <div class="hero-grid" style="align-items:start;">
+
+      <div class="reveal">
+        <span class="eyebrow">Focus</span>
+        <h2 class="section-title">Favourite industries</h2>
+        <p class="section-sub">Where my research, my competitions and my curiosity keep converging.</p>
+        <div class="cards c3" style="margin-top:1.8rem;gap:1rem;">
+          <div class="card-x" style="padding:1.2rem;text-align:center;">
+            <div class="card-ico" style="margin-inline:auto;">&#127978;</div>
+            <h3 style="font-size:.98rem;">Retail</h3>
+          </div>
+          <div class="card-x" style="padding:1.2rem;text-align:center;">
+            <div class="card-ico g" style="margin-inline:auto;">&#127811;</div>
+            <h3 style="font-size:.98rem;">Green FMCG</h3>
+          </div>
+          <div class="card-x" style="padding:1.2rem;text-align:center;">
+            <div class="card-ico y" style="margin-inline:auto;">&#129504;</div>
+            <h3 style="font-size:.98rem;">AI &amp; Technology</h3>
+          </div>
+        </div>
+        <div class="shot" style="margin-top:1.4rem;">
+          <img src="assets/img/fav-industry.png" alt="Favourite industries">
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <span class="eyebrow green">Toolkit</span>
+        <h2 class="section-title">Technical skills</h2>
+        <p class="section-sub">Rated by what I have actually shipped with, not by what I have installed.</p>
+
+        <div style="margin-top:1.6rem;">
+          <div class="bar-row"><div class="bar-top"><span>Excel &middot; data cleaning &amp; coding</span><span>Advanced</span></div><div class="bar"><span data-w="92"></span></div></div>
+          <div class="bar-row"><div class="bar-top"><span>SPSS &middot; SmartPLS &middot; AMOS (EFA, CFA, SEM)</span><span>Advanced</span></div><div class="bar"><span data-w="86"></span></div></div>
+          <div class="bar-row"><div class="bar-top"><span>RStudio &middot; ggplot2 &amp; reporting</span><span>Intermediate</span></div><div class="bar"><span data-w="72"></span></div></div>
+          <div class="bar-row"><div class="bar-top"><span>SQL &middot; querying &amp; preprocessing</span><span>Intermediate</span></div><div class="bar"><span data-w="66"></span></div></div>
+          <div class="bar-row"><div class="bar-top"><span>AI workflow automation (Apps Script, LLM APIs)</span><span>Advanced</span></div><div class="bar"><span data-w="88"></span></div></div>
+        </div>
+
+        <div class="chips" style="margin-top:1.6rem;">
+          <span class="chip">RStudio</span><span class="chip">SQL</span><span class="chip">Excel</span>
+          <span class="chip g">SPSS</span><span class="chip g">SmartPLS</span><span class="chip g">AMOS</span>
+          <span class="chip y">ChatGPT</span><span class="chip y">Claude</span><span class="chip y">Gemini</span>
+          <span class="chip y">NotebookLM</span><span class="chip y">Gamma</span>
+          <span class="chip">Canva</span><span class="chip">Google Workspace</span><span class="chip">Microsoft 365</span>
+        </div>
+
+        <div class="shot" style="margin-top:1.4rem;">
+          <img src="assets/img/tech-skills.png" alt="Technical skills">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI IN PRACTICE ============ -->
+<section class="band">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;max-width:760px;margin-inline:auto;">
+      <span class="eyebrow yellow">AI in practice</span>
+      <h2 class="section-title">Not prompts &mdash; systems</h2>
+      <p class="section-sub" style="margin-inline:auto;">Four things I actually built and used, rather than tools I merely tried. Together they cut roughly <strong>70%</strong> of the repetitive load off my research and project work.</p>
+    </div>
+
+    <div class="gal g2" style="margin-top:3rem;">
+      <div class="shot reveal d1"><img src="assets/img/ai-dashboard.png" alt="AI-powered time management dashboard"><div class="cap">Built AI-powered time-management dashboards &mdash; 7 major tasks, 41 sub-tasks, live deadline &amp; overdue tracking across 8 parallel projects.</div></div>
+      <div class="shot reveal d2"><img src="assets/img/ai-rstudio.png" alt="RStudio and SQL code generated with AI"><div class="cap">Used AI to generate RStudio &amp; SQL code for data management and analytics &mdash; from query to ggplot2 chart.</div></div>
+      <div class="shot reveal d3"><img src="assets/img/ai-content-1.png" alt="AI content planning system"><div class="cap">Content-planning sheet with tone-of-voice guardrails feeding an automated generation pipeline.</div></div>
+      <div class="shot reveal d4"><img src="assets/img/ai-content-2.png" alt="Apps Script content automation"><div class="cap">Google Apps Script + Gemini API: on-edit triggers that produce on-demand copy and auto-designed images.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="band tight band-green">
+  <div class="wrap-narrow reveal" style="text-align:center;">
+    <h2 class="section-title" style="margin-bottom:.4rem;">Curious about the work behind the numbers?</h2>
+    <p class="section-sub" style="margin-inline:auto;">Eight projects &mdash; startup ventures, agency-grade research proposals, IMC plans and a real sales campaign.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn-x primary" href="projects.html">See Projects &amp; Competitions</a>
+      <a class="btn-x ghost" href="contact.html">Contact me</a>
+    </div>
+  </div>
+</section>
+```

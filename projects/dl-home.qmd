@@ -1,0 +1,66 @@
+---
+title: "DL HOME — Champion, Click 2026"
+pagetitle: "DL HOME — Champion of Click 2026 | Thai Gia Bao"
+description-meta: "Marketing Lead on DL HOME, champion of the Click 2026 Breakthrough Startup Competition."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
+      <span class="eyebrow yellow" style="margin-top:.9rem;">Champion &middot; Click 2026 Breakthrough Startup Competition</span>
+      <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);">DL HOME</h1>
+      <p class="section-sub">Marketing Lead. Co-developed the venture from a raw brainstorming session into a
+      functioning, scalable software prototype &mdash; and won.</p>
+      <div class="kpi-row" style="max-width:700px;">
+        <div class="kpi y"><div class="k">#1</div><div class="v">Champion, Click 2026</div></div>
+        <div class="kpi"><div class="k">3.000.000<span style="font-size:.9rem;"> VND</span></div><div class="v">Prize awarded</div></div>
+        <div class="kpi g"><div class="k">Marketing</div><div class="v">Lead role on the founding team</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="pd-hero">
+      <div class="reveal">
+        <h2 class="section-title" style="font-size:1.8rem;">What I owned</h2>
+        <ul class="tick">
+          <li><strong>Whiteboard to prototype.</strong> Co-developed the venture from a raw brainstorming session into a functioning, scalable software prototype &mdash; and learned the basics of product development in the process.</li>
+          <li><strong>Data-driven positioning.</strong> Directed comprehensive market research to study real customer problems, then used those findings to shape the brand strategy rather than decorating it afterwards.</li>
+          <li><strong>Financial structure.</strong> Engineered <strong>TAM-SAM-SOM</strong> frameworks and a <strong>Bass Diffusion</strong> model to mathematically project adoption metrics and validate financial scalability.</li>
+        </ul>
+        <div class="pd-facts">
+          <div class="fact"><div class="fk">Role</div><div class="fv">Marketing Lead</div></div>
+          <div class="fact"><div class="fk">Result</div><div class="fv">Champion (1st place)</div></div>
+          <div class="fact"><div class="fk">Focus</div><div class="fv">Market sizing &amp; brand strategy</div></div>
+          <div class="fact"><div class="fk">Team</div><div class="fv">4 co-founders</div></div>
+        </div>
+      </div>
+      <div class="reveal d2">
+        <div class="shot"><img src="../assets/img/click-2.png" alt="DL HOME at Click 2026"><div class="cap">Click 2026 &mdash; the winning team.</div></div>
+        <div class="shot" style="margin-top:1rem;"><img src="../assets/img/click-1.jpg" alt="Click 2026 champion trophy"><div class="cap">Champion &mdash; Click 2026 Breakthrough Startup Competition.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-yellow">
+  <div class="wrap-narrow">
+    <div class="quote reveal">
+      &ldquo;Click 2026 shattered my idealistic marketing mindset and forced me to look reality in the eye. I realised a
+      million-dollar idea means absolutely nothing without the discipline to execute the smallest details &mdash;
+      cleaning raw data rows, building an MVP, optimising ground-level touchpoints.
+      <strong>The ultimate shift: to achieve something legendary, you must think big, but execute small.</strong>
+      This venture permanently transformed me from a poetic dreamer into a high-execution, data-driven marketer
+      who lets results do the talking.&rdquo;
+    </div>
+    <div class="nextprev">
+      <a class="np" href="../projects.html"><div class="npk">&larr; Back</div><div class="npv">All projects</div></a>
+      <a class="np" href="entrancix.html" style="text-align:right;"><div class="npk">Next &rarr;</div><div class="npv">ENTRANCIX &mdash; ULAW Startup Competition</div></a>
+    </div>
+  </div>
+</section>
+```

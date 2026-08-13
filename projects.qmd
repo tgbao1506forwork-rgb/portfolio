@@ -1,0 +1,168 @@
+---
+title: "Projects & Competitions"
+pagetitle: "Projects & Competitions | Thai Gia Bao"
+description-meta: "Eight projects: startup ventures, agency research proposals, IMC plans, content strategy analysis and a live sales campaign."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">02 &mdash; Applied Work</span>
+      <h1 class="section-title" style="font-size:clamp(2.1rem,4.4vw,3.3rem);">Projects &amp; Competitions</h1>
+      <p class="section-sub">Eight cases across startup building, agency-grade research, integrated marketing
+      communications and hands-on sales. Two competition wins, one national semifinal, and two commissioned
+      research pieces &mdash; each one links to a full breakdown.</p>
+      <div class="kpi-row" style="max-width:760px;">
+        <div class="kpi"><div class="k"><span data-count="8" data-dec="0">0</span></div><div class="v">Documented projects</div></div>
+        <div class="kpi g"><div class="k"><span data-count="3" data-dec="0">0</span></div><div class="v">Competition podium finishes</div></div>
+        <div class="kpi y"><div class="k">143<span style="font-size:1rem;">%</span></div><div class="v">Revenue vs. target, MIMI Food</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+
+    <div class="filters reveal">
+      <button class="filter-btn on" data-f="all">All projects</button>
+      <button class="filter-btn" data-f="startup">Startup &amp; Venture</button>
+      <button class="filter-btn" data-f="research">Research &amp; Insight</button>
+      <button class="filter-btn" data-f="imc">Brand &amp; IMC</button>
+      <button class="filter-btn" data-f="sales">Sales &amp; Trade</button>
+    </div>
+
+    <div class="proj-grid">
+
+      <!-- DL HOME -->
+      <div class="proj-item reveal d1" data-cat="startup imc">
+        <a class="proj" href="projects/dl-home.html">
+          <div class="proj-thumb">
+            <span class="ribbon gold">Champion</span>
+            <img src="assets/img/click-1.jpg" alt="DL HOME - Click 2026 Champion"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <h3>DL HOME &mdash; Champion, Click 2026 Breakthrough Startup Competition</h3>
+            <p>Marketing Lead. From a whiteboard brainstorm to a functioning software prototype, with TAM-SAM-SOM sizing and a Bass Diffusion adoption model behind the pitch.</p>
+            <div class="proj-meta"><span class="tag">Marketing Lead</span><span class="tag g">Market sizing</span><span class="tag y">Brand strategy</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- ENTRANCIX -->
+      <div class="proj-item reveal d2" data-cat="startup imc">
+        <a class="proj" href="projects/entrancix.html">
+          <div class="proj-thumb">
+            <span class="ribbon blue">2nd Runner-up</span>
+            <img src="assets/img/entrancix-2.png" alt="ENTRANCIX - ULAW Startup Competition"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <h3>ENTRANCIX &mdash; 2nd Runner-up, ULAW Startup Competition</h3>
+            <p>Marketing Lead on an AI-powered document &amp; compliance platform for construction. A 6-month GTM plan, ATL/BTL execution and a 1.84B VND fundraising structure.</p>
+            <div class="proj-meta"><span class="tag">Go-to-market</span><span class="tag g">B2B</span><span class="tag y">Legal-Tech</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- LOF MALTO (NEW) -->
+      <div class="proj-item reveal d3" data-cat="research imc">
+        <a class="proj" href="projects/lof-malto.html">
+          <div class="proj-thumb">
+            <span class="ribbon new">New</span>
+            <img src="assets/img/gcomm-p-01.jpg" alt="LOF Malto research proposal for GCOMM"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <h3>LOF MALTO &mdash; Comprehensive Research Proposal for GCOMM</h3>
+            <p>A full mixed-method research architecture for a teen beverage brand challenging Milo: brand health, campaign effectiveness and cross-category expansion, in 6.5 weeks.</p>
+            <div class="proj-meta"><span class="tag">Agency assignment</span><span class="tag g">Mixed-method</span><span class="tag y">FMCG</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- YOUTUBE (NEW) -->
+      <div class="proj-item reveal d1" data-cat="research imc">
+        <a class="proj" href="projects/youtube-psychology.html">
+          <div class="proj-thumb">
+            <span class="ribbon new">New</span>
+            <img src="assets/img/yt-2.png" alt="Psychology Simplified YouTube channel analysis"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <h3>PSYCHOLOGY SIMPLIFIED &mdash; YouTube Channel &amp; Content Strategy Analysis</h3>
+            <p>Deconstructed a 274K-subscriber channel: audience, winning format, thumbnail grammar, three competitors &mdash; then proposed 10 content ideas backed by Google Trends data.</p>
+            <div class="proj-meta"><span class="tag">Content strategy</span><span class="tag g">Trend analysis</span><span class="tag y">RStudio charts</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- DIGITALIZE LABS -->
+      <div class="proj-item reveal d2" data-cat="startup">
+        <a class="proj" href="projects/digitalize-labs.html">
+          <div class="proj-thumb">
+            <span class="ribbon green">Top 5 ULAW &middot; National</span>
+            <img src="assets/img/digitalize-labs.png" alt="Digitalize Labs - DL Solution"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <h3>DIGITALIZE LABS &mdash; National Semifinalist, SV Startup VIII</h3>
+            <p>AI for legal-document digitisation. Big idea: &ldquo;Awakening Digital Heritage&rdquo;. Owned marketing, communications and the business/finance model for a METS/ALTO XML niche.</p>
+            <div class="proj-meta"><span class="tag">AI product</span><span class="tag g">B2B/B2C</span><span class="tag y">PLC roadmap</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- MARKETING ARENA -->
+      <div class="proj-item reveal d3" data-cat="imc">
+        <a class="proj" href="projects/marketing-arena.html">
+          <div class="proj-thumb">
+            <img src="assets/img/marketing-arena.png" alt="Marketing Arena 2025"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <h3>MARKETING ARENA 2025 &mdash; Cetaphil &amp; SMAZE 25 x PNJ</h3>
+            <p>Two strategic-planner briefs: a Gen Z skincare big idea for Cetaphil, and a 5B VND integrated jewellery campaign concept for PNJ.</p>
+            <div class="proj-meta"><span class="tag">Strategic planner</span><span class="tag g">Consumer insight</span><span class="tag y">IMC</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- MAGGI -->
+      <div class="proj-item reveal d1" data-cat="imc">
+        <a class="proj" href="projects/maggi.html">
+          <div class="proj-thumb">
+            <span class="ribbon gold">Scored 10/10</span>
+            <img src="assets/img/maggi.png" alt="Maggi Peanut Oil academic project"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <h3>MAGGI PEANUT OIL &mdash; Marketing Management Academic Project</h3>
+            <p>A product-extension plan for Nestl&eacute;&rsquo;s Maggi: SWOT, Porter&rsquo;s 5 Forces and 4Ps translated into a 3-phase IMC campaign with a budget that had to add up.</p>
+            <div class="proj-meta"><span class="tag">FMCG</span><span class="tag g">4Ps &amp; pricing</span><span class="tag y">Budgeting</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- MIMI FOOD -->
+      <div class="proj-item reveal d2" data-cat="sales imc">
+        <a class="proj" href="projects/mimi-food.html">
+          <div class="proj-thumb">
+            <span class="ribbon green">143% of target</span>
+            <img src="assets/img/mimi-1.png" alt="MIMI Food sales management project"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <h3>MIMI FOOD &mdash; Sales Management &amp; Distribution Channel</h3>
+            <p>A real F&amp;B campaign: 15,100 Fanpage views with zero ad spend in 20 days, O2O activation on campus, and 10,017,950 VND revenue in three weeks.</p>
+            <div class="proj-meta"><span class="tag">Channel manager</span><span class="tag g">O2O</span><span class="tag y">Zero-cost growth</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+```

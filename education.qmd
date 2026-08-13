@@ -1,0 +1,204 @@
+---
+title: "Education & Research"
+pagetitle: "Education & Research | Thai Gia Bao"
+description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outstanding Student of the Entire Course, graduation thesis 9.5/10 and three research projects."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">01 &mdash; Academic Foundation</span>
+      <h1 class="section-title" style="font-size:clamp(2.1rem,4.4vw,3.3rem);">Education &amp; Research</h1>
+      <p class="section-sub">Four years at Ho Chi Minh City University of Law, a full academic scholarship, an
+      <strong>Outstanding Student of the Entire Course</strong> commendation, and three research projects that took
+      me from a course assignment to an international conference stage.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEGREE ============ -->
+<section class="band">
+  <div class="wrap">
+    <div class="hero-grid" style="align-items:start;">
+
+      <div class="reveal">
+        <span class="eyebrow green">Degree</span>
+        <h2 class="section-title">Bachelor of Business Administration</h2>
+        <p class="section-sub"><strong>Ho Chi Minh City University of Law (ULAW)</strong> &middot; 10/2022 &ndash; 8/2026</p>
+
+        <div class="kpi-row">
+          <div class="kpi"><div class="k"><span data-count="8.6" data-dec="1">0</span></div><div class="v">Cumulative GPA / 10</div></div>
+          <div class="kpi g"><div class="k"><span data-count="3.4" data-dec="1">0</span></div><div class="v">GPA / 4.0 scale</div></div>
+          <div class="kpi y"><div class="k"><span data-count="4" data-dec="0">0</span>/8</div><div class="v">Semesters with encouragement scholarship</div></div>
+        </div>
+
+        <div class="callout-x" style="margin-top:.6rem;">
+          <h4>Scholarships</h4>
+          <ul class="tick" style="margin:0;">
+            <li><strong>Full academic scholarship</strong> sponsored by Dr. Le Thanh Phuong.</li>
+            <li><strong>ULAW Academic Encouragement Scholarship</strong> in 4 out of 8 semesters.</li>
+          </ul>
+        </div>
+
+        <div class="callout-x y" style="margin-top:1rem;">
+          <h4>Languages</h4>
+          <ul class="tick y" style="margin:0;">
+            <li><strong>English</strong> &mdash; TOEIC 720/990 (Listening 410 &middot; Reading 310); IELTS in progress.</li>
+            <li><strong>Chinese</strong> &mdash; HSK 4/6 in progress.</li>
+            <li><strong>Vietnamese</strong> &mdash; Native.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <div class="callout-x g">
+          <h4>Selected course results</h4>
+          <div class="tbl-wrap" style="margin-top:.8rem;box-shadow:none;">
+            <table class="x">
+              <thead><tr><th>Course</th><th style="width:96px;">Score</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Consumer Behavior Analysis</strong></td><td><strong>10.0</strong></td></tr>
+                <tr><td>Statistics for Business</td><td>9.5</td></tr>
+                <tr><td>Principles of Marketing</td><td>9.0</td></tr>
+                <tr><td>Marketing Management</td><td>9.0</td></tr>
+                <tr><td>Project Management</td><td>9.0</td></tr>
+                <tr><td>Probability &amp; Statistics</td><td>9.0</td></tr>
+                <tr><td>Econometrics</td><td>9.0</td></tr>
+                <tr><td>Sales Management</td><td>8.5</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:.82rem;color:var(--muted);margin:.9rem 0 0;">A marketing core built on a statistics core &mdash; which is why the research below could go quantitative from day one.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CREDENTIALS ============ -->
+<section class="band band-yellow">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;max-width:760px;margin-inline:auto;">
+      <span class="eyebrow yellow">Credentials</span>
+      <h2 class="section-title">Awards, diploma &amp; official records</h2>
+      <p class="section-sub" style="margin-inline:auto;">Click any document to view it full size.</p>
+    </div>
+
+    <div class="gal g2" style="margin-top:3rem;">
+      <div class="shot reveal d1">
+        <img src="assets/img/award-excellent-student.png" alt="Certificate of Merit - Outstanding Student of the Entire Course">
+        <div class="cap"><strong>Certificate of Merit &mdash; Outstanding Student of the Entire Course</strong>, awarded by Ho Chi Minh City University of Law for sustained academic excellence across all four years.</div>
+      </div>
+      <div class="shot reveal d2">
+        <img src="assets/img/diploma.png" alt="Bachelor's degree diploma">
+        <div class="cap"><strong>Bachelor&rsquo;s Degree in Business Administration</strong> &mdash; Ho Chi Minh City University of Law.</div>
+      </div>
+    </div>
+
+    <div class="gal g3" style="margin-top:1rem;">
+      <div class="shot reveal d1"><img src="assets/img/transcript-1.png" alt="Academic transcript page 1"><div class="cap">Official academic transcript &mdash; page 1.</div></div>
+      <div class="shot reveal d2"><img src="assets/img/transcript-2.png" alt="Academic transcript page 2"><div class="cap">Official academic transcript &mdash; page 2.</div></div>
+      <div class="shot reveal d3"><img src="assets/img/toeic.png" alt="TOEIC certificate"><div class="cap">TOEIC Listening &amp; Reading &mdash; 720/990 (valid to 12/2027).</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THESIS ============ -->
+<section class="band">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Graduation thesis &middot; scored 9.5/10 (A)</span>
+      <h2 class="section-title" style="max-width:26ch;">Examining factors affecting trust in Generative AI recommendations and influencing green consumption among Gen Z in Vietnam</h2>
+    </div>
+
+    <div class="hero-grid" style="align-items:start;margin-top:2rem;">
+      <div class="reveal">
+        <div class="kpi-row" style="margin-top:0;">
+          <div class="kpi"><div class="k"><span data-count="9.5" data-dec="1">0</span>/10</div><div class="v">Defence score (A)</div></div>
+          <div class="kpi g"><div class="k"><span data-count="2" data-dec="0">0</span></div><div class="v">International conference papers</div></div>
+          <div class="kpi y"><div class="k"><span data-count="6" data-dec="0">0</span> mo</div><div class="v">Self-managed project timeline</div></div>
+        </div>
+
+        <ul class="tick" style="margin-top:1.4rem;">
+          <li><strong>Strategic research &amp; problem solving.</strong> Formulated a precise consumer-behaviour framework and turned complex behavioural patterns into clear, data-backed findings.</li>
+          <li><strong>Project ownership.</strong> Managed my own 6-month timeline and met every milestone ahead of the international conference deadlines.</li>
+          <li><strong>AI &amp; workflow automation.</strong> Used AI for literature structuring, reference management, translation and data synthesis &mdash; lifting overall research productivity by roughly <strong>70%</strong>.</li>
+          <li><strong>Advanced data analytics.</strong> Excel, SQL and RStudio for preprocessing, cleaning and querying; SPSS, SmartPLS and AMOS for EFA, CFA and Structural Equation Modeling to validate the trust-adoption paths.</li>
+          <li><strong>Applied output.</strong> Practical implications for AI chatbot design and GEO/AEO optimisation strategies.</li>
+        </ul>
+
+        <div class="callout-x g" style="margin-top:1.4rem;">
+          <h4>Publication status</h4>
+          <p style="margin:0;font-size:.93rem;color:#33475B;">Presented and published at <strong>MBIC 2026</strong> (Management &amp; Business International Conference). A second derived paper is under review for <strong>BDP-6</strong>.</p>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn-x ghost" href="assets/docs/mbic-certificate.pdf" target="_blank">&#128196; MBIC 2026 certificate (PDF)</a>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <div class="gal g1" style="grid-template-columns:1fr;gap:1rem;">
+          <div class="shot"><img src="assets/img/mbic-presenter-1.jpg" alt="Presenting at MBIC 2026"><div class="cap">Presenting the derived paper at the MBIC 2026 conference.</div></div>
+          <div class="shot"><img src="assets/img/mbic-presenter-2.jpg" alt="MBIC 2026 conference"><div class="cap">MBIC 2026 &mdash; conference session.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH PROJECTS ============ -->
+<section class="band band-soft">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;max-width:760px;margin-inline:auto;">
+      <span class="eyebrow green">Research portfolio</span>
+      <h2 class="section-title">Two more studies before the thesis</h2>
+      <p class="section-sub" style="margin-inline:auto;">Both quantitative, both on Gen Z, both about how brands earn belief.</p>
+    </div>
+
+    <div class="cards c2" style="margin-top:3rem;align-items:start;">
+
+      <div class="card-x reveal d1">
+        <span class="eyebrow">Scientific Research 2024 &ndash; 2025</span>
+        <h3 style="font-size:1.14rem;margin-top:.9rem;">Evaluating factors affecting Electric Vehicle brand identification and their impact on youth in HCMC</h3>
+        <ul class="tick" style="margin-top:1rem;">
+          <li><strong>Sector:</strong> Brand identification &amp; two-wheeled electric vehicles.</li>
+          <li><strong>Achievement:</strong> Top 10 outstanding projects representing ULAW at the <strong>Eur&eacute;ka Award 2025</strong> (city level); under blind peer review at the Vietnam Journal of Legal Sciences.</li>
+          <li><strong>Execution:</strong> Large-scale quantitative study on <strong>394 Gen Z respondents</strong> using SPSS &amp; AMOS for EFA, CFA and SEM.</li>
+          <li><strong>Insight:</strong> Corporate Social Responsibility and Brand Credibility are the two forces that actually shape EV loyalty &mdash; leading to a proposed Net-Zero communication strategy for manufacturers.</li>
+        </ul>
+        <div class="cta-row" style="margin-top:1.2rem;">
+          <a class="btn-x ghost" href="assets/docs/scientific-research.pdf" target="_blank">&#128196; Full paper (PDF)</a>
+        </div>
+      </div>
+
+      <div class="card-x reveal d2">
+        <span class="eyebrow green">Consumer Behavior Research 2025 &middot; scored 10/10</span>
+        <h3 style="font-size:1.14rem;margin-top:.9rem;">The impact of Influencers on green-brand choice among youth in Ho Chi Minh City</h3>
+        <ul class="tick" style="margin-top:1rem;">
+          <li><strong>Achievement:</strong> A perfect <strong>10/10</strong> in the Consumer Behavior Research course.</li>
+          <li><strong>Execution:</strong> Cleaned, coded and analysed responses from <strong>123 young consumers</strong> in HCMC with Excel-based descriptive statistics.</li>
+          <li><strong>Framework:</strong> Approached the problem from two angles &mdash; behavioural psychology (awareness &rarr; attitude &rarr; behaviour) and communication (influencer content, imagery and style).</li>
+          <li><strong>Output:</strong> Two themes of practical implications, one for influencers and one for green brands, to convert Gen Z intent into a green choice.</li>
+        </ul>
+        <div class="shot" style="margin-top:1.2rem;"><img src="assets/img/research-influencer.png" alt="Influencer and green brand research"></div>
+      </div>
+
+    </div>
+
+    <div class="reveal" style="margin-top:2.4rem;">
+      <div class="callout-x">
+        <h4>Third study &mdash; methodology beyond the survey</h4>
+        <p style="margin:0;font-size:.94rem;color:#33475B;">
+          A comprehensive research proposal for <strong>LOF Malto</strong>, built as the final-round practical assignment for
+          <strong>GCOMM</strong>. It pushed my toolkit past quantitative work into social listening, text mining,
+          dyadic interviews, observation and situational simulation.
+          <a href="projects/lof-malto.html" style="font-weight:700;">Read the full case &rarr;</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+```

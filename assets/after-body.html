@@ -1,0 +1,132 @@
+<div id="sprog"></div>
+<div id="lbox"><span class="x">&times;</span><img alt="preview"></div>
+<button id="totop" aria-label="Back to top">&#8593;</button>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 1. Scroll reveal ---------- */
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal, .tl").forEach(function (el) { io.observe(el); });
+
+  /* ---------- 2. Animated counters ---------- */
+  var cio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target;
+      cio.unobserve(el);
+      var target = parseFloat(el.dataset.count);
+      var dec = parseInt(el.dataset.dec || "0", 10);
+      var t0 = null, dur = 1300;
+      function tick(ts) {
+        if (!t0) t0 = ts;
+        var p = Math.min((ts - t0) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = (target * eased).toFixed(dec);
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll("[data-count]").forEach(function (el) { cio.observe(el); });
+
+  /* ---------- 3. Progress bars ---------- */
+  var bio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      bio.unobserve(e.target);
+      e.target.style.width = e.target.dataset.w + "%";
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll(".bar span[data-w]").forEach(function (el) { bio.observe(el); });
+
+  /* ---------- 4. Typing role line ---------- */
+  var roleEl = document.getElementById("roleline");
+  if (roleEl) {
+    var roles = JSON.parse(roleEl.dataset.roles);
+    var ri = 0, ci = 0, del = false;
+    var out = roleEl.querySelector(".txt");
+    (function loop() {
+      var word = roles[ri];
+      out.textContent = word.slice(0, ci);
+      if (!del && ci < word.length) { ci++; setTimeout(loop, 55); }
+      else if (!del && ci === word.length) { del = true; setTimeout(loop, 1500); }
+      else if (del && ci > 0) { ci--; setTimeout(loop, 26); }
+      else { del = false; ri = (ri + 1) % roles.length; setTimeout(loop, 260); }
+    })();
+  }
+
+  /* ---------- 5. Card spotlight ---------- */
+  document.querySelectorAll(".card-x").forEach(function (c) {
+    c.addEventListener("mousemove", function (ev) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty("--mx", (ev.clientX - r.left) + "px");
+      c.style.setProperty("--my", (ev.clientY - r.top) + "px");
+    });
+  });
+
+  /* ---------- 6. Lightbox ---------- */
+  var lb = document.getElementById("lbox");
+  var lbImg = lb.querySelector("img");
+  document.querySelectorAll(".shot img, .zoomable").forEach(function (im) {
+    im.style.cursor = "zoom-in";
+    im.addEventListener("click", function () {
+      lbImg.src = im.currentSrc || im.src;
+      lb.classList.add("on");
+      document.body.style.overflow = "hidden";
+    });
+  });
+  function closeLb() { lb.classList.remove("on"); document.body.style.overflow = ""; }
+  lb.addEventListener("click", closeLb);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeLb(); });
+
+  /* ---------- 7. Scroll progress + sticky nav + back-to-top ---------- */
+  var sp = document.getElementById("sprog");
+  var tt = document.getElementById("totop");
+  var nb = document.querySelector(".navbar");
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var y = window.scrollY;
+    sp.style.width = (h > 0 ? (y / h) * 100 : 0) + "%";
+    tt.classList.toggle("on", y > 500);
+    if (nb) nb.classList.toggle("is-stuck", y > 10);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  tt.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+
+  /* ---------- 8. Project filter ---------- */
+  var fbtns = document.querySelectorAll(".filter-btn");
+  if (fbtns.length) {
+    fbtns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        fbtns.forEach(function (x) { x.classList.remove("on"); });
+        b.classList.add("on");
+        var k = b.dataset.f;
+        document.querySelectorAll(".proj-item").forEach(function (it) {
+          var show = (k === "all") || (it.dataset.cat || "").indexOf(k) > -1;
+          it.classList.toggle("hide", !show);
+        });
+      });
+    });
+  }
+
+  /* ---------- 9. Safety net: reveal everything if observers misfire ---------- */
+  setTimeout(function () {
+    document.querySelectorAll(".reveal:not(.in)").forEach(function (el) { el.classList.add("in"); });
+  }, 3500);
+
+  /* ---------- 10. Hero parallax (subtle) ---------- */
+  var mesh = document.querySelector(".hero-mesh");
+  if (mesh && window.matchMedia("(min-width: 900px)").matches) {
+    window.addEventListener("scroll", function () {
+      mesh.style.transform = "translateY(" + (window.scrollY * 0.18) + "px)";
+    }, { passive: true });
+  }
+})();
+</script>

@@ -1,0 +1,56 @@
+---
+title: "Maggi Peanut Oil — Marketing Management Academic Project"
+pagetitle: "Maggi Peanut Oil Project | Thai Gia Bao"
+description-meta: "A 10/10 product-extension plan for Nestlé's Maggi: SWOT, Porter's 5 Forces and 4Ps turned into a 3-phase IMC campaign."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
+      <span class="eyebrow yellow" style="margin-top:.9rem;">Scored 10/10 &middot; Marketing Management</span>
+      <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);">MAGGI PEANUT OIL (Nestl&eacute;)</h1>
+      <p class="section-sub">A full product-extension plan for a 90-year-old FMCG brand under pressure from
+      Chinsu, Knorr and Vedan &mdash; with a budget that had to survive scrutiny.</p>
+      <div class="kpi-row" style="max-width:760px;">
+        <div class="kpi y"><div class="k">10<span style="font-size:1rem;">/10</span></div><div class="v">Project score</div></div>
+        <div class="kpi"><div class="k">1.9M<span style="font-size:.9rem;"> tons</span></div><div class="v">Market demand projection analysed</div></div>
+        <div class="kpi g"><div class="k">3</div><div class="v">IMC campaign phases budgeted</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="pd-hero">
+      <div class="reveal">
+        <h2 class="section-title" style="font-size:1.8rem;">The work</h2>
+        <ul class="tick">
+          <li><strong>Task:</strong> Market research, customer research and IMC planning.</li>
+          <li><strong>Execution:</strong> Formulated the 4Ps, pricing and budget. Big idea &mdash; <span class="hl">&ldquo;Maggi Peanut Oil: healthy everyday, healthy long-term&rdquo;</span>.</li>
+          <li><strong>Diagnosis:</strong> Maggi has 90+ years in Vietnam and distribution across both GT and MT, but a narrow, easily-substituted product range and marketing/R&amp;D costs at 10&ndash;30% of revenue &mdash; against Masan holding roughly 50% of modern retail share.</li>
+          <li><strong>Strategy:</strong> Short term, widen the portfolio and exploit regional Vietnamese flavour heritage. Medium term, enter new segments to rebuild category leadership. Long term, reposition toward Gen Y and Gen Z and build a user community rather than chasing individual buyers.</li>
+        </ul>
+        <div class="callout-x y" style="margin-top:1.4rem;">
+          <h4>What I learned</h4>
+          <p style="margin:0;font-size:.95rem;color:#33475B;">How to translate academic macro/micro frameworks &mdash; SWOT, Porter&rsquo;s 5 Forces, 4Ps &mdash; into a practical product-development strategy. Most importantly, <strong>how to think about budget in marketing</strong>: personally planning and allocating spend across a 3-phase IMC campaign (OOH, TVCs, TikTok Ads) taught me to balance a creative big idea against cost feasibility.</p>
+        </div>
+      </div>
+      <div class="reveal d2">
+        <div class="shot"><img src="../assets/img/maggi.png" alt="Maggi SWOT analysis and market overview"><div class="cap">SWOT analysis and market overview from the submitted deck.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-soft">
+  <div class="wrap-narrow">
+    <div class="nextprev">
+      <a class="np" href="marketing-arena.html"><div class="npk">&larr; Previous</div><div class="npv">Marketing Arena 2025</div></a>
+      <a class="np" href="mimi-food.html" style="text-align:right;"><div class="npk">Next &rarr;</div><div class="npv">MIMI Food &mdash; Sales Management</div></a>
+    </div>
+  </div>
+</section>
+```

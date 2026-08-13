@@ -1,0 +1,76 @@
+---
+title: "Contact"
+pagetitle: "Contact | Thai Gia Bao"
+description-meta: "Get in touch with Thai Gia Bao — email, phone, LinkedIn, based in Thu Duc, Ho Chi Minh City."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">04 &mdash; Let&rsquo;s talk</span>
+      <h1 class="section-title" style="font-size:clamp(2.1rem,4.4vw,3.3rem);">Contact me via</h1>
+      <p class="section-sub">Open to Management Trainee and Marketing Executive roles &mdash; particularly in retail,
+      green FMCG, and companies building at the edge of marketing and technology. I usually reply within a day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="hero-grid" style="align-items:center;">
+
+      <div class="reveal">
+        <div class="ct-grid" style="grid-template-columns:1fr;">
+          <a class="ct" href="mailto:tgbao1506.forwork@gmail.com">
+            <div class="ci">&#9993;</div>
+            <div><div class="ck">Email</div><div class="cv">tgbao1506.forwork@gmail.com</div></div>
+          </a>
+          <a class="ct" href="tel:+84866630344">
+            <div class="ci">&#128222;</div>
+            <div><div class="ck">Phone</div><div class="cv">(+84) 086 663 0344</div></div>
+          </a>
+          <a class="ct" href="https://www.linkedin.com/in/gb1506" target="_blank">
+            <div class="ci">&#128188;</div>
+            <div><div class="ck">LinkedIn</div><div class="cv">linkedin.com/in/gb1506</div></div>
+          </a>
+          <div class="ct" style="cursor:default;">
+            <div class="ci">&#128205;</div>
+            <div><div class="ck">Location</div><div class="cv">Hiep Binh Chanh, Thu Duc, Ho Chi Minh City</div></div>
+          </div>
+        </div>
+
+        <div class="callout-x g" style="margin-top:1.4rem;">
+          <h4>Currently looking for</h4>
+          <ul class="tick" style="margin:0;">
+            <li><strong>Management Trainee</strong> or <strong>Marketing Executive</strong> at an MNC.</li>
+            <li>Teams working on <strong>sustainable development</strong> and <strong>green consumption</strong>.</li>
+            <li>Roles where <strong>data analysis</strong> and <strong>brand strategy</strong> sit in the same job description.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <div class="hero-photo" style="max-width:420px;margin-inline:auto;">
+          <div class="frame"><img src="assets/img/cover-1.jpg" alt="Thai Gia Bao"></div>
+          <div class="float-chip a"><span class="dot"></span> Open to work</div>
+          <div class="float-chip c"><span class="dot"></span> Ho Chi Minh City</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="band tight band-sky">
+  <div class="wrap-narrow reveal" style="text-align:center;">
+    <h2 class="section-title" style="margin-bottom:.4rem;">Thank you for reading</h2>
+    <p class="section-sub" style="margin-inline:auto;">This site was built from scratch in R and Quarto &mdash; the same
+    toolkit I use for the analysis behind the projects.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn-x primary" href="index.html">Back to start</a>
+      <a class="btn-x green" href="projects.html">Projects &amp; Competitions</a>
+    </div>
+  </div>
+</section>
+```

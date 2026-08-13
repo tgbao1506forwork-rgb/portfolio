@@ -1,0 +1,133 @@
+---
+title: "Activities & Experience"
+pagetitle: "Activities & Experience | Thai Gia Bao"
+description-meta: "HR Team Leader at YNET Vietnam, LCOY organising committee, tutoring and frontline F&B service."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">03 &mdash; People &amp; Operations</span>
+      <h1 class="section-title" style="font-size:clamp(2.1rem,4.4vw,3.3rem);">Activities &amp; Experience</h1>
+      <p class="section-sub">Two years leading HR for a climate-action network, a year and a half teaching, and nine
+      months behind a coffee bar. Different rooms, one recurring lesson: strategy only works if you understand
+      the person on the other side of it.</p>
+      <div class="kpi-row" style="max-width:900px;">
+        <div class="kpi"><div class="k"><span data-count="70" data-dec="0">0</span>+</div><div class="v">Members managed at YNET</div></div>
+        <div class="kpi g"><div class="k"><span data-count="116" data-dec="0">0</span>%</div><div class="v">Of recruitment KPI in the latest project</div></div>
+        <div class="kpi y"><div class="k"><span data-count="5" data-dec="0">0</span></div><div class="v">Talent acquisition campaigns led</div></div>
+        <div class="kpi"><div class="k"><span data-count="7" data-dec="0">0</span></div><div class="v">Training &amp; onboarding sessions run</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK TIMELINE -->
+<section class="band">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow green">Work experience</span>
+      <h2 class="section-title">The timeline</h2>
+    </div>
+
+    <div class="hero-grid" style="align-items:start;margin-top:2.4rem;">
+      <div class="tl">
+
+        <div class="tl-item">
+          <div class="tl-when">7/2023 &ndash; 7/2025</div>
+          <h3>HR Team Leader</h3>
+          <div class="tl-org">YNET Vietnam &mdash; Youth Climate Action Network (non-profit)</div>
+          <ul class="tick">
+            <li><strong>Leadership &amp; strategy.</strong> Managed and supervised personnel records for <strong>70+ members</strong>; developed quarterly and weekly HR strategic plans aligned to organisational goals.</li>
+            <li><strong>Talent acquisition.</strong> Spearheaded <strong>5 recruitment campaigns</strong>, hitting <strong>116%</strong> of target in the most recent one through optimised sourcing.</li>
+            <li><strong>Training &amp; development.</strong> Orchestrated <strong>7 training and onboarding sessions</strong>, and ran HR campaigns raising awareness of climate change and ESG.</li>
+            <li><strong>What I learned.</strong> Conflict resolution in a genuinely diverse volunteer environment &mdash; and a working understanding of green consumption, the topic that later became my thesis.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item g">
+          <div class="tl-when">3/2024 &ndash; 12/2024</div>
+          <h3>Barista &amp; Service Staff</h3>
+          <div class="tl-org">Old Coffee Shop (C&#7917;a H&agrave;ng C&agrave; Ph&ecirc; C&#361;)</div>
+          <ul class="tick">
+            <li><strong>High-pressure adaptability.</strong> Served <strong>40&ndash;50 customers per shift</strong> in a fast-paced F&amp;B environment, holding service quality through peak hours and unexpected operational problems.</li>
+            <li><strong>Frontline consumer insight.</strong> Nine months at the point of sale is nine months of watching how people actually decide &mdash; which keeps my marketing strategy tied to real behaviour rather than a persona slide.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item y">
+          <div class="tl-when">1/2023 &ndash; 2/2024</div>
+          <h3>Tutor &amp; Teaching Assistant</h3>
+          <div class="tl-org">T-MATH Education &amp; eTeacher Tutoring Firm</div>
+          <ul class="tick">
+            <li><strong>Instructional planning.</strong> Designed comprehensive monthly and weekly lesson plans for competency assessments and semester exams.</li>
+            <li><strong>Human connection &amp; empathy.</strong> Mentored students through exam anxiety &mdash; which taught me to listen for the need underneath the question.</li>
+            <li><strong>Communication.</strong> Honed public speaking and time management through classroom management. Understanding people at this interpersonal level is what lets me write marketing messages that sound like they are addressed to someone.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="reveal d2">
+        <div class="callout-x">
+          <h4>Organisations</h4>
+          <div class="gal g2" style="margin-top:.9rem;">
+            <div class="shot"><img src="assets/img/logo-ynet.png" alt="YNET Vietnam logo"><div class="cap">YNET Vietnam</div></div>
+            <div class="shot"><img src="assets/img/logo-oldcoffee.png" alt="Old Coffee Shop logo"><div class="cap">C&#7917;a H&agrave;ng C&agrave; Ph&ecirc; C&#361;</div></div>
+            <div class="shot"><img src="assets/img/logo-tmath.png" alt="T-MATH Education logo"><div class="cap">T-MATH Education</div></div>
+            <div class="shot"><img src="assets/img/logo-eteacher.png" alt="eTeacher logo"><div class="cap">eTeacher.vn</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section class="band band-green">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow green">Activities</span>
+      <h2 class="section-title">Climate action &amp; youth organising</h2>
+      <p class="section-sub">Two consecutive years on the organising committee of Vietnam&rsquo;s Local Conference of Youth
+      on Climate Change, plus an HR programme that pushed me into the people side of operations.</p>
+    </div>
+
+    <div class="cards c3" style="margin-top:2.6rem;">
+      <div class="card-x reveal d1">
+        <div class="card-ico g">&#127757;</div>
+        <h3>LCOY Vietnam 2023 &amp; 2024</h3>
+        <p>Organising committee for the Local Conference of Youth on Climate Change &mdash; a YOUNGO project run with YNET Vietnam. Two editions, contributing to programme delivery and participant experience.</p>
+      </div>
+      <div class="card-x reveal d2">
+        <div class="card-ico">&#128101;</div>
+        <h3>HR SKYSCAPE 2023</h3>
+        <p>Member of the Human Resources Department for the HR Skyscape programme, organised by Youth+ &mdash; my first structured exposure to recruitment funnels and people operations at scale.</p>
+      </div>
+      <div class="card-x reveal d3">
+        <div class="card-ico y">&#127793;</div>
+        <h3>YNET Vietnam &mdash; member &amp; leader</h3>
+        <p>Recognised for contributions to the Youth Climate Action Network. Two years inside the organisation is where ESG stopped being a term I had read and became a subject I had worked on.</p>
+      </div>
+    </div>
+
+    <div class="gal g3" style="margin-top:2rem;">
+      <div class="shot reveal d1"><img src="assets/img/cert-ynet.png" alt="YNET certificate"><div class="cap">Certificate of Appreciation &mdash; YNET Vietnam, Youth Climate Action Network.</div></div>
+      <div class="shot reveal d2"><img src="assets/img/cert-lcoy.png" alt="LCOY certificate"><div class="cap">Certificate of Contribution &mdash; LCOY Viet Nam 2023, organising committee.</div></div>
+      <div class="shot reveal d3"><img src="assets/img/cert-hrskyscape.png" alt="HR Skyscape certificate"><div class="cap">Certificate of Appreciation &mdash; HR SKYSCAPE 2023, Human Resources Department.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tight">
+  <div class="wrap-narrow reveal" style="text-align:center;">
+    <h2 class="section-title" style="margin-bottom:.4rem;">There is a sales campaign in the projects section too</h2>
+    <p class="section-sub" style="margin-inline:auto;">MIMI Food &mdash; a live three-week F&amp;B campaign that closed at 143% of its revenue target.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn-x primary" href="projects/mimi-food.html">Read the MIMI Food case</a>
+      <a class="btn-x ghost" href="contact.html">Contact me</a>
+    </div>
+  </div>
+</section>
+```

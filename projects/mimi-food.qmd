@@ -1,0 +1,69 @@
+---
+title: "MIMI Food — Sales Management & Distribution Channel"
+pagetitle: "MIMI Food Sales Project | Thai Gia Bao"
+description-meta: "Distribution Channel & Digital Marketing Manager: 143% of revenue target in 3 weeks with zero ad spend."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
+      <span class="eyebrow green" style="margin-top:.9rem;">Sales &amp; Trade &middot; 10/2024 &ndash; 12/2024</span>
+      <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);">MIMI FOOD</h1>
+      <p class="section-sub">A real F&amp;B sales project, not a simulation. Distribution Channel &amp; Digital Marketing
+      Manager on a 9-person team with a live revenue target and three weeks to hit it.</p>
+      <div class="kpi-row" style="max-width:900px;">
+        <div class="kpi g"><div class="k"><span data-count="143" data-dec="0">0</span>%</div><div class="v">Of revenue target achieved</div></div>
+        <div class="kpi"><div class="k">10.017.950<span style="font-size:.85rem;"> VND</span></div><div class="v">Revenue in 3 weeks (goal: 7.000.000)</div></div>
+        <div class="kpi y"><div class="k"><span data-count="15100" data-dec="0">0</span></div><div class="v">Fanpage views in 20 days, zero ad spend</div></div>
+        <div class="kpi"><div class="k"><span data-count="100" data-dec="0">0</span>%</div><div class="v">Personal KPI evaluation</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="pd-hero">
+      <div class="reveal">
+        <h2 class="section-title" style="font-size:1.8rem;">What I owned</h2>
+        <ul class="tick">
+          <li><strong>Digital execution.</strong> Built and managed the Fanpage from scratch to <strong>15,100 views and 2,400 organic reach in 20 days</strong> with no advertising budget &mdash; 70%+ of reach in the 18&ndash;24 bracket and 89.4% in Ho Chi Minh City, exactly the intended audience.</li>
+          <li><strong>Online-to-offline.</strong> Connected online promotions to on-campus sales events (&ldquo;Xin ch&agrave;o K49&rdquo;), turning page traffic into physical purchase.</li>
+          <li><strong>Promotion design.</strong> Ran the voucher programme &mdash; 5% off orders from 35k, 10% from 129k, buy-3-get-1 &mdash; generating 3,198,800 VND in voucher-attributed revenue.</li>
+          <li><strong>Team &amp; reporting.</strong> Coordinated a 9-member team, delegated tasks, drove hands-on selling, and compiled the final marketing report.</li>
+        </ul>
+        <div class="pd-facts">
+          <div class="fact"><div class="fk">Role</div><div class="fv">Distribution Channel &amp; Digital Marketing Manager</div></div>
+          <div class="fact"><div class="fk">Category</div><div class="fv">F&amp;B &middot; Student market</div></div>
+          <div class="fact"><div class="fk">Team</div><div class="fv">9 members</div></div>
+          <div class="fact"><div class="fk">Window</div><div class="fv">3 weeks of live trading</div></div>
+        </div>
+      </div>
+      <div class="reveal d2">
+        <div class="shot"><img src="../assets/img/mimi-2.png" alt="MIMI Food fanpage roadmap"><div class="cap">Fanpage build roadmap and content direction across establish / develop / maintain stages.</div></div>
+      </div>
+    </div>
+
+    <div class="gal g3 reveal" style="margin-top:2rem;">
+      <div class="shot"><img src="../assets/img/mimi-3.png" alt="MIMI Food performance statistics"><div class="cap">Overall performance statistics &mdash; reach, audience age and geography.</div></div>
+      <div class="shot"><img src="../assets/img/mimi-4.png" alt="MIMI Food voucher programme"><div class="cap">The voucher programme and its measured revenue result.</div></div>
+      <div class="shot"><img src="../assets/img/mimi-1.png" alt="MIMI Food brand"><div class="cap">MIMI Food &mdash; brand identity for the campaign.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-green">
+  <div class="wrap-narrow">
+    <div class="callout-x g reveal">
+      <h4>Why I keep this one in the portfolio</h4>
+      <p style="margin:0;font-size:.96rem;color:#33475B;">Every other project on this site is a plan. This one is a P&amp;L. It is the clearest evidence that the frameworks translate into money when someone actually has to sell something by Friday.</p>
+    </div>
+    <div class="nextprev">
+      <a class="np" href="maggi.html"><div class="npk">&larr; Previous</div><div class="npv">Maggi Peanut Oil &mdash; Academic Project</div></a>
+      <a class="np" href="../projects.html" style="text-align:right;"><div class="npk">Back &rarr;</div><div class="npv">All projects</div></a>
+    </div>
+  </div>
+</section>
+```

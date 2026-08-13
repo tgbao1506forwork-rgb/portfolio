@@ -1,0 +1,63 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "projects/*.qmd"
+
+website:
+  title: "Thai Gia Bao"
+  description: "Data-driven Marketing & Growth Strategy portfolio of Thai Gia Bao - Business Administration, Ho Chi Minh City University of Law."
+  favicon: assets/img/ulaw-logo.jpg
+  open-graph: true
+  navbar:
+    logo: assets/img/ulaw-logo.jpg
+    title: "THAI GIA BAO"
+    pinned: true
+    collapse-below: lg
+    left:
+      - text: "About Me"
+        href: index.qmd
+      - text: "Education & Research"
+        href: education.qmd
+      - text: "Projects & Competitions"
+        href: projects.qmd
+      - text: "Activities & Experience"
+        href: experience.qmd
+      - text: "Contact"
+        href: contact.qmd
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/gb1506
+        aria-label: LinkedIn
+      - icon: envelope-fill
+        href: "mailto:tgbao1506.forwork@gmail.com"
+        aria-label: Email
+  page-footer:
+    background: light
+    left: "&copy; 2026 Thai Gia Bao &middot; Built with R + Quarto"
+    center: "tgbao1506.forwork@gmail.com &middot; (+84) 086 663 0344 &middot; Thu Duc, Ho Chi Minh City"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/gb1506
+      - icon: envelope-fill
+        href: "mailto:tgbao1506.forwork@gmail.com"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - theme.scss
+    css: assets/css/extra.css
+    toc: false
+    page-layout: custom
+    anchor-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header: assets/head.html
+    include-after-body: assets/after-body.html
+
+execute:
+  echo: false
+  warning: false
+  freeze: false

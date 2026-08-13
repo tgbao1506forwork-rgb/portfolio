@@ -1,0 +1,64 @@
+---
+title: "ENTRANCIX — 2nd Runner-up, ULAW Startup Competition"
+pagetitle: "ENTRANCIX — ULAW Startup Competition | Thai Gia Bao"
+description-meta: "Marketing Lead on ENTRANCIX, an AI-powered document and compliance platform for the construction industry."
+---
+
+```{=html}
+<section class="phead">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
+      <span class="eyebrow" style="margin-top:.9rem;">2nd Runner-up &middot; ULAW Startup Competition</span>
+      <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);">ENTRANCIX</h1>
+      <p class="section-sub">An AI-powered <strong>Document &amp; Compliance Management platform for the construction
+      industry</strong>. I led marketing &mdash; from go-to-market architecture to the fundraising structure.</p>
+      <div class="kpi-row" style="max-width:820px;">
+        <div class="kpi"><div class="k">2nd</div><div class="v">Runner-up, ULAW Startup Competition</div></div>
+        <div class="kpi g"><div class="k">6 mo</div><div class="v">Go-to-market plan designed</div></div>
+        <div class="kpi y"><div class="k">1.84B<span style="font-size:.9rem;"> VND</span></div><div class="v">Fundraising plan structured</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="pd-hero">
+      <div class="reveal">
+        <h2 class="section-title" style="font-size:1.8rem;">What I owned</h2>
+        <ul class="tick">
+          <li><strong>Product launch &amp; ATL/BTL execution.</strong> Designed a comprehensive 6-month GTM strategy and ran an integrated campaign combining ATL (webinars, email marketing, professional social networks) with BTL (direct B2B sales, industry seminars, exhibitions) to maximise reach.</li>
+          <li><strong>Strategic GTM planning.</strong> Mapped the B2B customer journey and launched the official landing page as the conversion hub for multi-channel campaigns.</li>
+          <li><strong>Data &amp; project tracking.</strong> Analysed market size via TAM/SAM/SOM and projected adoption with the Bass Diffusion model; tracked project data continuously to allocate the financial budget and formulate the pricing model.</li>
+          <li><strong>Cross-functional collaboration.</strong> Acted as the bridge aligning the Tech and Legal teams to ensure product compliance &mdash; the same coordination muscle needed with Sales, Trade or agencies in a real company.</li>
+          <li><strong>Marketing admin &amp; documentation.</strong> Managed electronic contracts, audit trails and legal compliance workflows. Comfortable with the paperwork &mdash; contracts, invoices and all.</li>
+        </ul>
+        <div class="pd-facts">
+          <div class="fact"><div class="fk">Role</div><div class="fv">Marketing Lead</div></div>
+          <div class="fact"><div class="fk">Product</div><div class="fv">AI document &amp; compliance SaaS</div></div>
+          <div class="fact"><div class="fk">Segment</div><div class="fv">B2B &middot; Construction</div></div>
+          <div class="fact"><div class="fk">Result</div><div class="fv">2nd Runner-up</div></div>
+        </div>
+      </div>
+      <div class="reveal d2">
+        <div class="shot"><img src="../assets/img/entrancix-2.png" alt="ENTRANCIX market research pitch"><div class="cap">Pitching the market research and business model canvas at the final round.</div></div>
+        <div class="shot" style="margin-top:1rem;"><img src="../assets/img/entrancix-1.jpg" alt="ENTRANCIX startup pitch final"><div class="cap">Startup Pitch final &mdash; ULAW Startup Competition.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-sky">
+  <div class="wrap-narrow">
+    <div class="callout-x reveal">
+      <h4>Why this one mattered</h4>
+      <p style="margin:0;font-size:.96rem;color:#33475B;">ENTRANCIX is where the legal half of my education stopped being background and became the product. Selling compliance software to construction firms means the marketing message <em>is</em> the regulatory argument &mdash; and I could write both sides of it.</p>
+    </div>
+    <div class="nextprev">
+      <a class="np" href="dl-home.html"><div class="npk">&larr; Previous</div><div class="npv">DL HOME &mdash; Champion, Click 2026</div></a>
+      <a class="np" href="lof-malto.html" style="text-align:right;"><div class="npk">Next &rarr;</div><div class="npv">LOF Malto &mdash; Research Proposal for GCOMM</div></a>
+    </div>
+  </div>
+</section>
+```
