@@ -138,16 +138,76 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
           <p style="margin:0;font-size:.9rem;color:var(--muted);">
             Thai Gia Bao &amp; Banh Tran Tuong Van &middot; presented at <strong>MBIC 2026</strong>, the International
             Conference on Marketing, Management and Business Innovation, VNU-HCM International University,
-            24&ndash;25 July 2026. A second derived paper is under review for <strong>BDP-6</strong>.
+            24&ndash;25 July 2026.
           </p>
         </div>
       </div>
 
       <div class="reveal d2">
         <div class="shot framed"><img src="assets/img/mbic-certificate.png" alt="MBIC 2026 Certificate of Presentation"><div class="cap"><strong>Certificate of Presentation &mdash; MBIC 2026</strong>, issued by VNU-HCM International University (No. GCN-MBIC2026-PRE-64).</div></div>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:2.6rem;">
+      <span class="eyebrow green">On stage</span>
+      <h3 style="font-size:1.15rem;margin:.7rem 0 1.2rem;">From the thesis defence to the international conference floor</h3>
+      <div class="gal g4">
+        <div class="shot fit"><img src="assets/img/thesis-presenter.png" alt="Graduation thesis defence"><div class="cap">Graduation thesis defence &mdash; scored 9.5/10.</div></div>
+        <div class="shot fit"><img src="assets/img/mbic-presenter-1.jpg" alt="Presenting at MBIC 2026"><div class="cap">Presenting the paper at MBIC 2026.</div></div>
+        <div class="shot fit"><img src="assets/img/mbic-presenter-2.jpg" alt="MBIC 2026 conference session"><div class="cap">MBIC 2026 &mdash; conference session.</div></div>
+        <div class="shot fit"><img src="assets/img/mbic-presenter-3.jpg" alt="MBIC 2026 conference"><div class="cap">MBIC 2026 &mdash; International University, VNU-HCM.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BDP-6 PAPER ============ -->
+<section class="band band-sky">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow green">Second paper &middot; BDP-6 &middot; accepted for presentation &amp; proceedings</span>
+      <h2 class="section-title" style="max-width:30ch;">Generative Artificial Intelligence in Green Consumption: A Bibliometric Analysis of Emerging Research Trends</h2>
+      <p class="section-sub"><strong>Thai Gia Bao &amp; Banh Tran Tuong Van</strong> &mdash; accepted for presentation and
+      publication in the conference proceedings subject to minor revisions.</p>
+    </div>
+
+    <div class="hero-grid" style="align-items:start;margin-top:2rem;">
+      <div class="reveal">
+        <div class="kpi-row" style="margin-top:0;">
+          <div class="kpi"><div class="k"><span data-count="1045" data-dec="0">0</span></div><div class="v">Papers analysed (Scopus + Web of Science)</div></div>
+          <div class="kpi g"><div class="k"><span data-count="3" data-dec="0">0</span></div><div class="v">Application branches of GAI systematised</div></div>
+          <div class="kpi y"><div class="k"><span data-count="2" data-dec="0">0</span></div><div class="v">Groups of implications proposed</div></div>
+        </div>
+
+        <ul class="tick" style="margin-top:1.4rem;">
+          <li><strong>Method.</strong> Built the entire analysis in <strong>RStudio</strong>, processing a corpus of
+          <strong>1,045 publications</strong> indexed in Scopus and Web of Science.</li>
+          <li><strong>Discovery.</strong> Surfaced the field&rsquo;s core development trajectories using
+          <strong>Callon&rsquo;s Thematic Matrix Mapping</strong> &mdash; separating motor themes from niche, basic and
+          emerging clusters.</li>
+          <li><strong>Synthesis.</strong> From the data, systematised <strong>three application branches</strong> of
+          Generative AI for driving green consumption, organised by the mechanism through which the technology
+          interacts with the user.</li>
+          <li><strong>Implications.</strong> Proposed <strong>two groups of implications</strong> &mdash; one for future
+          research agendas, one for firms deploying GAI to promote green consumption.</li>
+        </ul>
+
+        <div class="callout-x g" style="margin-top:1.4rem;">
+          <h4>Why this paper matters to me</h4>
+          <p style="margin:0;font-size:.94rem;color:#33475B;">The thesis asked <em>why</em> a single consumer trusts an AI
+          recommendation. This one zooms out to ask <em>where the whole field is heading</em> &mdash; and it is the project
+          where R stopped being a course tool and became how I actually work.</p>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <div class="shot framed">
+          <img src="assets/img/bdp6-1.png" alt="Callon's Thematic Matrix Map">
+          <div class="cap"><strong>Callon&rsquo;s Thematic Matrix Map</strong> &mdash; plotting each theme by centrality and density to separate motor, basic, niche and emerging themes.</div>
+        </div>
         <div class="gal g2" style="margin-top:1rem;">
-          <div class="shot"><img src="assets/img/mbic-presenter-1.jpg" alt="Presenting at MBIC 2026"><div class="cap">Presenting at MBIC 2026.</div></div>
-          <div class="shot"><img src="assets/img/mbic-presenter-2.jpg" alt="MBIC 2026 conference"><div class="cap">MBIC 2026 &mdash; conference session.</div></div>
+          <div class="shot"><img src="assets/img/bdp6-3.png" alt="Trend topics over time"><div class="cap">Trend topics by term frequency, 2022&ndash;2026.</div></div>
+          <div class="shot"><img src="assets/img/bdp6-2.png" alt="Country scientific production"><div class="cap">Country scientific production across the corpus.</div></div>
         </div>
       </div>
     </div>

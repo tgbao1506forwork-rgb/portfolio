@@ -40,8 +40,20 @@ description-meta: "Marketing Lead on DL HOME, champion of the Click 2026 Breakth
         </div>
       </div>
       <div class="reveal d2">
-        <div class="shot"><img src="../assets/img/click-2.png" alt="DL HOME at Click 2026"><div class="cap">Click 2026 &mdash; the winning team.</div></div>
-        <div class="shot" style="margin-top:1rem;"><img src="../assets/img/click-1.jpg" alt="Click 2026 champion trophy"><div class="cap">Champion &mdash; Click 2026 Breakthrough Startup Competition.</div></div>
+        <div class="shot framed">
+          <img src="../assets/img/click-1.jpg" alt="Click 2026 champion">
+          <div class="cap"><strong>Champion</strong> &mdash; Click 2026 Breakthrough Startup Competition.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:2.6rem;">
+      <span class="eyebrow yellow">Competition album</span>
+      <h3 style="font-size:1.15rem;margin:.7rem 0 1.2rem;">From pitch room to podium</h3>
+      <div class="gal g3">
+        <div class="shot fit"><img src="../assets/img/click-2.jpg" alt="DL HOME team at Click 2026"><div class="cap">The DL HOME founding team.</div></div>
+        <div class="shot fit"><img src="../assets/img/click-3.jpg" alt="Pitching DL HOME"><div class="cap">Pitching the prototype to the judging panel.</div></div>
+        <div class="shot fit"><img src="../assets/img/click-4.jpg" alt="Click 2026 award"><div class="cap">Award ceremony &mdash; Click 2026.</div></div>
       </div>
     </div>
   </div>
@@ -59,7 +71,7 @@ description-meta: "Marketing Lead on DL HOME, champion of the Click 2026 Breakth
     </div>
     <div class="nextprev">
       <a class="np" href="../projects.html"><div class="npk">&larr; Back</div><div class="npv">All projects</div></a>
-      <a class="np" href="entrancix.html" style="text-align:right;"><div class="npk">Next &rarr;</div><div class="npv">ENTRANCIX &mdash; ULAW Startup Competition</div></a>
+      <a class="np" href="uhomes.html" style="text-align:right;"><div class="npk">Next &rarr;</div><div class="npv">UHOMES &mdash; Startup Project</div></a>
     </div>
   </div>
 </section>

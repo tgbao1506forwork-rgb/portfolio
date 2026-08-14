@@ -699,3 +699,271 @@ table.x thead th { background: linear-gradient(100deg, var(--navy), var(--blue-d
 }
 .proj-thumb img { object-fit: contain; width: 100%; height: 100%; }
 .proj:hover .proj-thumb img { transform: scale(1.035); }
+
+/* ================================================================
+   v3 — NAVY · WHITE · GREEN  ·  richer pattern & motion
+   ================================================================ */
+:root {
+  --navy-900:#061F3A;
+  --navy:     #0A3055;
+  --blue-deep:#0C4B7A;
+  --blue:     #1668A6;
+  --sky:      #2E90C4;
+  --sky-100:  #CFE4F2;
+  --sky-50:   #EBF4FA;
+
+  --green-700:#0A7A55;
+  --green:    #0E9F6E;
+  --green-300:#45CFA3;
+  --green-200:#A7ECD2;
+  --green-50: #E8F8F1;
+
+  --yellow:   #F5A524;
+  --yellow-300:#FBD98E;
+  --yellow-50:#FFF6E4;
+
+  --coral:    #FF6F5E;
+  --coral-50: #FFEFEC;
+  --cyan:     #22C5DE;
+  --cyan-50:  #E4F8FC;
+
+  --ink:  #10243A;
+  --muted:#566B80;
+  --line: #DFE8F1;
+  --soft: #F4F9FD;
+
+  --shadow-sm: 0 1px 2px rgba(10,48,85,.05), 0 4px 14px rgba(10,48,85,.07);
+  --shadow-md: 0 8px 28px rgba(10,48,85,.12);
+  --shadow-lg: 0 22px 60px rgba(10,48,85,.18);
+}
+
+/* ---------- accent rotation utilities ---------- */
+.acc-navy  { --acc: var(--navy);   --acc-2: var(--blue); }
+.acc-green { --acc: var(--green);  --acc-2: var(--green-300); }
+.acc-amber { --acc: var(--yellow); --acc-2: var(--yellow-300); }
+.acc-cyan  { --acc: var(--cyan);   --acc-2: #7FE3F2; }
+.acc-coral { --acc: var(--coral);  --acc-2: #FFA79B; }
+
+/* ---------- brand gradient used across the site ---------- */
+.grad-text {
+  background: linear-gradient(100deg, var(--navy) 0%, var(--blue) 30%, var(--green) 68%, var(--cyan) 100%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: sheen 9s ease-in-out infinite;
+}
+@keyframes sheen { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+.eyebrow + .section-title::after {
+  background: linear-gradient(90deg, var(--navy), var(--green) 55%, var(--yellow));
+  width: 88px;
+}
+
+/* ---------- band patterns: navy grid + green dots + amber confetti ---------- */
+section.band::before {
+  background-image:
+    radial-gradient(rgba(14,159,110,.20) 1.4px, transparent 1.5px),
+    linear-gradient(rgba(10,48,85,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10,48,85,.045) 1px, transparent 1px);
+  background-size: 26px 26px, 52px 52px, 52px 52px;
+}
+.band-soft::before {
+  background-image:
+    linear-gradient(rgba(10,48,85,.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10,48,85,.06) 1px, transparent 1px);
+  background-size: 34px 34px, 34px 34px;
+}
+.band-green::before {
+  background-image:
+    repeating-linear-gradient(135deg, rgba(14,159,110,.09) 0 2px, transparent 2px 13px),
+    radial-gradient(rgba(10,48,85,.13) 1.3px, transparent 1.4px);
+  background-size: auto, 30px 30px;
+}
+.band-yellow::before {
+  background-image:
+    radial-gradient(rgba(245,165,36,.30) 1.7px, transparent 1.8px),
+    radial-gradient(rgba(14,159,110,.18) 1.3px, transparent 1.4px);
+  background-size: 22px 22px, 38px 38px;
+  background-position: 0 0, 11px 11px;
+}
+.band-sky::before {
+  background-image:
+    radial-gradient(rgba(34,197,222,.24) 1.5px, transparent 1.6px),
+    linear-gradient(rgba(10,48,85,.05) 1px, transparent 1px);
+  background-size: 24px 24px, 48px 48px;
+}
+
+/* corner glows in the new palette */
+section.band::after      { background: radial-gradient(circle, rgba(69,207,163,.22), transparent 70%); }
+.band-soft::after        { background: radial-gradient(circle, rgba(34,197,222,.18), transparent 70%); }
+.band-green::after       { background: radial-gradient(circle, rgba(10,48,85,.14),  transparent 70%); }
+.band-yellow::after      { background: radial-gradient(circle, rgba(14,159,110,.18), transparent 70%); }
+.band-sky::after         { background: radial-gradient(circle, rgba(245,165,36,.20), transparent 70%); }
+
+/* ---------- a colour rule at the top of every band ---------- */
+section.band + section.band { border-top: 0; }
+.band-soft, .band-green, .band-yellow, .band-sky { position: relative; }
+.band-soft::marker { content: none; }
+/* (decorative band rule removed - it read as visual noise) */
+
+/* ---------- page header ---------- */
+.phead {
+  background:
+    radial-gradient(1100px 440px at 10% -22%, rgba(207,228,242,.95), transparent 62%),
+    radial-gradient(900px 420px at 90% -8%,  rgba(232,248,241,.98), transparent 60%),
+    linear-gradient(160deg, #FAFDFF 0%, #FFFFFF 52%, #FFFAF0 100%);
+}
+.phead::after {
+  background-image:
+    radial-gradient(rgba(14,159,110,.20) 1.4px, transparent 1.5px),
+    linear-gradient(rgba(10,48,85,.06) 1px, transparent 1px);
+  background-size: 24px 24px, 48px 48px;
+}
+
+/* ---------- hero ---------- */
+.hero-mesh span:nth-child(1){ background:#BBD9EE; }
+.hero-mesh span:nth-child(2){ background:#B9EFD8; }
+.hero-mesh span:nth-child(3){ background:#FBE3B6; }
+.hero::before {
+  background-image:
+    linear-gradient(rgba(10,48,85,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10,48,85,.055) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+.hero-photo .frame {
+  background: linear-gradient(140deg, var(--navy) 0%, var(--blue) 28%, var(--green) 68%, var(--cyan) 100%);
+  background-size: 200% 200%;
+  animation: framespin 12s ease-in-out infinite;
+}
+@keyframes framespin { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.hero-photo::before { background-image: radial-gradient(var(--green) 1.7px, transparent 1.8px); }
+
+.float-chip { border-color: rgba(10,48,85,.10); }
+.float-chip .dot { position: relative; }
+.float-chip .dot::after {
+  content: ""; position: absolute; inset: -5px; border-radius: 50%;
+  border: 2px solid currentColor; opacity: 0; animation: ring 2.6s ease-out infinite;
+}
+.float-chip.a .dot { color: var(--yellow); } .float-chip.a .dot::after { animation-delay: 0s; }
+.float-chip.b .dot { color: var(--green);  } .float-chip.b .dot::after { animation-delay: .9s; }
+.float-chip.c .dot { color: var(--cyan);   } .float-chip.c .dot::after { animation-delay: 1.8s; }
+@keyframes ring { 0% { transform: scale(.6); opacity:.85; } 100% { transform: scale(1.9); opacity:0; } }
+
+/* ---------- cards: 5-colour rotation + sheen ---------- */
+.card-x::before { background: linear-gradient(90deg, var(--navy), var(--blue)); }
+.cards > *:nth-child(5n+2) .card-x::before, .card-x:nth-child(5n+2)::before { background: linear-gradient(90deg, var(--green-700), var(--green-300)); }
+.cards > *:nth-child(5n+3) .card-x::before, .card-x:nth-child(5n+3)::before { background: linear-gradient(90deg, var(--yellow), var(--yellow-300)); }
+.cards > *:nth-child(5n+4) .card-x::before, .card-x:nth-child(5n+4)::before { background: linear-gradient(90deg, var(--cyan), #8CE7F5); }
+.cards > *:nth-child(5n+5) .card-x::before, .card-x:nth-child(5n+5)::before { background: linear-gradient(90deg, var(--coral), #FFA79B); }
+.card-x:hover::before { height: 7px; }
+.card-x::before { transition: height .3s var(--ease); }
+.card-x::after {
+  background: radial-gradient(520px circle at var(--mx,50%) var(--my,0%), rgba(14,159,110,.12), transparent 42%);
+}
+
+.card-ico   { background: linear-gradient(140deg, #DCEAF6, #C4DDF0); border-color:#A8CBE6; color: var(--navy); }
+.card-ico.g { background: linear-gradient(140deg, #DBF6EA, #B6EDD5); border-color:#8FE0BF; color: var(--green-700); }
+.card-ico.y { background: linear-gradient(140deg, #FFF0D5, #FBDFA8); border-color:#F2CE85; color:#8A5C0B; }
+
+/* ---------- buttons: sheen sweep ---------- */
+.btn-x { position: relative; overflow: hidden; }
+.btn-x::before {
+  content:""; position:absolute; top:0; bottom:0; left:-40%; width:35%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.42), transparent);
+  transform: skewX(-18deg); opacity:0;
+}
+.btn-x:hover::before { opacity:1; animation: sweep .75s ease; }
+@keyframes sweep { from { left:-40%; } to { left:120%; } }
+.btn-x.primary { background: linear-gradient(100deg, var(--navy-900), var(--navy) 45%, var(--blue)); box-shadow: 0 10px 26px rgba(10,48,85,.32); }
+.btn-x.green   { background: linear-gradient(100deg, var(--green-700), var(--green) 55%, var(--green-300)); box-shadow: 0 10px 26px rgba(14,159,110,.30); }
+
+/* ---------- eyebrow / tag / ribbon accents ---------- */
+.eyebrow        { background: linear-gradient(100deg,#E8F1F9,#D9E9F5); border-color:#B7D4EA; color: var(--navy); }
+.eyebrow.green  { background: linear-gradient(100deg,#E2F8EF,#CFF3E2); border-color:#96E2C3; color: var(--green-700); }
+.eyebrow.yellow { background: linear-gradient(100deg,#FFF4DF,#FCE9C2); border-color:#F1D28A; color:#8A5C0B; }
+.tag   { background: linear-gradient(100deg,#EAF3FA,#DCEBF7); border-color:#BBD8EC; color: var(--navy); }
+.tag.g { background: linear-gradient(100deg,#E4F8F0,#D3F2E5); border-color:#9FE7C9; color: var(--green-700); }
+.tag.y { background: linear-gradient(100deg,#FFF6E7,#FCEDCC); border-color:#F2D693; color:#8A5C0B; }
+.ribbon.gold  { background: linear-gradient(100deg,#FBD98E,var(--yellow)); color:#54380A; }
+.ribbon.blue  { background: linear-gradient(100deg,var(--navy),var(--blue)); color:#fff; }
+.ribbon.green { background: linear-gradient(100deg,var(--green-700),var(--green)); color:#fff; }
+.ribbon.new   { background: linear-gradient(100deg,var(--cyan),var(--green-300)); color:#04301F; }
+
+/* ---------- framed images: slow rotating gradient ring ---------- */
+.shot.framed {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--green) 45%, var(--cyan) 72%, var(--yellow) 100%);
+  background-size: 260% 260%;
+  animation: ringflow 14s ease-in-out infinite;
+}
+@keyframes ringflow { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.gal .shot::after { background: linear-gradient(90deg, var(--navy), var(--green) 50%, var(--yellow)); }
+.proj-thumb .veil { background: linear-gradient(90deg, var(--navy), var(--green) 50%, var(--cyan)); }
+.proj-thumb { background: linear-gradient(150deg,#F1F7FC,#E9F8F1 55%,#FFF9EC); }
+
+/* ---------- stats / kpi ---------- */
+.stat::before                { background: linear-gradient(180deg,var(--navy),var(--blue)); }
+.stat:nth-child(2)::before   { background: linear-gradient(180deg,var(--green-700),var(--green-300)); }
+.stat:nth-child(3)::before   { background: linear-gradient(180deg,var(--yellow),var(--yellow-300)); }
+.stat:nth-child(4)::before   { background: linear-gradient(180deg,var(--cyan),#8CE7F5); }
+.kpi   { border-top-color: var(--navy); }
+.kpi.g { border-top-color: var(--green); }
+.kpi.y { border-top-color: var(--yellow); }
+.kpi .k { color: var(--navy); }
+.kpi.g .k { color: var(--green-700); }
+.kpi.y .k { color: #A8710C; }
+
+/* ---------- callouts / quote / table / bars ---------- */
+.callout-x   { background: linear-gradient(150deg,#EDF5FC,#E1EEF8); border-left-color: var(--navy); }
+.callout-x.g { background: linear-gradient(150deg,#E8F9F1,#D9F4E8); border-left-color: var(--green); }
+.callout-x.y { background: linear-gradient(150deg,#FFF8EB,#FDF0D6); border-left-color: var(--yellow); }
+.quote { border-left-color: var(--green); background: linear-gradient(150deg,#F2FBF7,#E7F7F0); color:#12402F; }
+table.x thead th { background: linear-gradient(100deg, var(--navy-900), var(--navy) 50%, var(--green-700)); }
+table.x tbody tr:hover { background: var(--green-50); }
+.bar span { background: linear-gradient(90deg, var(--navy), var(--blue) 40%, var(--green) 100%); }
+.tick li::before { background: linear-gradient(135deg, var(--navy), var(--green)); }
+.tick.y li::before { background: linear-gradient(135deg, var(--yellow), var(--green-300)); }
+.hl { background: linear-gradient(180deg, transparent 62%, var(--green-200) 62%); }
+
+/* ---------- timeline ---------- */
+.tl::before { background: linear-gradient(180deg, var(--navy), var(--green) 55%, var(--yellow)); }
+.tl-item::before { border-color: var(--navy); box-shadow: 0 0 0 4px var(--sky-50); }
+.tl-item.g::before { border-color: var(--green); box-shadow: 0 0 0 4px var(--green-50); }
+.tl-item.y::before { border-color: var(--yellow); box-shadow: 0 0 0 4px var(--yellow-50); }
+.tl-when { color: var(--green-700); }
+.tl-org  { color: var(--navy); }
+
+/* ---------- steps ---------- */
+.step:nth-child(1){ background: linear-gradient(150deg,#8CE7F5,var(--cyan)); color:#04303A; }
+.step:nth-child(2){ background: linear-gradient(150deg,var(--green-300),var(--green)); color:#04301F; }
+.step:nth-child(3){ background: linear-gradient(150deg,var(--green),var(--green-700)); }
+.step:nth-child(4){ background: linear-gradient(150deg,var(--blue),var(--blue-deep)); }
+.step:nth-child(5){ background: linear-gradient(150deg,var(--navy),var(--navy-900)); }
+
+/* ---------- chrome ---------- */
+.navbar::after { background: linear-gradient(90deg, var(--navy), var(--green) 38%, var(--yellow) 62%, var(--cyan) 82%, var(--navy)); }
+.navbar-nav .nav-link::after { background: linear-gradient(90deg, var(--green), var(--navy)); }
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active { color: var(--green-700) !important; }
+.nav-footer::before { background: linear-gradient(90deg, var(--navy), var(--green) 45%, var(--yellow)); }
+.nav-footer { background: linear-gradient(180deg, #F1F8FD, #FFFFFF); }
+#sprog { background: linear-gradient(90deg, var(--navy), var(--green) 50%, var(--yellow)); }
+#totop:hover { background: var(--green-50); color: var(--green-700); }
+.chip:hover   { border-color: var(--navy); background: var(--sky-50); }
+.chip.g:hover { border-color: var(--green); background: var(--green-50); }
+.chip.y:hover { border-color: var(--yellow); background: var(--yellow-50); }
+.filter-btn.on { background: linear-gradient(100deg, var(--navy), var(--blue)); box-shadow: 0 8px 20px rgba(10,48,85,.26); }
+.filter-btn:hover { border-color: var(--green); color: var(--green-700); }
+.proj-more { color: var(--green-700); }
+
+/* ---------- new: two-column split used on About ---------- */
+.split-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; align-items: stretch; }
+.split-2 > * { min-width: 0; }
+.split-2 .shot { height: 100%; }
+.split-2 .shot img { height: 100%; object-fit: cover; }
+@media (max-width: 900px) { .split-2 { grid-template-columns: 1fr; } }
+
+/* ---------- new: 4-up gallery keeps equal tiles ---------- */
+.gal.g4 .shot.fit img { aspect-ratio: 4/3; object-fit: cover; }
+
+@media (prefers-reduced-motion: reduce) {
+  .grad-text, .hero-photo .frame, .shot.framed { animation: none; }
+  .float-chip .dot::after { animation: none; opacity: 0; }
+}

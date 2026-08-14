@@ -40,7 +40,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
       </div>
 
       <div class="hero-photo reveal d2">
-        <div class="frame"><img src="assets/img/hero-portrait.png" alt="Thai Gia Bao"></div>
+        <div class="frame"><img src="assets/img/hero-portrait.jpg" alt="Thai Gia Bao"></div>
         <div class="float-chip a"><span class="dot"></span> Champion &middot; Click 2026</div>
         <div class="float-chip b"><span class="dot"></span> MBIC 2026 Presenter</div>
         <div class="float-chip c"><span class="dot"></span> RStudio &middot; SQL &middot; SPSS</div>
@@ -98,22 +98,37 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
           business team can act on. That combination is what I bring to a marketing floor.
         </p>
 
-        <div class="callout-x g" style="margin-top:1.6rem;">
+      </div>
+
+      <div class="reveal d2">
+        <div class="shot framed">
+          <img src="assets/img/about-2.jpg" alt="Receiving the Bachelor's degree at the ULAW graduation ceremony">
+          <div class="cap">Graduation day at Ho Chi Minh City University of Law &mdash; receiving the Bachelor of Business Administration degree.</div>
+        </div>
+        <div class="kpi-row" style="grid-template-columns:repeat(2,1fr);margin-top:1rem;">
+          <div class="kpi"><div class="k">4</div><div class="v">Competitions entered, 3 podium finishes</div></div>
+          <div class="kpi g"><div class="k">2</div><div class="v">Papers at international conferences (MBIC 2026, BDP-6)</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split-2" style="margin-top:2.6rem;">
+      <div class="reveal">
+        <div class="callout-x g" style="height:100%;">
           <h4>Career goals</h4>
           <ul class="tick" style="margin:0;">
             <li><strong>Short term (1&ndash;3 years):</strong> Management Trainee / Marketing Executive at an MNC, ideally in sustainable development and green consumption.</li>
             <li><strong>Long term (5+ years):</strong> Marketing Manager / Strategic Planner, alongside an MBA.</li>
           </ul>
+          <p style="margin:1rem 0 0;font-size:.92rem;color:#33475B;">
+            The through-line is the same at every step: evidence first, then the story. I want to keep working
+            where a marketing decision has to survive both a spreadsheet and a boardroom.
+          </p>
         </div>
       </div>
-
       <div class="reveal d2">
-        <div class="shot" style="border-radius:22px;">
-          <img src="assets/img/about-portrait.png" alt="Thai Gia Bao portrait">
-        </div>
-        <div class="kpi-row" style="grid-template-columns:repeat(2,1fr);margin-top:1rem;">
-          <div class="kpi"><div class="k">4</div><div class="v">Competitions entered, 3 podium finishes</div></div>
-          <div class="kpi g"><div class="k">2</div><div class="v">Papers at international conferences (MBIC 2026, BDP-6)</div></div>
+        <div class="shot framed">
+          <img src="assets/img/about-1.jpg" alt="Thai Gia Bao">
         </div>
       </div>
     </div>
@@ -145,6 +160,10 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
         </div>
         <div class="shot" style="margin-top:1.4rem;">
           <img src="assets/img/fav-industry.png" alt="Favourite industries">
+        </div>
+        <div class="shot framed" style="margin-top:1rem;">
+          <img src="assets/img/under-fav-industry.png" alt="SQL Intermediate certificate — Xóm Data Academy">
+          <div class="cap"><strong>SQL Intermediate</strong> &mdash; X&oacute;m Data Academy, issued 21/07/2026 (Credential ID XA-ZNC7G4).</div>
         </div>
       </div>
 
@@ -200,7 +219,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
 <section class="band tight band-green">
   <div class="wrap-narrow reveal" style="text-align:center;">
     <h2 class="section-title" style="margin-bottom:.4rem;">Curious about the work behind the numbers?</h2>
-    <p class="section-sub" style="margin-inline:auto;">Eight projects &mdash; startup ventures, agency-grade research proposals, IMC plans and a real sales campaign.</p>
+    <p class="section-sub" style="margin-inline:auto;">Nine projects &mdash; startup ventures, agency-grade research proposals, IMC plans and a real sales campaign.</p>
     <div class="cta-row" style="justify-content:center;">
       <a class="btn-x primary" href="projects.html">See Projects &amp; Competitions</a>
       <a class="btn-x ghost" href="contact.html">Contact me</a>

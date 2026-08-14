@@ -56,7 +56,7 @@ description-meta: "Marketing Lead on ENTRANCIX, an AI-powered document and compl
       <p style="margin:0;font-size:.96rem;color:#33475B;">ENTRANCIX is where the legal half of my education stopped being background and became the product. Selling compliance software to construction firms means the marketing message <em>is</em> the regulatory argument &mdash; and I could write both sides of it.</p>
     </div>
     <div class="nextprev">
-      <a class="np" href="dl-home.html"><div class="npk">&larr; Previous</div><div class="npv">DL HOME &mdash; Champion, Click 2026</div></a>
+      <a class="np" href="uhomes.html"><div class="npk">&larr; Previous</div><div class="npv">UHOMES &mdash; Startup Project</div></a>
       <a class="np" href="lof-malto.html" style="text-align:right;"><div class="npk">Next &rarr;</div><div class="npv">LOF Malto &mdash; Research Proposal for GCOMM</div></a>
     </div>
   </div>

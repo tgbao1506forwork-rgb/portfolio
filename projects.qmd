@@ -10,11 +10,11 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
     <div class="reveal">
       <span class="eyebrow">02 &mdash; Applied Work</span>
       <h1 class="section-title" style="font-size:clamp(2.1rem,4.4vw,3.3rem);">Projects &amp; Competitions</h1>
-      <p class="section-sub">Eight cases across startup building, agency-grade research, integrated marketing
+      <p class="section-sub">Nine cases across startup building, agency-grade research, integrated marketing
       communications and hands-on sales. Two competition wins, one national semifinal, and two commissioned
       research pieces &mdash; each one links to a full breakdown.</p>
       <div class="kpi-row" style="max-width:760px;">
-        <div class="kpi"><div class="k"><span data-count="8" data-dec="0">0</span></div><div class="v">Documented projects</div></div>
+        <div class="kpi"><div class="k"><span data-count="9" data-dec="0">0</span></div><div class="v">Documented projects</div></div>
         <div class="kpi g"><div class="k"><span data-count="3" data-dec="0">0</span></div><div class="v">Competition podium finishes</div></div>
         <div class="kpi y"><div class="k">143<span style="font-size:1rem;">%</span></div><div class="v">Revenue vs. target, MIMI Food</div></div>
       </div>
@@ -46,6 +46,22 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
             <h3>DL HOME &mdash; Champion, Click 2026 Breakthrough Startup Competition</h3>
             <p>Marketing Lead. From a whiteboard brainstorm to a functioning software prototype, with TAM-SAM-SOM sizing and a Bass Diffusion adoption model behind the pitch.</p>
             <div class="proj-meta"><span class="tag">Marketing Lead</span><span class="tag g">Market sizing</span><span class="tag y">Brand strategy</span></div>
+            <span class="proj-more">Read case</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- UHOMES -->
+      <div class="proj-item reveal d2" data-cat="startup imc">
+        <a class="proj" href="projects/uhomes.html">
+          <div class="proj-thumb">
+            <img src="assets/img/uhomes-2.png" alt="UHOMES startup project"><div class="veil"></div>
+          </div>
+          <div class="proj-body">
+            <span class="ribbon gold">Scored 9.5/10</span>
+            <h3>UHOMES &mdash; Startup Project (Leader &amp; Marketer)</h3>
+            <p>&ldquo;UHomes, ULife&rdquo;: an all-in-one rental platform with e-contracts and legal AI. Two-sided GTM targeting 200,000 downloads and 10% market share in year one.</p>
+            <div class="proj-meta"><span class="tag">Leader</span><span class="tag g">Two-sided platform</span><span class="tag y">Legal-Tech</span></div>
             <span class="proj-more">Read case</span>
           </div>
         </a>
