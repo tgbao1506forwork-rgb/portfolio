@@ -50,7 +50,7 @@ description-meta: "Leader & Marketer on UHOMES, an all-in-one rental platform wi
 
       <div class="reveal d2">
         <div class="shot framed">
-          <img src="../assets/img/uhomes-3.png" alt="UHOMES target customer analysis">
+          <img loading="lazy" decoding="async" src="../assets/img/thumbs/uhomes-3.jpg" data-full="../assets/img/uhomes-3.png" alt="UHOMES target customer analysis">
           <div class="cap">Target customer &mdash; profile, pain points and psychology of the landlord segment.</div>
         </div>
       </div>
@@ -107,8 +107,8 @@ description-meta: "Leader & Marketer on UHOMES, an all-in-one rental platform wi
     </div>
 
     <div class="gal g2 reveal" style="margin-top:1.6rem;">
-      <div class="shot"><img src="../assets/img/uhomes-2.png" alt="UHOMES unique selling points"><div class="cap">The three USPs as presented in the pitch deck.</div></div>
-      <div class="shot"><img src="../assets/img/uhomes-1.png" alt="UHOMES business model canvas"><div class="cap">Business Model Canvas &mdash; partners, resources, value proposition, revenue streams and segmentation.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/uhomes-2.jpg" data-full="../assets/img/uhomes-2.png" alt="UHOMES unique selling points"><div class="cap">The three USPs as presented in the pitch deck.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/uhomes-1.jpg" data-full="../assets/img/uhomes-1.png" alt="UHOMES business model canvas"><div class="cap">Business Model Canvas &mdash; partners, resources, value proposition, revenue streams and segmentation.</div></div>
     </div>
   </div>
 </section>

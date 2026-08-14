@@ -44,7 +44,7 @@ description-meta: "A mixed-method research architecture for LOF Malto covering b
       </div>
 
       <div class="reveal d2">
-        <div class="shot"><img src="../assets/img/gcomm-p-01.jpg" alt="LOF Malto research proposal cover"><div class="cap">Proposal cover &mdash; Strategic Insights &amp; Category Expansion.</div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/gcomm-p-01.jpg" data-full="../assets/img/gcomm-p-01.jpg" alt="LOF Malto research proposal cover"><div class="cap">Proposal cover &mdash; Strategic Insights &amp; Category Expansion.</div></div>
       </div>
     </div>
   </div>
@@ -141,8 +141,8 @@ description-meta: "A mixed-method research architecture for LOF Malto covering b
     </div>
 
     <div class="gal g2 reveal" style="margin-top:1.6rem;">
-      <div class="shot"><img src="../assets/img/gcomm-p-04.jpg" alt="Diagnostic matrix"><div class="cap">The diagnostic matrix as presented.</div></div>
-      <div class="shot"><img src="../assets/img/gcomm-p-05.jpg" alt="Target ecosystem and competitive landscape"><div class="cap">Target ecosystem &amp; competitive radar &mdash; Milo as the direct benchmark; TH True Milk, Yomost and Nutriboost competing for share of throat, teen allowance and parent approval.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/gcomm-p-04.jpg" data-full="../assets/img/gcomm-p-04.jpg" alt="Diagnostic matrix"><div class="cap">The diagnostic matrix as presented.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/gcomm-p-05.jpg" data-full="../assets/img/gcomm-p-05.jpg" alt="Target ecosystem and competitive landscape"><div class="cap">Target ecosystem &amp; competitive radar &mdash; Milo as the direct benchmark; TH True Milk, Yomost and Nutriboost competing for share of throat, teen allowance and parent approval.</div></div>
     </div>
   </div>
 </section>
@@ -172,9 +172,9 @@ description-meta: "A mixed-method research architecture for LOF Malto covering b
     </div>
 
     <div class="gal g3 reveal" style="margin-top:1.6rem;">
-      <div class="shot"><img src="../assets/img/gcomm-p-06.jpg" alt="Mixed-method design"><div class="cap">Three-phase mixed-method design.</div></div>
-      <div class="shot"><img src="../assets/img/gcomm-p-08.jpg" alt="Qualitative methodologies"><div class="cap">Customer listening &mdash; qualitative methodologies.</div></div>
-      <div class="shot"><img src="../assets/img/gcomm-p-09.jpg" alt="Quantitative methodologies"><div class="cap">Performance measurement &mdash; quantitative methodologies.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/gcomm-p-06.jpg" data-full="../assets/img/gcomm-p-06.jpg" alt="Mixed-method design"><div class="cap">Three-phase mixed-method design.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/gcomm-p-08.jpg" data-full="../assets/img/gcomm-p-08.jpg" alt="Qualitative methodologies"><div class="cap">Customer listening &mdash; qualitative methodologies.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/gcomm-p-09.jpg" data-full="../assets/img/gcomm-p-09.jpg" alt="Quantitative methodologies"><div class="cap">Performance measurement &mdash; quantitative methodologies.</div></div>
     </div>
   </div>
 </section>
@@ -196,8 +196,8 @@ description-meta: "A mixed-method research architecture for LOF Malto covering b
     </div>
 
     <div class="gal g2 reveal" style="margin-top:2.2rem;">
-      <div class="shot"><img src="../assets/img/gcomm-p-10.jpg" alt="Execution blueprint"><div class="cap">The full research plan matrix.</div></div>
-      <div class="shot"><img src="../assets/img/gcomm-p-11.jpg" alt="Dyadic interview framework"><div class="cap">Research demonstration &mdash; a sample dyadic discussion guide exploring shopper/consumer friction and campaign resonance.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/gcomm-p-10.jpg" data-full="../assets/img/gcomm-p-10.jpg" alt="Execution blueprint"><div class="cap">The full research plan matrix.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/gcomm-p-11.jpg" data-full="../assets/img/gcomm-p-11.jpg" alt="Dyadic interview framework"><div class="cap">Research demonstration &mdash; a sample dyadic discussion guide exploring shopper/consumer friction and campaign resonance.</div></div>
     </div>
 
     <div class="quote reveal" style="margin-top:2.2rem;">

@@ -39,7 +39,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d1" data-cat="startup imc">
         <a class="proj" href="projects/dl-home.html">
           <div class="proj-thumb">
-            <img src="assets/img/click-1.jpg" alt="DL HOME - Click 2026 Champion"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/click-1.jpg" data-full="assets/img/click-1.jpg" alt="DL HOME - Click 2026 Champion"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon gold">Champion</span>
@@ -55,7 +55,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d2" data-cat="startup imc">
         <a class="proj" href="projects/uhomes.html">
           <div class="proj-thumb">
-            <img src="assets/img/uhomes-2.png" alt="UHOMES startup project"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/uhomes-2.jpg" data-full="assets/img/uhomes-2.png" alt="UHOMES startup project"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon gold">Scored 9.5/10</span>
@@ -71,7 +71,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d2" data-cat="startup imc">
         <a class="proj" href="projects/entrancix.html">
           <div class="proj-thumb">
-            <img src="assets/img/entrancix-2.png" alt="ENTRANCIX - ULAW Startup Competition"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/entrancix-2.jpg" data-full="assets/img/entrancix-2.png" alt="ENTRANCIX - ULAW Startup Competition"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon blue">2nd Runner-up</span>
@@ -87,7 +87,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d3" data-cat="research imc">
         <a class="proj" href="projects/lof-malto.html">
           <div class="proj-thumb">
-            <img src="assets/img/gcomm-p-01.jpg" alt="LOF Malto research proposal for GCOMM"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/gcomm-p-01.jpg" data-full="assets/img/gcomm-p-01.jpg" alt="LOF Malto research proposal for GCOMM"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon new">New</span>
@@ -103,7 +103,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d1" data-cat="research imc">
         <a class="proj" href="projects/youtube-psychology.html">
           <div class="proj-thumb">
-            <img src="assets/img/yt-2.png" alt="Psychology Simplified YouTube channel analysis"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/yt-2.jpg" data-full="assets/img/yt-2.png" alt="Psychology Simplified YouTube channel analysis"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon new">New</span>
@@ -119,7 +119,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d2" data-cat="startup">
         <a class="proj" href="projects/digitalize-labs.html">
           <div class="proj-thumb">
-            <img src="assets/img/digitalize-labs.png" alt="Digitalize Labs - DL Solution"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/digitalize-labs.jpg" data-full="assets/img/digitalize-labs.png" alt="Digitalize Labs - DL Solution"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon green">Top 5 ULAW &middot; National</span>
@@ -135,7 +135,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d3" data-cat="imc">
         <a class="proj" href="projects/marketing-arena.html">
           <div class="proj-thumb">
-            <img src="assets/img/marketing-arena.png" alt="Marketing Arena 2025"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/marketing-arena.jpg" data-full="assets/img/marketing-arena.png" alt="Marketing Arena 2025"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon">Strategic planner</span>
@@ -151,7 +151,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d1" data-cat="imc">
         <a class="proj" href="projects/maggi.html">
           <div class="proj-thumb">
-            <img src="assets/img/maggi.png" alt="Maggi Peanut Oil academic project"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/maggi.jpg" data-full="assets/img/maggi.png" alt="Maggi Peanut Oil academic project"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon gold">Scored 10/10</span>
@@ -167,7 +167,7 @@ description-meta: "Eight projects: startup ventures, agency research proposals, 
       <div class="proj-item reveal d2" data-cat="sales imc">
         <a class="proj" href="projects/mimi-food.html">
           <div class="proj-thumb">
-            <img src="assets/img/mimi-1.png" alt="MIMI Food sales management project"><div class="veil"></div>
+            <img loading="lazy" decoding="async" src="assets/img/thumbs/mimi-1.jpg" data-full="assets/img/mimi-1.png" alt="MIMI Food sales management project"><div class="veil"></div>
           </div>
           <div class="proj-body">
             <span class="ribbon green">143% of target</span>

@@ -52,7 +52,7 @@ description-meta: "Get in touch with Thai Gia Bao — email, phone, LinkedIn, ba
 
       <div class="reveal d2">
         <div class="hero-photo" style="max-width:420px;margin-inline:auto;">
-          <div class="frame"><img src="assets/img/cover-portrait.jpg" alt="Thai Gia Bao"></div>
+          <div class="frame"><img loading="lazy" decoding="async" src="assets/img/thumbs/cover-portrait.jpg" data-full="assets/img/cover-portrait.jpg" alt="Thai Gia Bao"></div>
           <div class="float-chip a"><span class="dot"></span> Open to work</div>
           <div class="float-chip c"><span class="dot"></span> Ho Chi Minh City</div>
         </div>

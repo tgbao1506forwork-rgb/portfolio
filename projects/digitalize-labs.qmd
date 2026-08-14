@@ -37,7 +37,7 @@ description-meta: "AI solution for legal document digitisation. Top 5 ULAW repre
         </div>
       </div>
       <div class="reveal d2">
-        <div class="shot"><img src="../assets/img/digitalize-labs.png" alt="Digitalize Labs knowledge graph"><div class="cap">Knowledge Graph visualisation &mdash; documents as nodes, logical and semantic relationships as edges, rendered with Three.js and InstancedMesh for thousands of nodes at full frame rate.</div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/digitalize-labs.jpg" data-full="../assets/img/digitalize-labs.png" alt="Digitalize Labs knowledge graph"><div class="cap">Knowledge Graph visualisation &mdash; documents as nodes, logical and semantic relationships as edges, rendered with Three.js and InstancedMesh for thousands of nodes at full frame rate.</div></div>
       </div>
     </div>
   </div>

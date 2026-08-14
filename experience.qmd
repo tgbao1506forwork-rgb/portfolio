@@ -73,10 +73,10 @@ description-meta: "HR Team Leader at YNET Vietnam, LCOY organising committee, tu
         <div class="callout-x">
           <h4>Organisations</h4>
           <div class="gal g2" style="margin-top:.9rem;">
-            <div class="shot"><img src="assets/img/logo-ynet.png" alt="YNET Vietnam logo"><div class="cap">YNET Vietnam</div></div>
-            <div class="shot"><img src="assets/img/logo-oldcoffee.png" alt="Old Coffee Shop logo"><div class="cap">C&#7917;a H&agrave;ng C&agrave; Ph&ecirc; C&#361;</div></div>
-            <div class="shot"><img src="assets/img/logo-tmath.png" alt="T-MATH Education logo"><div class="cap">T-MATH Education</div></div>
-            <div class="shot"><img src="assets/img/logo-eteacher.png" alt="eTeacher logo"><div class="cap">eTeacher.vn</div></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/logo-ynet.jpg" data-full="assets/img/logo-ynet.png" alt="YNET Vietnam logo"><div class="cap">YNET Vietnam</div></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/logo-oldcoffee.jpg" data-full="assets/img/logo-oldcoffee.png" alt="Old Coffee Shop logo"><div class="cap">C&#7917;a H&agrave;ng C&agrave; Ph&ecirc; C&#361;</div></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/logo-tmath.jpg" data-full="assets/img/logo-tmath.png" alt="T-MATH Education logo"><div class="cap">T-MATH Education</div></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/logo-eteacher.jpg" data-full="assets/img/logo-eteacher.png" alt="eTeacher logo"><div class="cap">eTeacher.vn</div></div>
           </div>
         </div>
       </div>
@@ -113,9 +113,9 @@ description-meta: "HR Team Leader at YNET Vietnam, LCOY organising committee, tu
     </div>
 
     <div class="gal g3" style="margin-top:2rem;">
-      <div class="shot reveal d1"><img src="assets/img/cert-ynet.png" alt="YNET certificate"><div class="cap">Certificate of Appreciation &mdash; YNET Vietnam, Youth Climate Action Network.</div></div>
-      <div class="shot reveal d2"><img src="assets/img/cert-lcoy.png" alt="LCOY certificate"><div class="cap">Certificate of Contribution &mdash; LCOY Viet Nam 2023, organising committee.</div></div>
-      <div class="shot reveal d3"><img src="assets/img/cert-hrskyscape.png" alt="HR Skyscape certificate"><div class="cap">Certificate of Appreciation &mdash; HR SKYSCAPE 2023, Human Resources Department.</div></div>
+      <div class="shot reveal d1"><img loading="lazy" decoding="async" src="assets/img/thumbs/cert-ynet.jpg" data-full="assets/img/cert-ynet.png" alt="YNET certificate"><div class="cap">Certificate of Appreciation &mdash; YNET Vietnam, Youth Climate Action Network.</div></div>
+      <div class="shot reveal d2"><img loading="lazy" decoding="async" src="assets/img/thumbs/cert-lcoy.jpg" data-full="assets/img/cert-lcoy.png" alt="LCOY certificate"><div class="cap">Certificate of Contribution &mdash; LCOY Viet Nam 2023, organising committee.</div></div>
+      <div class="shot reveal d3"><img loading="lazy" decoding="async" src="assets/img/thumbs/cert-hrskyscape.jpg" data-full="assets/img/cert-hrskyscape.png" alt="HR Skyscape certificate"><div class="cap">Certificate of Appreciation &mdash; HR SKYSCAPE 2023, Human Resources Department.</div></div>
     </div>
   </div>
 </section>

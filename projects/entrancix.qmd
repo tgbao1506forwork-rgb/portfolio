@@ -42,8 +42,8 @@ description-meta: "Marketing Lead on ENTRANCIX, an AI-powered document and compl
         </div>
       </div>
       <div class="reveal d2">
-        <div class="shot"><img src="../assets/img/entrancix-2.png" alt="ENTRANCIX market research pitch"><div class="cap">Pitching the market research and business model canvas at the final round.</div></div>
-        <div class="shot" style="margin-top:1rem;"><img src="../assets/img/entrancix-1.jpg" alt="ENTRANCIX startup pitch final"><div class="cap">Startup Pitch final &mdash; ULAW Startup Competition.</div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/entrancix-2.jpg" data-full="../assets/img/entrancix-2.png" alt="ENTRANCIX market research pitch"><div class="cap">Pitching the market research and business model canvas at the final round.</div></div>
+        <div class="shot" style="margin-top:1rem;"><img loading="lazy" decoding="async" src="../assets/img/thumbs/entrancix-1.jpg" data-full="../assets/img/entrancix-1.jpg" alt="ENTRANCIX startup pitch final"><div class="cap">Startup Pitch final &mdash; ULAW Startup Competition.</div></div>
       </div>
     </div>
   </div>

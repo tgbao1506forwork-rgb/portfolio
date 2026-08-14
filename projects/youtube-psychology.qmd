@@ -52,7 +52,7 @@ description-meta: "Audience, format, thumbnail grammar and competitor deconstruc
       </div>
 
       <div class="reveal d2">
-        <div class="shot"><img src="../assets/img/yt-4.png" alt="Content pillar matrix"><div class="cap">Content-pillar matrix &mdash; each pillar plotted on viral potential against posting frequency, revealing an under-exploited high-viral, low-frequency corner: generational psychology.</div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/yt-4.jpg" data-full="../assets/img/yt-4.png" alt="Content pillar matrix"><div class="cap">Content-pillar matrix &mdash; each pillar plotted on viral potential against posting frequency, revealing an under-exploited high-viral, low-frequency corner: generational psychology.</div></div>
       </div>
     </div>
   </div>
@@ -241,9 +241,9 @@ description-meta: "Audience, format, thumbnail grammar and competitor deconstruc
     </div>
 
     <div class="gal g3 reveal" style="margin-top:2.2rem;">
-      <div class="shot"><img src="../assets/img/yt-2.png" alt="Trend topic chart"><div class="cap">Top 20 keywords by search volume and trend persistence (2025&ndash;2026).</div></div>
-      <div class="shot"><img src="../assets/img/yt-3.png" alt="Rising search trend chart"><div class="cap">Rising search trends across Google Search and YouTube combined.</div></div>
-      <div class="shot"><img src="../assets/img/yt-1.png" alt="Trend analysis chart"><div class="cap">Cross-platform trend comparison used to shortlist the topic set.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/yt-2.jpg" data-full="../assets/img/yt-2.png" alt="Trend topic chart"><div class="cap">Top 20 keywords by search volume and trend persistence (2025&ndash;2026).</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/yt-3.jpg" data-full="../assets/img/yt-3.png" alt="Rising search trend chart"><div class="cap">Rising search trends across Google Search and YouTube combined.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/yt-1.jpg" data-full="../assets/img/yt-1.png" alt="Trend analysis chart"><div class="cap">Cross-platform trend comparison used to shortlist the topic set.</div></div>
     </div>
 
     <div class="tbl-wrap wide reveal" style="margin-top:2.2rem;">

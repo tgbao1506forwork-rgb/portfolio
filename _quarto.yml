@@ -4,6 +4,9 @@ project:
   render:
     - "*.qmd"
     - "projects/*.qmd"
+  resources:
+    - "assets/img/**"
+    - "assets/docs/**"
 
 website:
   title: "Thai Gia Bao"

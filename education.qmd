@@ -88,19 +88,19 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
 
     <div class="gal g2" style="margin-top:3rem;">
       <div class="shot reveal d1">
-        <img src="assets/img/award-excellent-student.png" alt="Certificate of Merit - Outstanding Student of the Entire Course">
+        <img loading="lazy" decoding="async" src="assets/img/thumbs/award-excellent-student.jpg" data-full="assets/img/award-excellent-student.png" alt="Certificate of Merit - Outstanding Student of the Entire Course">
         <div class="cap"><strong>Certificate of Merit &mdash; Outstanding Student of the Entire Course</strong>, awarded by Ho Chi Minh City University of Law for sustained academic excellence across all four years.</div>
       </div>
       <div class="shot reveal d2">
-        <img src="assets/img/diploma.png" alt="Bachelor's degree diploma">
+        <img loading="lazy" decoding="async" src="assets/img/thumbs/diploma.jpg" data-full="assets/img/diploma.png" alt="Bachelor's degree diploma">
         <div class="cap"><strong>Bachelor&rsquo;s Degree in Business Administration</strong> &mdash; Ho Chi Minh City University of Law.</div>
       </div>
     </div>
 
     <div class="gal g3" style="margin-top:1rem;">
-      <div class="shot reveal d1"><img src="assets/img/transcript-1.png" alt="Academic transcript page 1"><div class="cap">Official academic transcript &mdash; page 1.</div></div>
-      <div class="shot reveal d2"><img src="assets/img/transcript-2.png" alt="Academic transcript page 2"><div class="cap">Official academic transcript &mdash; page 2.</div></div>
-      <div class="shot reveal d3"><img src="assets/img/toeic.png" alt="TOEIC certificate"><div class="cap">TOEIC Listening &amp; Reading &mdash; 720/990 (valid to 12/2027).</div></div>
+      <div class="shot reveal d1"><img loading="lazy" decoding="async" src="assets/img/thumbs/transcript-1.jpg" data-full="assets/img/transcript-1.png" alt="Academic transcript page 1"><div class="cap">Official academic transcript &mdash; page 1.</div></div>
+      <div class="shot reveal d2"><img loading="lazy" decoding="async" src="assets/img/thumbs/transcript-2.jpg" data-full="assets/img/transcript-2.png" alt="Academic transcript page 2"><div class="cap">Official academic transcript &mdash; page 2.</div></div>
+      <div class="shot reveal d3"><img loading="lazy" decoding="async" src="assets/img/thumbs/toeic.jpg" data-full="assets/img/toeic.png" alt="TOEIC certificate"><div class="cap">TOEIC Listening &amp; Reading &mdash; 720/990 (valid to 12/2027).</div></div>
     </div>
   </div>
 </section>
@@ -144,7 +144,7 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
       </div>
 
       <div class="reveal d2">
-        <div class="shot framed"><img src="assets/img/mbic-certificate.png" alt="MBIC 2026 Certificate of Presentation"><div class="cap"><strong>Certificate of Presentation &mdash; MBIC 2026</strong>, issued by VNU-HCM International University (No. GCN-MBIC2026-PRE-64).</div></div>
+        <div class="shot framed"><img loading="lazy" decoding="async" src="assets/img/thumbs/mbic-certificate.jpg" data-full="assets/img/mbic-certificate.png" alt="MBIC 2026 Certificate of Presentation"><div class="cap"><strong>Certificate of Presentation &mdash; MBIC 2026</strong>, issued by VNU-HCM International University (No. GCN-MBIC2026-PRE-64).</div></div>
       </div>
     </div>
 
@@ -152,10 +152,10 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
       <span class="eyebrow green">On stage</span>
       <h3 style="font-size:1.15rem;margin:.7rem 0 1.2rem;">From the thesis defence to the international conference floor</h3>
       <div class="gal g4">
-        <div class="shot fit"><img src="assets/img/thesis-presenter.png" alt="Graduation thesis defence"><div class="cap">Graduation thesis defence &mdash; scored 9.5/10.</div></div>
-        <div class="shot fit"><img src="assets/img/mbic-presenter-1.jpg" alt="Presenting at MBIC 2026"><div class="cap">Presenting the paper at MBIC 2026.</div></div>
-        <div class="shot fit"><img src="assets/img/mbic-presenter-2.jpg" alt="MBIC 2026 conference session"><div class="cap">MBIC 2026 &mdash; conference session.</div></div>
-        <div class="shot fit"><img src="assets/img/mbic-presenter-3.jpg" alt="MBIC 2026 conference"><div class="cap">MBIC 2026 &mdash; International University, VNU-HCM.</div></div>
+        <div class="shot fit"><img loading="lazy" decoding="async" src="assets/img/thumbs/thesis-presenter.jpg" data-full="assets/img/thesis-presenter.png" alt="Graduation thesis defence"><div class="cap">Graduation thesis defence &mdash; scored 9.5/10.</div></div>
+        <div class="shot fit"><img loading="lazy" decoding="async" src="assets/img/thumbs/mbic-presenter-1.jpg" data-full="assets/img/mbic-presenter-1.jpg" alt="Presenting at MBIC 2026"><div class="cap">Presenting the paper at MBIC 2026.</div></div>
+        <div class="shot fit"><img loading="lazy" decoding="async" src="assets/img/thumbs/mbic-presenter-2.jpg" data-full="assets/img/mbic-presenter-2.jpg" alt="MBIC 2026 conference session"><div class="cap">MBIC 2026 &mdash; conference session.</div></div>
+        <div class="shot fit"><img loading="lazy" decoding="async" src="assets/img/thumbs/mbic-presenter-3.jpg" data-full="assets/img/mbic-presenter-3.jpg" alt="MBIC 2026 conference"><div class="cap">MBIC 2026 &mdash; International University, VNU-HCM.</div></div>
       </div>
     </div>
   </div>
@@ -202,12 +202,12 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
 
       <div class="reveal d2">
         <div class="shot framed">
-          <img src="assets/img/bdp6-1.png" alt="Callon's Thematic Matrix Map">
+          <img loading="lazy" decoding="async" src="assets/img/thumbs/bdp6-1.jpg" data-full="assets/img/bdp6-1.png" alt="Callon's Thematic Matrix Map">
           <div class="cap"><strong>Callon&rsquo;s Thematic Matrix Map</strong> &mdash; plotting each theme by centrality and density to separate motor, basic, niche and emerging themes.</div>
         </div>
         <div class="gal g2" style="margin-top:1rem;">
-          <div class="shot"><img src="assets/img/bdp6-3.png" alt="Trend topics over time"><div class="cap">Trend topics by term frequency, 2022&ndash;2026.</div></div>
-          <div class="shot"><img src="assets/img/bdp6-2.png" alt="Country scientific production"><div class="cap">Country scientific production across the corpus.</div></div>
+          <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/bdp6-3.jpg" data-full="assets/img/bdp6-3.png" alt="Trend topics over time"><div class="cap">Trend topics by term frequency, 2022&ndash;2026.</div></div>
+          <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/bdp6-2.jpg" data-full="assets/img/bdp6-2.png" alt="Country scientific production"><div class="cap">Country scientific production across the corpus.</div></div>
         </div>
       </div>
     </div>
@@ -235,7 +235,7 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
           <li><strong>Insight:</strong> Corporate Social Responsibility and Brand Credibility are the two forces that actually shape EV loyalty &mdash; leading to a proposed Net-Zero communication strategy for manufacturers.</li>
         </ul>
         <div class="shot framed" style="margin-top:1.2rem;">
-          <img src="assets/img/eureka-certificates.png" alt="Euréka XXVII 2025 Student Scientific Research Prize certificates">
+          <img loading="lazy" decoding="async" src="assets/img/thumbs/eureka-certificates.jpg" data-full="assets/img/eureka-certificates.png" alt="Euréka XXVII 2025 Student Scientific Research Prize certificates">
           <div class="cap"><strong>Eur&eacute;ka XXVII 2025</strong> &mdash; Student Scientific Research Prize certificates, Ho Chi Minh City Communist Youth Union &amp; VNU-HCM, 29 October 2025.</div>
         </div>
       </div>
@@ -249,7 +249,7 @@ description-meta: "Bachelor of Business Administration at ULAW, GPA 8.6/10, Outs
           <li><strong>Framework:</strong> Approached the problem from two angles &mdash; behavioural psychology (awareness &rarr; attitude &rarr; behaviour) and communication (influencer content, imagery and style).</li>
           <li><strong>Output:</strong> Two themes of practical implications, one for influencers and one for green brands, to convert Gen Z intent into a green choice.</li>
         </ul>
-        <div class="shot" style="margin-top:1.2rem;"><img src="assets/img/research-influencer.png" alt="Influencer and green brand research"></div>
+        <div class="shot" style="margin-top:1.2rem;"><img loading="lazy" decoding="async" src="assets/img/thumbs/research-influencer.jpg" data-full="assets/img/research-influencer.png" alt="Influencer and green brand research"></div>
       </div>
 
     </div>

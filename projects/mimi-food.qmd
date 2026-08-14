@@ -42,14 +42,14 @@ description-meta: "Distribution Channel & Digital Marketing Manager: 143% of rev
         </div>
       </div>
       <div class="reveal d2">
-        <div class="shot"><img src="../assets/img/mimi-2.png" alt="MIMI Food fanpage roadmap"><div class="cap">Fanpage build roadmap and content direction across establish / develop / maintain stages.</div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/mimi-2.jpg" data-full="../assets/img/mimi-2.png" alt="MIMI Food fanpage roadmap"><div class="cap">Fanpage build roadmap and content direction across establish / develop / maintain stages.</div></div>
       </div>
     </div>
 
     <div class="gal g3 reveal" style="margin-top:2rem;">
-      <div class="shot"><img src="../assets/img/mimi-3.png" alt="MIMI Food performance statistics"><div class="cap">Overall performance statistics &mdash; reach, audience age and geography.</div></div>
-      <div class="shot"><img src="../assets/img/mimi-4.png" alt="MIMI Food voucher programme"><div class="cap">The voucher programme and its measured revenue result.</div></div>
-      <div class="shot"><img src="../assets/img/mimi-1.png" alt="MIMI Food brand"><div class="cap">MIMI Food &mdash; brand identity for the campaign.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/mimi-3.jpg" data-full="../assets/img/mimi-3.png" alt="MIMI Food performance statistics"><div class="cap">Overall performance statistics &mdash; reach, audience age and geography.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/mimi-4.jpg" data-full="../assets/img/mimi-4.png" alt="MIMI Food voucher programme"><div class="cap">The voucher programme and its measured revenue result.</div></div>
+      <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/mimi-1.jpg" data-full="../assets/img/mimi-1.png" alt="MIMI Food brand"><div class="cap">MIMI Food &mdash; brand identity for the campaign.</div></div>
     </div>
   </div>
 </section>

@@ -39,7 +39,7 @@ description-meta: "A 10/10 product-extension plan for Nestlé's Maggi: SWOT, Por
         </div>
       </div>
       <div class="reveal d2">
-        <div class="shot"><img src="../assets/img/maggi.png" alt="Maggi SWOT analysis and market overview"><div class="cap">SWOT analysis and market overview from the submitted deck.</div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="../assets/img/thumbs/maggi.jpg" data-full="../assets/img/maggi.png" alt="Maggi SWOT analysis and market overview"><div class="cap">SWOT analysis and market overview from the submitted deck.</div></div>
       </div>
     </div>
   </div>

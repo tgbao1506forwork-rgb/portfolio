@@ -40,7 +40,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
       </div>
 
       <div class="hero-photo reveal d2">
-        <div class="frame"><img src="assets/img/hero-portrait.jpg" alt="Thai Gia Bao"></div>
+        <div class="frame"><img loading="eager" fetchpriority="high" decoding="async" src="assets/img/thumbs/hero-portrait.jpg" data-full="assets/img/hero-portrait.jpg" alt="Thai Gia Bao"></div>
         <div class="float-chip a"><span class="dot"></span> Champion &middot; Click 2026</div>
         <div class="float-chip b"><span class="dot"></span> MBIC 2026 Presenter</div>
         <div class="float-chip c"><span class="dot"></span> RStudio &middot; SQL &middot; SPSS</div>
@@ -102,7 +102,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
 
       <div class="reveal d2">
         <div class="shot framed">
-          <img src="assets/img/about-2.jpg" alt="Receiving the Bachelor's degree at the ULAW graduation ceremony">
+          <img loading="lazy" decoding="async" src="assets/img/thumbs/about-2.jpg" data-full="assets/img/about-2.jpg" alt="Receiving the Bachelor's degree at the ULAW graduation ceremony">
           <div class="cap">Graduation day at Ho Chi Minh City University of Law &mdash; receiving the Bachelor of Business Administration degree.</div>
         </div>
         <div class="kpi-row" style="grid-template-columns:repeat(2,1fr);margin-top:1rem;">
@@ -128,7 +128,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
       </div>
       <div class="reveal d2">
         <div class="shot framed">
-          <img src="assets/img/about-1.jpg" alt="Thai Gia Bao">
+          <img loading="lazy" decoding="async" src="assets/img/thumbs/about-1.jpg" data-full="assets/img/about-1.jpg" alt="Thai Gia Bao">
         </div>
       </div>
     </div>
@@ -159,10 +159,10 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
           </div>
         </div>
         <div class="shot" style="margin-top:1.4rem;">
-          <img src="assets/img/fav-industry.png" alt="Favourite industries">
+          <img loading="lazy" decoding="async" src="assets/img/thumbs/fav-industry.jpg" data-full="assets/img/fav-industry.png" alt="Favourite industries">
         </div>
         <div class="shot framed" style="margin-top:1rem;">
-          <img src="assets/img/under-fav-industry.png" alt="SQL Intermediate certificate — Xóm Data Academy">
+          <img loading="lazy" decoding="async" src="assets/img/thumbs/under-fav-industry.jpg" data-full="assets/img/under-fav-industry.png" alt="SQL Intermediate certificate — Xóm Data Academy">
           <div class="cap"><strong>SQL Intermediate</strong> &mdash; X&oacute;m Data Academy, issued 21/07/2026 (Credential ID XA-ZNC7G4).</div>
         </div>
       </div>
@@ -189,7 +189,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
         </div>
 
         <div class="shot" style="margin-top:1.4rem;">
-          <img src="assets/img/tech-skills.png" alt="Technical skills">
+          <img loading="lazy" decoding="async" src="assets/img/thumbs/tech-skills.jpg" data-full="assets/img/tech-skills.png" alt="Technical skills">
         </div>
       </div>
 
@@ -207,10 +207,10 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
     </div>
 
     <div class="gal g2" style="margin-top:3rem;">
-      <div class="shot reveal d1"><img src="assets/img/ai-dashboard.png" alt="AI-powered time management dashboard"><div class="cap">Built AI-powered time-management dashboards &mdash; 7 major tasks, 41 sub-tasks, live deadline &amp; overdue tracking across 8 parallel projects.</div></div>
-      <div class="shot reveal d2"><img src="assets/img/ai-rstudio.png" alt="RStudio and SQL code generated with AI"><div class="cap">Used AI to generate RStudio &amp; SQL code for data management and analytics &mdash; from query to ggplot2 chart.</div></div>
-      <div class="shot reveal d3"><img src="assets/img/ai-content-1.png" alt="AI content planning system"><div class="cap">Content-planning sheet with tone-of-voice guardrails feeding an automated generation pipeline.</div></div>
-      <div class="shot reveal d4"><img src="assets/img/ai-content-2.png" alt="Apps Script content automation"><div class="cap">Google Apps Script + Gemini API: on-edit triggers that produce on-demand copy and auto-designed images.</div></div>
+      <div class="shot reveal d1"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-dashboard.jpg" data-full="assets/img/ai-dashboard.png" alt="AI-powered time management dashboard"><div class="cap">Built AI-powered time-management dashboards &mdash; 7 major tasks, 41 sub-tasks, live deadline &amp; overdue tracking across 8 parallel projects.</div></div>
+      <div class="shot reveal d2"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-rstudio.jpg" data-full="assets/img/ai-rstudio.png" alt="RStudio and SQL code generated with AI"><div class="cap">Used AI to generate RStudio &amp; SQL code for data management and analytics &mdash; from query to ggplot2 chart.</div></div>
+      <div class="shot reveal d3"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-content-1.jpg" data-full="assets/img/ai-content-1.png" alt="AI content planning system"><div class="cap">Content-planning sheet with tone-of-voice guardrails feeding an automated generation pipeline.</div></div>
+      <div class="shot reveal d4"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-content-2.jpg" data-full="assets/img/ai-content-2.png" alt="Apps Script content automation"><div class="cap">Google Apps Script + Gemini API: on-edit triggers that produce on-demand copy and auto-designed images.</div></div>
     </div>
 
     <div class="reveal" style="margin-top:3.4rem;">
@@ -220,7 +220,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
           <h3 class="section-title" style="font-size:clamp(1.5rem,2.4vw,2rem);margin-top:.8rem;">The complete Google AI track</h3>
           <p class="section-sub">Seven course certificates authorised by <strong>Google</strong> and delivered through
           <strong>Coursera</strong>, completed in August 2026 &mdash; the full path from fundamentals to shipping an
-          application. Click any certificate to view it full size and verify.</p>
+          application. Click any certificate to open the full-resolution version and verify it.</p>
         </div>
         <div class="kpi-row" style="grid-template-columns:repeat(2,1fr);margin:0;min-width:260px;">
           <div class="kpi g"><div class="k"><span data-count="7" data-dec="0">0</span></div><div class="v">Google AI courses completed</div></div>
@@ -228,14 +228,33 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
         </div>
       </div>
 
-      <div class="gal auto" style="margin-top:2rem;">
-        <div class="shot cert"><img src="assets/img/ai-cert-1.png" alt="Google AI Fundamentals certificate"><div class="cap"><strong>AI Fundamentals</strong><span>Google &middot; Coursera</span></div></div>
-        <div class="shot cert"><img src="assets/img/ai-cert-2.png" alt="Google AI for Brainstorming and Planning certificate"><div class="cap"><strong>AI for Brainstorming and Planning</strong><span>Google &middot; Coursera</span></div></div>
-        <div class="shot cert"><img src="assets/img/ai-cert-3.png" alt="Google AI for Research and Insights certificate"><div class="cap"><strong>AI for Research and Insights</strong><span>Google &middot; Coursera</span></div></div>
-        <div class="shot cert"><img src="assets/img/ai-cert-4.png" alt="Google AI for Data Analysis certificate"><div class="cap"><strong>AI for Data Analysis</strong><span>Google &middot; Coursera</span></div></div>
-        <div class="shot cert"><img src="assets/img/ai-cert-5.png" alt="Google AI for Writing and Communicating certificate"><div class="cap"><strong>AI for Writing and Communicating</strong><span>Google &middot; Coursera</span></div></div>
-        <div class="shot cert"><img src="assets/img/ai-cert-6.png" alt="Google AI for App Building certificate"><div class="cap"><strong>AI for App Building</strong><span>Google &middot; Coursera</span></div></div>
-        <div class="shot cert"><img src="assets/img/ai-cert-7.png" alt="Google AI for App Deployment certificate"><div class="cap"><strong>AI for App Deployment</strong><span>Google &middot; Coursera</span></div></div>
+      <div class="cert-rows" style="margin-top:1.8rem;">
+
+        <div class="cert-row">
+          <div class="cert-row-label"><span>01</span> Foundation &amp; thinking</div>
+          <div class="cert-line">
+          <div class="shot cert"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-cert-1.jpg" data-full="assets/img/ai-cert-1.png" alt="Google AI Fundamentals certificate"><div class="cap"><strong>AI Fundamentals</strong><span>Google &middot; Coursera</span></div></div>
+          <div class="shot cert"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-cert-2.jpg" data-full="assets/img/ai-cert-2.png" alt="Google AI for Brainstorming and Planning certificate"><div class="cap"><strong>AI for Brainstorming and Planning</strong><span>Google &middot; Coursera</span></div></div>
+          <div class="shot cert"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-cert-3.jpg" data-full="assets/img/ai-cert-3.png" alt="Google AI for Research and Insights certificate"><div class="cap"><strong>AI for Research and Insights</strong><span>Google &middot; Coursera</span></div></div>
+          </div>
+        </div>
+
+        <div class="cert-row">
+          <div class="cert-row-label"><span>02</span> Analysis &amp; communication</div>
+          <div class="cert-line">
+          <div class="shot cert"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-cert-4.jpg" data-full="assets/img/ai-cert-4.png" alt="Google AI for Data Analysis certificate"><div class="cap"><strong>AI for Data Analysis</strong><span>Google &middot; Coursera</span></div></div>
+          <div class="shot cert"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-cert-5.jpg" data-full="assets/img/ai-cert-5.png" alt="Google AI for Writing and Communicating certificate"><div class="cap"><strong>AI for Writing and Communicating</strong><span>Google &middot; Coursera</span></div></div>
+          </div>
+        </div>
+
+        <div class="cert-row">
+          <div class="cert-row-label"><span>03</span> Build &amp; ship</div>
+          <div class="cert-line">
+          <div class="shot cert"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-cert-6.jpg" data-full="assets/img/ai-cert-6.png" alt="Google AI for App Building certificate"><div class="cap"><strong>AI for App Building</strong><span>Google &middot; Coursera</span></div></div>
+          <div class="shot cert"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-cert-7.jpg" data-full="assets/img/ai-cert-7.png" alt="Google AI for App Deployment certificate"><div class="cap"><strong>AI for App Deployment</strong><span>Google &middot; Coursera</span></div></div>
+          </div>
+        </div>
+
       </div>
 
       <div class="callout-x g" style="margin-top:1.6rem;">

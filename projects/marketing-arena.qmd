@@ -31,7 +31,7 @@ description-meta: "Two strategic planner briefs: a Gen Z skincare big idea for C
           <li><strong>Target:</strong> 4,000 new purchases per month.</li>
           <li><strong>Skills gained:</strong> Consumer insight, IMC planning, creative strategy.</li>
         </ul>
-        <div class="shot" style="margin-top:1.2rem;"><img src="../assets/img/marketing-arena.png" alt="Cetaphil customer understanding"><div class="cap">Customer understanding &mdash; demographics, media behaviour, skincare behaviour, psychology and purchase behaviour.</div></div>
+        <div class="shot" style="margin-top:1.2rem;"><img loading="lazy" decoding="async" src="../assets/img/thumbs/marketing-arena.jpg" data-full="../assets/img/marketing-arena.png" alt="Cetaphil customer understanding"><div class="cap">Customer understanding &mdash; demographics, media behaviour, skincare behaviour, psychology and purchase behaviour.</div></div>
       </div>
 
       <div class="card-x reveal d2">
@@ -43,7 +43,7 @@ description-meta: "Two strategic planner briefs: a Gen Z skincare big idea for C
           <li><strong>Deployment:</strong> A two-stage plan &mdash; 2 months of awareness (2B VND) built on a 5-minute TVC, then 4 months of conversion (3B VND) via KOL storytelling with #PNJmyRefinia, retargeting, pop-up mini events and CRM.</li>
           <li><strong>Budget:</strong> <strong>5 Billion VND</strong> allocated across an integrated campaign.</li>
         </ul>
-        <div class="shot" style="margin-top:1.2rem;"><img src="../assets/img/smaze-pnj.png" alt="PNJ Refinia deployment plan"><div class="cap">Deployment plan &mdash; key messages, objectives, hooks, supporting tactics and budget split across awareness and conversion.</div></div>
+        <div class="shot" style="margin-top:1.2rem;"><img loading="lazy" decoding="async" src="../assets/img/thumbs/smaze-pnj.jpg" data-full="../assets/img/smaze-pnj.png" alt="PNJ Refinia deployment plan"><div class="cap">Deployment plan &mdash; key messages, objectives, hooks, supporting tactics and budget split across awareness and conversion.</div></div>
       </div>
 
     </div>
