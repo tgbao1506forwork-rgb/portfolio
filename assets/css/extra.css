@@ -967,3 +967,27 @@ table.x tbody tr:hover { background: var(--green-50); }
   .grad-text, .hero-photo .frame, .shot.framed { animation: none; }
   .float-chip .dot::after { animation: none; opacity: 0; }
 }
+
+/* ---------- 20. Certificate strip (AI in practice) ---------- */
+.cert-head {
+  display: grid; grid-template-columns: 1fr auto; gap: 1.8rem; align-items: end;
+}
+.cert-head > * { min-width: 0; }
+@media (max-width: 900px) { .cert-head { grid-template-columns: 1fr; } }
+
+.gal.auto { display: flex; flex-wrap: wrap; justify-content: center; }
+.gal.auto > * { flex: 0 1 232px; }
+.shot.cert {
+  border: 0; padding: 5px; border-radius: 16px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--green) 52%, var(--cyan) 100%);
+  background-size: 240% 240%; animation: ringflow 16s ease-in-out infinite;
+}
+.shot.cert img { border-radius: 11px 11px 0 0; aspect-ratio: 4/3; object-fit: cover; object-position: 50% 38%; }
+.shot.cert .cap {
+  background: #fff; border: 0; border-radius: 0 0 11px 11px; padding: .7rem .85rem;
+  display: flex; flex-direction: column; gap: .15rem; line-height: 1.35;
+}
+.shot.cert .cap strong { color: var(--navy); font-size: .84rem; }
+.shot.cert .cap span   { color: var(--muted); font-size: .74rem; font-weight: 600; letter-spacing: .04em; }
+.gal.auto .shot::after { display: none; }
+@media (prefers-reduced-motion: reduce) { .shot.cert { animation: none; } }
