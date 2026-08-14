@@ -212,6 +212,39 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
       <div class="shot reveal d3"><img src="assets/img/ai-content-1.png" alt="AI content planning system"><div class="cap">Content-planning sheet with tone-of-voice guardrails feeding an automated generation pipeline.</div></div>
       <div class="shot reveal d4"><img src="assets/img/ai-content-2.png" alt="Apps Script content automation"><div class="cap">Google Apps Script + Gemini API: on-edit triggers that produce on-demand copy and auto-designed images.</div></div>
     </div>
+
+    <div class="reveal" style="margin-top:3.4rem;">
+      <div class="cert-head">
+        <div>
+          <span class="eyebrow green">Certified</span>
+          <h3 class="section-title" style="font-size:clamp(1.5rem,2.4vw,2rem);margin-top:.8rem;">The complete Google AI track</h3>
+          <p class="section-sub">Seven course certificates authorised by <strong>Google</strong> and delivered through
+          <strong>Coursera</strong>, completed in August 2026 &mdash; the full path from fundamentals to shipping an
+          application. Click any certificate to view it full size and verify.</p>
+        </div>
+        <div class="kpi-row" style="grid-template-columns:repeat(2,1fr);margin:0;min-width:260px;">
+          <div class="kpi g"><div class="k"><span data-count="7" data-dec="0">0</span></div><div class="v">Google AI courses completed</div></div>
+          <div class="kpi"><div class="k">2026</div><div class="v">All verified in August</div></div>
+        </div>
+      </div>
+
+      <div class="gal auto" style="margin-top:2rem;">
+        <div class="shot cert"><img src="assets/img/ai-cert-1.png" alt="Google AI Fundamentals certificate"><div class="cap"><strong>AI Fundamentals</strong><span>Google &middot; Coursera</span></div></div>
+        <div class="shot cert"><img src="assets/img/ai-cert-2.png" alt="Google AI for Brainstorming and Planning certificate"><div class="cap"><strong>AI for Brainstorming and Planning</strong><span>Google &middot; Coursera</span></div></div>
+        <div class="shot cert"><img src="assets/img/ai-cert-3.png" alt="Google AI for Research and Insights certificate"><div class="cap"><strong>AI for Research and Insights</strong><span>Google &middot; Coursera</span></div></div>
+        <div class="shot cert"><img src="assets/img/ai-cert-4.png" alt="Google AI for Data Analysis certificate"><div class="cap"><strong>AI for Data Analysis</strong><span>Google &middot; Coursera</span></div></div>
+        <div class="shot cert"><img src="assets/img/ai-cert-5.png" alt="Google AI for Writing and Communicating certificate"><div class="cap"><strong>AI for Writing and Communicating</strong><span>Google &middot; Coursera</span></div></div>
+        <div class="shot cert"><img src="assets/img/ai-cert-6.png" alt="Google AI for App Building certificate"><div class="cap"><strong>AI for App Building</strong><span>Google &middot; Coursera</span></div></div>
+        <div class="shot cert"><img src="assets/img/ai-cert-7.png" alt="Google AI for App Deployment certificate"><div class="cap"><strong>AI for App Deployment</strong><span>Google &middot; Coursera</span></div></div>
+      </div>
+
+      <div class="callout-x g" style="margin-top:1.6rem;">
+        <p style="margin:0;font-size:.95rem;color:#33475B;">Taken as a set, the track mirrors how I actually work:
+        <strong>research and insight</strong> to frame the question, <strong>data analysis</strong> to answer it,
+        <strong>writing</strong> to make it land, and <strong>app building and deployment</strong> so the workflow
+        survives after the project ends.</p>
+      </div>
+    </div>
   </div>
 </section>
 
