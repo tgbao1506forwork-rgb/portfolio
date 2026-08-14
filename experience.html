@@ -240,10 +240,10 @@ ul.task-list li input[type="checkbox"] {
         <div class="callout-x">
           <h4>Organisations</h4>
           <div class="gal g2" style="margin-top:.9rem;">
-            <div class="shot"><img src="assets/img/logo-ynet.png" alt="YNET Vietnam logo"><div class="cap">YNET Vietnam</div></div>
-            <div class="shot"><img src="assets/img/logo-oldcoffee.png" alt="Old Coffee Shop logo"><div class="cap">Cửa Hàng Cà Phê Cũ</div></div>
-            <div class="shot"><img src="assets/img/logo-tmath.png" alt="T-MATH Education logo"><div class="cap">T-MATH Education</div></div>
-            <div class="shot"><img src="assets/img/logo-eteacher.png" alt="eTeacher logo"><div class="cap">eTeacher.vn</div></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/logo-ynet.jpg" data-full="assets/img/logo-ynet.png" alt="YNET Vietnam logo"><div class="cap">YNET Vietnam</div></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/logo-oldcoffee.jpg" data-full="assets/img/logo-oldcoffee.png" alt="Old Coffee Shop logo"><div class="cap">Cửa Hàng Cà Phê Cũ</div></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/logo-tmath.jpg" data-full="assets/img/logo-tmath.png" alt="T-MATH Education logo"><div class="cap">T-MATH Education</div></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="assets/img/thumbs/logo-eteacher.jpg" data-full="assets/img/logo-eteacher.png" alt="eTeacher logo"><div class="cap">eTeacher.vn</div></div>
           </div>
         </div>
       </div>
@@ -280,9 +280,9 @@ ul.task-list li input[type="checkbox"] {
     </div>
 
     <div class="gal g3" style="margin-top:2rem;">
-      <div class="shot reveal d1"><img src="assets/img/cert-ynet.png" alt="YNET certificate"><div class="cap">Certificate of Appreciation — YNET Vietnam, Youth Climate Action Network.</div></div>
-      <div class="shot reveal d2"><img src="assets/img/cert-lcoy.png" alt="LCOY certificate"><div class="cap">Certificate of Contribution — LCOY Viet Nam 2023, organising committee.</div></div>
-      <div class="shot reveal d3"><img src="assets/img/cert-hrskyscape.png" alt="HR Skyscape certificate"><div class="cap">Certificate of Appreciation — HR SKYSCAPE 2023, Human Resources Department.</div></div>
+      <div class="shot reveal d1"><img loading="lazy" decoding="async" src="assets/img/thumbs/cert-ynet.jpg" data-full="assets/img/cert-ynet.png" alt="YNET certificate"><div class="cap">Certificate of Appreciation — YNET Vietnam, Youth Climate Action Network.</div></div>
+      <div class="shot reveal d2"><img loading="lazy" decoding="async" src="assets/img/thumbs/cert-lcoy.jpg" data-full="assets/img/cert-lcoy.png" alt="LCOY certificate"><div class="cap">Certificate of Contribution — LCOY Viet Nam 2023, organising committee.</div></div>
+      <div class="shot reveal d3"><img loading="lazy" decoding="async" src="assets/img/thumbs/cert-hrskyscape.jpg" data-full="assets/img/cert-hrskyscape.png" alt="HR Skyscape certificate"><div class="cap">Certificate of Appreciation — HR SKYSCAPE 2023, Human Resources Department.</div></div>
     </div>
   </div>
 </section>
@@ -302,7 +302,23 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div id="sprog"></div>
-<div id="lbox"><span class="x">×</span><img alt="preview"></div>
+<div id="lbox" aria-hidden="true">
+  <div class="lb-bar">
+    <span class="lb-count"></span>
+    <div class="lb-tools">
+      <button class="lb-btn" data-act="out" title="Thu nhỏ (−)">−</button>
+      <span class="lb-zoom">100%</span>
+      <button class="lb-btn" data-act="in" title="Phóng to (+)">+</button>
+      <button class="lb-btn" data-act="reset" title="Về cỡ vừa (0)">⤢</button>
+      <a class="lb-btn" data-act="open" target="_blank" rel="noopener" title="Mở ảnh gốc">↗</a>
+      <button class="lb-btn lb-close" data-act="close" title="Đóng (Esc)">×</button>
+    </div>
+  </div>
+  <button class="lb-nav prev" data-act="prev" aria-label="Ảnh trước">‹</button>
+  <button class="lb-nav next" data-act="next" aria-label="Ảnh sau">›</button>
+  <div class="lb-stage"><div class="lb-spin"></div><img alt="preview"></div>
+  <div class="lb-cap"></div>
+</div>
 <button id="totop" aria-label="Back to top">↑</button>
 
 <script>
@@ -373,20 +389,113 @@ ul.task-list li input[type="checkbox"] {
     });
   });
 
-  /* ---------- 6. Lightbox ---------- */
-  var lb = document.getElementById("lbox");
-  var lbImg = lb.querySelector("img");
-  document.querySelectorAll(".shot img, .zoomable").forEach(function (im) {
-    im.style.cursor = "zoom-in";
-    im.addEventListener("click", function () {
-      lbImg.src = im.currentSrc || im.src;
-      lb.classList.add("on");
-      document.body.style.overflow = "hidden";
-    });
+  /* ---------- 6. Lightbox: zoom, pan, navigate, load full-res on demand ---------- */
+  var lb    = document.getElementById("lbox");
+  var lbImg = lb.querySelector(".lb-stage img");
+  var lbCap = lb.querySelector(".lb-cap");
+  var lbCnt = lb.querySelector(".lb-count");
+  var lbZoo = lb.querySelector(".lb-zoom");
+  var lbOpen= lb.querySelector('[data-act="open"]');
+  var group = [], gi = 0, scale = 1, tx = 0, ty = 0, dragging = false, sx = 0, sy = 0;
+
+  var zoomables = [].slice.call(document.querySelectorAll(".shot img, .zoomable"));
+  zoomables.forEach(function (im, i) {
+    im.setAttribute("data-zi", i);
+    var host = im.closest(".shot") || im.parentNode;
+    if (host && !host.querySelector(".zoom-badge")) {
+      var b = document.createElement("span");
+      b.className = "zoom-badge"; b.setAttribute("aria-hidden", "true");
+      b.textContent = "\u2315";
+      host.appendChild(b);
+    }
+    im.addEventListener("click", function () { openLb(i); });
   });
-  function closeLb() { lb.classList.remove("on"); document.body.style.overflow = ""; }
-  lb.addEventListener("click", closeLb);
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeLb(); });
+
+  function applyTransform() {
+    lbImg.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + scale + ")";
+    lbZoo.textContent = Math.round(scale * 100) + "%";
+    lbImg.style.cursor = scale > 1 ? (dragging ? "grabbing" : "grab") : "zoom-in";
+  }
+  function setZoom(z, keep) {
+    scale = Math.min(6, Math.max(1, z));
+    if (scale === 1 && !keep) { tx = 0; ty = 0; }
+    applyTransform();
+  }
+  function show(i) {
+    if (!group.length) return;
+    gi = (i + group.length) % group.length;
+    var src = group[gi];
+    var full = src.getAttribute("data-full") || src.currentSrc || src.src;
+    var cap  = src.closest(".shot") ? src.closest(".shot").querySelector(".cap") : null;
+    lb.classList.add("loading");
+    lbImg.style.opacity = "0";
+    scale = 1; tx = 0; ty = 0; applyTransform();
+    var pre = new Image();
+    pre.onload = function () {
+      lbImg.src = full; lbImg.style.opacity = "1"; lb.classList.remove("loading");
+    };
+    pre.onerror = function () {
+      lbImg.src = src.currentSrc || src.src; lbImg.style.opacity = "1"; lb.classList.remove("loading");
+    };
+    pre.src = full;
+    lbOpen.href = full;
+    lbCap.innerHTML = cap ? cap.innerHTML : (src.getAttribute("alt") || "");
+    lbCnt.textContent = group.length > 1 ? (gi + 1) + " / " + group.length : "";
+    lb.querySelector(".lb-nav.prev").style.display = group.length > 1 ? "" : "none";
+    lb.querySelector(".lb-nav.next").style.display = group.length > 1 ? "" : "none";
+  }
+  function openLb(i) {
+    var el = zoomables[i];
+    var gal = el.closest(".cert-rows") || el.closest(".gal") || el.closest(".cert-line");
+    group = gal ? [].slice.call(gal.querySelectorAll(".shot img, .zoomable")) : [el];
+    var idx = group.indexOf(el); if (idx < 0) { group = [el]; idx = 0; }
+    lb.classList.add("on"); lb.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    show(idx);
+  }
+  function closeLb() {
+    lb.classList.remove("on"); lb.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = ""; lbImg.src = "";
+  }
+
+  lb.addEventListener("click", function (e) {
+    var act = e.target.getAttribute && e.target.getAttribute("data-act");
+    if (act === "close") return closeLb();
+    if (act === "in")    return setZoom(scale + 0.5);
+    if (act === "out")   return setZoom(scale - 0.5);
+    if (act === "reset") return setZoom(1);
+    if (act === "prev")  { e.stopPropagation(); return show(gi - 1); }
+    if (act === "next")  { e.stopPropagation(); return show(gi + 1); }
+    if (act === "open")  return;
+    if (e.target === lb || e.target.classList.contains("lb-stage")) closeLb();
+  });
+  lbImg.addEventListener("click", function (e) {
+    e.stopPropagation();
+    setZoom(scale > 1 ? 1 : 2);
+  });
+  lb.querySelector(".lb-stage").addEventListener("wheel", function (e) {
+    if (!lb.classList.contains("on")) return;
+    e.preventDefault();
+    setZoom(scale + (e.deltaY < 0 ? 0.25 : -0.25), true);
+  }, { passive: false });
+  lbImg.addEventListener("mousedown", function (e) {
+    if (scale <= 1) return;
+    dragging = true; sx = e.clientX - tx; sy = e.clientY - ty; e.preventDefault(); applyTransform();
+  });
+  window.addEventListener("mousemove", function (e) {
+    if (!dragging) return; tx = e.clientX - sx; ty = e.clientY - sy; applyTransform();
+  });
+  window.addEventListener("mouseup", function () { if (dragging) { dragging = false; applyTransform(); } });
+
+  document.addEventListener("keydown", function (e) {
+    if (!lb.classList.contains("on")) return;
+    if (e.key === "Escape")     closeLb();
+    if (e.key === "ArrowLeft")  show(gi - 1);
+    if (e.key === "ArrowRight") show(gi + 1);
+    if (e.key === "+" || e.key === "=") setZoom(scale + 0.5);
+    if (e.key === "-")          setZoom(scale - 0.5);
+    if (e.key === "0")          setZoom(1);
+  });
 
   /* ---------- 7. Scroll progress + sticky nav + back-to-top ---------- */
   var sp = document.getElementById("sprog");
