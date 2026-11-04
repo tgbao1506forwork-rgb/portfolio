@@ -9,7 +9,7 @@ description-meta: "Audience, format, thumbnail grammar and competitor deconstruc
   <div class="wrap">
     <div class="reveal">
       <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
-      <span class="eyebrow green" style="margin-top:.9rem;">Research &amp; Insight &middot; Content strategy</span>
+      <span class="eyebrow green" style="margin-top:.9rem;">Research &amp; Insight &middot; Content strategy &middot; 2026</span>
       <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);max-width:24ch;">PSYCHOLOGY SIMPLIFIED<br>Channel &amp; Content Strategy Analysis</h1>
       <p class="section-sub">A full teardown of a UK-based psychology channel &mdash; who watches it, why the format works,
       what the competitors are doing &mdash; converted into <strong>10 content ideas</strong> each justified by a

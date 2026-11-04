@@ -9,7 +9,7 @@ description-meta: "Marketing Lead on ENTRANCIX, an AI-powered document and compl
   <div class="wrap">
     <div class="reveal">
       <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
-      <span class="eyebrow" style="margin-top:.9rem;">2nd Runner-up &middot; ULAW Startup Competition</span>
+      <span class="eyebrow" style="margin-top:.9rem;">2nd Runner-up &middot; ULAW Startup Competition &middot; 2026</span>
       <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);">ENTRANCIX</h1>
       <p class="section-sub">An AI-powered <strong>Document &amp; Compliance Management platform for the construction
       industry</strong>. I led marketing &mdash; from go-to-market architecture to the fundraising structure.</p>

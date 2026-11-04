@@ -9,7 +9,7 @@ description-meta: "A 10/10 product-extension plan for Nestlé's Maggi: SWOT, Por
   <div class="wrap">
     <div class="reveal">
       <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
-      <span class="eyebrow yellow" style="margin-top:.9rem;">Scored 10/10 &middot; Marketing Management</span>
+      <span class="eyebrow yellow" style="margin-top:.9rem;">Scored 10/10 &middot; Marketing Management &middot; 2025</span>
       <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);">MAGGI PEANUT OIL (Nestl&eacute;)</h1>
       <p class="section-sub">A full product-extension plan for a 90-year-old FMCG brand under pressure from
       Chinsu, Knorr and Vedan &mdash; with a budget that had to survive scrutiny.</p>

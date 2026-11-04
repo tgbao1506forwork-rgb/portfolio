@@ -9,7 +9,7 @@ description-meta: "AI solution for legal document digitisation. Top 5 ULAW repre
   <div class="wrap">
     <div class="reveal">
       <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
-      <span class="eyebrow green" style="margin-top:.9rem;">Top 5 ULAW representatives &middot; SV Startup VIII (National level)</span>
+      <span class="eyebrow green" style="margin-top:.9rem;">Top 5 ULAW representatives &middot; SV Startup VIII (National level) &middot; 2025 &ndash; 2026</span>
       <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);">DIGITALIZE LABS &mdash; DL Solution</h1>
       <p class="section-sub">An AI solution for legal-document digitisation, built around the big idea
       <strong>&ldquo;Awakening Digital Heritage&rdquo;</strong>. I ran marketing, communications and the business/finance side.</p>

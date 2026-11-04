@@ -1,33 +1,33 @@
 /*-- scss:defaults --*/
 
 // ============ BRAND PALETTE ============
-// Sky blue / white / green / soft yellow
-$navy:        #0A3055;
-$blue-deep:   #0C4B7A;
-$blue:        #1668A6;
-$sky:         #2E90C4;
-$sky-100:     #CFE4F2;
-$sky-50:      #EBF4FA;
+// Green / blue / white
+$navy:        #073E6B;
+$blue-deep:   #0A5B96;
+$blue:        #0E79C4;
+$sky:         #2FA3E0;
+$sky-100:     #CDE7F8;
+$sky-50:      #EAF5FD;
 
-$green:       #0E9F6E;
-$green-300:   #45CFA3;
-$green-50:    #E8F8F1;
+$green:       #0CA06A;
+$green-300:   #3FD09C;
+$green-50:    #E6F9F0;
 
-$yellow:      #F5A524;
-$yellow-300:  #FBD98E;
-$yellow-50:   #FFF6E4;
+$yellow:      #0FA89B;
+$yellow-300:  #6BDCD2;
+$yellow-50:   #E4F8F6;
 
-$ink:         #10243A;
-$muted:       #566B80;
-$line:        #DFE8F1;
-$soft:        #F4F9FD;
+$ink:         #0C2234;
+$muted:       #4F677C;
+$line:        #D9E8F2;
+$soft:        #F2F9FD;
 $white:       #FFFFFF;
 
 $body-bg:     $white;
 $body-color:  $ink;
 $primary:     $navy;
 $secondary:   $green;
-$link-color:  $green;
+$link-color:  $blue-deep;
 
 $font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
 $headings-font-family:   "Plus Jakarta Sans", "Inter", sans-serif;

@@ -12,7 +12,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
     <div class="hero-grid">
 
       <div class="hero-copy reveal">
-        <span class="eyebrow">Business Administration &middot; ULAW &middot; Class of 2026</span>
+        <span class="eyebrow">Business Administration &middot; ULAW &middot; 10/2022 &ndash; 08/2026</span>
         <h1>Thai <span class="grad-text">Gia Bao</span></h1>
         <div class="cn-name">蔡嘉宝</div>
         <div class="role-line" id="roleline" data-roles='["Data-Driven Marketer","Growth &amp; Strategic Planner","Consumer Insight Researcher","ESG &amp; Green Business Advocate"]'>
@@ -21,9 +21,10 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
         <p class="lead-xl" style="margin-top:1.15rem;">
           I turn a <strong>structured legal mindset</strong> into <strong>data-driven marketing</strong>. Legal thinking, a
           business analytics toolkit and ESG knowledge combine into one working method &mdash; proven as
-          <strong>Champion of Click 2026</strong>, <strong>2nd Runner-up at the ULAW Startup Competition</strong>, and a research
-          paper presented at the <strong>MBIC 2026</strong> international conference, derived from a graduation thesis
-          <span class="hl">scored 9.5/10</span>.
+          <strong>Champion of Click 2026</strong>, <strong>2nd Runner-up at the ULAW Startup Competition</strong>,
+          <strong>Content Board Member of the Autumn Economic Forum 2026</strong> at HCMC C4IR, and the author of a
+          Generative-AI research project graded <span class="hl">Excellent</span> with two papers in international
+          conference proceedings.
         </p>
         <div class="cta-row">
           <a class="btn-x primary" href="projects.html">Explore Projects</a>
@@ -34,7 +35,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
         <div class="stat-row">
           <div class="stat reveal d1"><div class="num"><span data-count="8.6" data-dec="1">0</span><span class="suf">/10</span></div><div class="lbl">Cumulative GPA (3.4/4.0)</div></div>
           <div class="stat reveal d2"><div class="num"><span data-count="9.5" data-dec="1">0</span><span class="suf">/10</span></div><div class="lbl">Graduation thesis score</div></div>
-          <div class="stat reveal d3"><div class="num"><span data-count="2" data-dec="0">0</span></div><div class="lbl">Startup competition prizes</div></div>
+          <div class="stat reveal d3"><div class="num"><span data-count="2" data-dec="0">0</span></div><div class="lbl">Papers in international proceedings</div></div>
           <div class="stat reveal d4"><div class="num"><span data-count="720" data-dec="0">0</span><span class="suf">/990</span></div><div class="lbl">TOEIC Listening &amp; Reading</div></div>
         </div>
       </div>
@@ -42,7 +43,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
       <div class="hero-photo reveal d2">
         <div class="frame"><img loading="eager" fetchpriority="high" decoding="async" src="assets/img/thumbs/hero-portrait.jpg" data-full="assets/img/hero-portrait.jpg" alt="Thai Gia Bao"></div>
         <div class="float-chip a"><span class="dot"></span> Champion &middot; Click 2026</div>
-        <div class="float-chip b"><span class="dot"></span> MBIC 2026 Presenter</div>
+        <div class="float-chip b"><span class="dot"></span> AEF 2026 &middot; HCMC C4IR</div>
         <div class="float-chip c"><span class="dot"></span> RStudio &middot; SQL &middot; SPSS</div>
       </div>
 
@@ -97,6 +98,11 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
           cleaning raw rows, coding variables, validating models &mdash; and then translated it into a story a
           business team can act on. That combination is what I bring to a marketing floor.
         </p>
+        <p class="lead-xl">
+          In <strong>07/2026 &ndash; 10/2026</strong> that method left the campus: as a Content Board Member at
+          <strong>HCMC C4IR</strong> I led the content for two thematic sessions of the <strong>Autumn Economic Forum 2026</strong>,
+          each hosting 400&ndash;500 delegates and covered by 25+ news articles.
+        </p>
 
       </div>
 
@@ -107,7 +113,7 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
         </div>
         <div class="kpi-row" style="grid-template-columns:repeat(2,1fr);margin-top:1rem;">
           <div class="kpi"><div class="k">4</div><div class="v">Competitions entered, 3 podium finishes</div></div>
-          <div class="kpi g"><div class="k">2</div><div class="v">Papers at international conferences (MBIC 2026, BDP-6)</div></div>
+          <div class="kpi g"><div class="k">2</div><div class="v">Papers in international proceedings (MBIC 2026, BDP-6)</div></div>
         </div>
       </div>
     </div>
@@ -203,10 +209,19 @@ description-meta: "Business Administration graduate (ULAW) combining legal think
     <div class="reveal" style="text-align:center;max-width:760px;margin-inline:auto;">
       <span class="eyebrow yellow">AI in practice</span>
       <h2 class="section-title">Not prompts &mdash; systems</h2>
-      <p class="section-sub" style="margin-inline:auto;">Four things I actually built and used, rather than tools I merely tried. Together they cut roughly <strong>70%</strong> of the repetitive load off my research and project work.</p>
+      <p class="section-sub" style="margin-inline:auto;">Five things I actually built and used, rather than tools I merely tried. Together they cut roughly <strong>70%</strong> of the repetitive load off my research and project work.</p>
     </div>
 
-    <div class="gal g2" style="margin-top:3rem;">
+    <div class="reveal" style="margin-top:2.4rem;">
+      <div class="shot framed wide">
+        <img loading="lazy" decoding="async" src="assets/img/thumbs/built-dashboard.jpg" data-full="assets/img/built-dashboard.png" alt="Speaker tracking dashboard built in Google Sheets for AEF 2026">
+        <div class="cap"><strong>Live speaker dashboard, AEF 2026.</strong> One shared Google Sheet turned into an operations
+        view: confirmation rate, priority vs. backup, contact status with C4IR and progress by owner, recomputed every time a
+        row changes &mdash; so the content board could see the real state of 48 speakers without asking anyone.</div>
+      </div>
+    </div>
+
+    <div class="gal g2" style="margin-top:1.4rem;">
       <div class="shot reveal d1"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-dashboard.jpg" data-full="assets/img/ai-dashboard.png" alt="AI-powered time management dashboard"><div class="cap">Built AI-powered time-management dashboards &mdash; 7 major tasks, 41 sub-tasks, live deadline &amp; overdue tracking across 8 parallel projects.</div></div>
       <div class="shot reveal d2"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-rstudio.jpg" data-full="assets/img/ai-rstudio.png" alt="RStudio and SQL code generated with AI"><div class="cap">Used AI to generate RStudio &amp; SQL code for data management and analytics &mdash; from query to ggplot2 chart.</div></div>
       <div class="shot reveal d3"><img loading="lazy" decoding="async" src="assets/img/thumbs/ai-content-1.jpg" data-full="assets/img/ai-content-1.png" alt="AI content planning system"><div class="cap">Content-planning sheet with tone-of-voice guardrails feeding an automated generation pipeline.</div></div>

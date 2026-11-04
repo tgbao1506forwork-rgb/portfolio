@@ -9,7 +9,7 @@ description-meta: "A mixed-method research architecture for LOF Malto covering b
   <div class="wrap">
     <div class="reveal">
       <div class="crumb"><a href="../projects.html">&larr; Projects &amp; Competitions</a></div>
-      <span class="eyebrow green" style="margin-top:.9rem;">Research &amp; Insight &middot; Agency assignment</span>
+      <span class="eyebrow green" style="margin-top:.9rem;">Research &amp; Insight &middot; Agency assignment &middot; 2026</span>
       <h1 class="section-title" style="font-size:clamp(2rem,4.2vw,3.1rem);max-width:22ch;">LOF MALTO<br>Strategic Insights &amp; Category Expansion</h1>
       <p class="section-sub">A complete research proposal written as the <strong>final-round practical assignment for
       GCOMM (Insights &amp; Growth)</strong>. The brief: tell a challenger youth-beverage brand whether its
